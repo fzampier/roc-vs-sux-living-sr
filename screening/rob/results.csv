@@ -1,0 +1,42 @@
+study,tool,outcome,result
+curasmur,rob2,any_hypoxaemia,intention-to-treat counts by arm
+curasmur,rob2,aspiration,intention-to-treat counts by arm
+curasmur,rob2,bradycardia_arrhythmia,intention-to-treat counts by arm
+curasmur,rob2,cardiac_arrest,intention-to-treat counts by arm
+curasmur,rob2,failed_intubation_rescue,intention-to-treat counts by arm
+curasmur,rob2,first_attempt_success,intention-to-treat counts by arm
+curasmur,rob2,hypotension,intention-to-treat counts by arm
+curasmur,rob2,mortality,intention-to-treat counts by arm
+larsen2005,rob2,awareness,intention-to-treat counts by arm
+larsen2005,rob2,bradycardia_arrhythmia,intention-to-treat counts by arm
+larsen2005,rob2,failed_intubation_rescue,intention-to-treat counts by arm
+larsen2005,rob2,first_attempt_success,intention-to-treat counts by arm
+larsen2005,rob2,hypotension,intention-to-treat counts by arm
+marsch2011,rob2,any_hypoxaemia,intention-to-treat counts by arm
+marsch2011,rob2,aspiration,intention-to-treat counts by arm
+marsch2011,rob2,bradycardia_arrhythmia,intention-to-treat counts by arm
+marsch2011,rob2,cardiac_arrest,intention-to-treat counts by arm
+marsch2011,rob2,first_attempt_success,intention-to-treat counts by arm
+marsch2011,rob2,hypotension,intention-to-treat counts by arm
+marsch2011,rob2,mortality,intention-to-treat counts by arm
+marsch2011,rob2,severe_hypoxaemia,intention-to-treat counts by arm
+sluga2005,rob2,any_hypoxaemia,intention-to-treat counts by arm
+sluga2005,rob2,failed_intubation_rescue,intention-to-treat counts by arm
+sluga2005,rob2,first_attempt_success,intention-to-treat counts by arm
+april2018,robins,bradycardia_arrhythmia,counts by group
+april2018,robins,cardiac_arrest,counts by group
+april2018,robins,malignant_hyperthermia,counts by group
+bakhsh2026,robins,cardiac_arrest,unadjusted estimate
+billups2019,robins,awareness,counts by group
+demasi2025,robins,cardiac_arrest,unadjusted estimate
+driver2023,robins,awareness,adjusted estimate
+fuller2022,robins,awareness,adjusted estimate
+groth2018,robins,malignant_hyperthermia,counts by group
+laurin2000,robins,bradycardia_arrhythmia,counts by group
+li2021,robins,anaphylaxis,counts by group
+li2021,robins,bradycardia_arrhythmia,counts by group
+li2021,robins,cardiac_arrest,counts by group
+oconnell2026,robins,malignant_hyperthermia,counts by group
+simmer2026,robins,cardiac_arrest,counts by group
+wang2024,robins,cardiac_arrest,counts by group
+wang2024,robins,malignant_hyperthermia,counts by group

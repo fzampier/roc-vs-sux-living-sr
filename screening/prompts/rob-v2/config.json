@@ -1,0 +1,15 @@
+{
+  "version": "rob-v2",
+  "readers": {
+    "sol": {"provider": "openai", "model": "gpt-6.1-sol", "params": {"response_format": {"type": "json_object"}},
+            "max_tokens_param": "max_completion_tokens", "max_tokens": 16000, "retry_max_tokens": 32000},
+    "deepseek": {"provider": "deepseek", "model": "deepseek-flash",
+                 "params": {"temperature": 0, "response_format": {"type": "json_object"}},
+                 "max_tokens": 32000, "retry_max_tokens": 64000}
+  },
+  "images": {"tool": "pdftoppm (poppler 26.10.0)", "dpi": 150, "format": "png"},
+  "claude": {"runs_in": "Claude Code session (no API)", "model": "claude-opus-5-5",
+             "stages": {"adjudicator": "reader_system.md + the tool's questions (questions.csv) + adjudicator_addendum.md"},
+             "instructions": "claude_code.md"},
+  "notes": "rob-v1 with DeepSeek V4.1 Flash in GLM 5.3's place (FGZ, 2026-10-19; changes log). In the rob-v1 smoke test (CURASMUR; run screening/runs/rob-v1, kept as the record) GLM spent its whole 32,000-token budget on reasoning without answering, and its 64,000-token retry did not return within 30 minutes; GLM 5.3's reasoning cannot be turned off. DeepSeek's entry is ex-v2's, byte for byte; it reads the text layers and page images, like Sol, whose entry is ex-v3's. Reader texts and questions.csv are rob-v1's, byte for byte (questions.csv: ROBINS-I V2 item 4.4's condition corrected to '4.1, 4.2 or 4.3', a typo in the guidance, p.37, as the Domain 4 flowchart on p.38 shows). Documents used only for risk of bias (CURASMUR's protocol and analysis plan) go to both readers as text layers, without page images (OpenAI's 50 MB image limit)."
+}

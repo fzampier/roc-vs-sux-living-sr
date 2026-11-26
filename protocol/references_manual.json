@@ -1,0 +1,231 @@
+[
+ {
+  "id": "cochranehandbook",
+  "type": "book",
+  "title": "Cochrane Handbook for Systematic Reviews of Interventions",
+  "edition": "version 6.5",
+  "publisher": "Cochrane",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9
+    ]
+   ]
+  },
+  "URL": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     1
+    ]
+   ]
+  },
+  "author": [
+   {
+    "literal": "Higgins JPT, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, Welch VA, editors"
+   }
+  ]
+ },
+ {
+  "id": "cochranetechsupp",
+  "type": "chapter",
+  "title": "Technical Supplement to Chapter 4: Searching for and selecting studies",
+  "author": [
+   {
+    "family": "Lefebvre",
+    "given": "C."
+   },
+   {
+    "family": "Glanville",
+    "given": "J."
+   },
+   {
+    "family": "Briscoe",
+    "given": "S."
+   },
+   {
+    "family": "Featherstone",
+    "given": "R."
+   },
+   {
+    "family": "Littlewood",
+    "given": "A."
+   },
+   {
+    "family": "Metzendorf",
+    "given": "M.-I."
+   },
+   {
+    "family": "Noel-Storr",
+    "given": "A."
+   },
+   {
+    "family": "Paynter",
+    "given": "R."
+   },
+   {
+    "family": "Rader",
+    "given": "T."
+   },
+   {
+    "family": "Thomas",
+    "given": "J."
+   },
+   {
+    "family": "Wieland",
+    "given": "L. S."
+   }
+  ],
+  "container-title": "Higgins JPT, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, Welch VA, editors. Cochrane Handbook for Systematic Reviews of Interventions",
+  "publisher": "Cochrane",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9
+    ]
+   ]
+  },
+  "URL": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04-technical-supplement-searching-and-selecting-studies",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     1
+    ]
+   ]
+  },
+  "edition": "version 6.5"
+ },
+ {
+  "id": "robinsiv2",
+  "type": "webpage",
+  "title": "Risk Of Bias In Non-randomized Studies - of Interventions, Version 2 (ROBINS-I V2), draft version",
+  "author": [
+   {
+    "family": "Sterne",
+    "given": "Jonathan A. C."
+   },
+   {
+    "family": "Higgins",
+    "given": "Julian P. T."
+   }
+  ],
+  "container-title": "riskofbias.info",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     20
+    ]
+   ]
+  },
+  "URL": "https://www.riskofbias.info/welcome/robins-i-v2",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": "brms2017",
+  "type": "article-journal",
+  "title": "brms: An R package for Bayesian multilevel models using Stan",
+  "author": [
+   {
+    "family": "Bürkner",
+    "given": "Paul-Christian"
+   }
+  ],
+  "container-title": "Journal of Statistical Software",
+  "volume": "80",
+  "issue": "1",
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "DOI": "10.18637/jss.v080.i01"
+ },
+ {
+  "id": "bayesmeta2020",
+  "type": "article-journal",
+  "title": "Bayesian random-effects meta-analysis using the bayesmeta R package",
+  "author": [
+   {
+    "family": "Röver",
+    "given": "Christian"
+   }
+  ],
+  "container-title": "Journal of Statistical Software",
+  "volume": "93",
+  "issue": "6",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "DOI": "10.18637/jss.v093.i06"
+ },
+ {
+  "id": "nct05534243",
+  "type": "webpage",
+  "title": "Awareness With Paralysis and Post-Traumatic Stress Disorder Among Mechanically Ventilated Emergency Department Survivors: the ED-AWARENESS-2 Trial (NCT05534243)",
+  "container-title": "ClinicalTrials.gov",
+  "URL": "https://clinicaltrials.gov/study/NCT05534243",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": "nct07845305",
+  "type": "webpage",
+  "title": "INtubation With Sedation Only to Preserve Independent Respiratory Effort Trial (INSPIRE) (NCT07845305)",
+  "container-title": "ClinicalTrials.gov",
+  "URL": "https://clinicaltrials.gov/study/NCT07845305",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": "nct05539391",
+  "type": "webpage",
+  "title": "Effectiveness of an Optimisation Strategy for Emergency Tracheal Intubation on Postintubation Morbidity: A Cluster Randomized Controlled Trial (OSETIM) (NCT05539391)",
+  "container-title": "ClinicalTrials.gov",
+  "URL": "https://clinicaltrials.gov/study/NCT05539391",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     1
+    ]
+   ]
+  }
+ }
+]

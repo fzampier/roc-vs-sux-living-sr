@@ -1,0 +1,10 @@
+study_group,report,year,in_pubmed,registration_named,registration_found,rule_applies,outcome,recomputed_statistics
+curasmur,PM31846014,2019,yes,"NCT02000674, 2013-001438-16",yes,no,assessed with the forms,
+larsen2005,PM16211732,2005,yes,none,no,no (published before 2011),assessed with the forms,
+makandar2026,EM2046443810,2026,no,none,no,yes,serious concerns,"hyperkalaemia 0/50 vs 3/50 reported p 0.04; recomputed chi-square 0.079, Fisher 0.242 (support file)"
+marsch2011,PM21846380,2011,yes,NCT00355368,yes,no,assessed with the forms,
+persa2019,EM2003928495,2019,no,ISRCTN11777647,yes,no (registered),assessed with the forms,
+sluga2005,PM16243994,2005,yes,none,no,no (published before 2011),assessed with the forms,
+belekar2013,CIOAW2172768833,2013,no,none,no,yes,serious concerns,"abstract mean 8.43 ± 0.85 (n=30) fails GRIMMER, Table 3 prints 8.37; 16.66% is 5/30 truncated; vocal-cord split printed two ways (support file)"
+sutradhar2017,CIOAW2685082938,2017,no,none,no,yes,serious concerns,8.66 min not possible as a mean of 72 whole minutes; all six SDs of the 0-10 scores exceed the scale's maximum; four SDs repeat Table I's (support file)
+ahmad2020,CIOAW3014349161,2020,no,none,no,yes,serious concerns,3.14% not possible for n=35 (counts give 37.14%); ASA-II p 0.043 matches no recomputed test (support file)

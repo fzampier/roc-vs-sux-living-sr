@@ -1,0 +1,131 @@
+study,item,response,reasons
+curasmur,1.1,No,"The article was reviewed on the online version as well as using the Retraction Watch database, and there was none that matched."
+curasmur,1.2,No,"The comment articles are related to some details about study design such as non-blinded study, etc. There is no raised concerns about the integrity of the study or the results."
+curasmur,1.3,No,Could not identify any concerns on Retraction database
+curasmur,D1,No concerns,All checks in this domain answered No.
+curasmur,2.1,Unclear,"The report mentions that an ethics committee approved the trial protocol and provided the trial protocol as a supplement. However, I could not find details about approval date, etc."
+curasmur,2.2,No,"Study registration date is October 2013, enrollment occurred in 2014. This suggests that the study protocol was prospective rather than retrospective."
+curasmur,2.3,No,"The final date of follow up is August 31, 2026; the study was published in 2019. There is minimal inconsistencies noted between the registry and the report."
+curasmur,2.4,No,The randomization period of 2 years is sufficient to achieve the number of eligible patients.
+curasmur,2.5,No,The conduct of the study seems plausible given the number of centres used and recruitment of patients over 3 year period.
+curasmur,D2,No concerns,"The only criticism is approval date for ethics, but otherwise the rest of the study conduct is valid."
+curasmur,3.1,No,
+curasmur,3.2,No,
+curasmur,D3,No concerns,All checks in this domain answered No.
+curasmur,4.1,No,
+curasmur,4.2,No,
+curasmur,4.3,No,
+curasmur,4.4,No,
+curasmur,4.5,No,
+curasmur,4.6,No,"1225 in the recomputed statistics row vs 1226 included the study, ?one lost to follow up?"
+curasmur,4.7,No,
+curasmur,4.8,Unclear,Some inconsistent percentages (GRIM) noted
+curasmur,4.9,Unclear,Some of the p-values reported in the literature vs recalculated are consistent
+curasmur,4.10,No,
+curasmur,4.11,No,
+curasmur,D4,Some concerns,"Overall, inconsistency between p-values calculated and also some inconsistency noted in percentages from GRIM"
+curasmur,Overall,Some concerns,See above
+larsen2005,1.1,No,
+larsen2005,1.2,No,
+larsen2005,1.3,No,
+larsen2005,D1,No concerns,All checks in this domain answered No.
+larsen2005,2.1,Unclear,"The report mentions that an ethics committee approved the trial protocol. However, I could not find details about approval date, etc."
+larsen2005,2.2,Yes,No registration number or record
+larsen2005,2.3,Yes,"There is no registration number or record, therefore cannot compare publication and registration documents at all."
+larsen2005,2.4,Yes,There is no method of recruitment written as part of the report.
+larsen2005,2.5,No,The study design seems feasible
+larsen2005,D2,Serious concerns,"No recruitment strategy was discussed, and baseline characteristics is pretty minimal. No registration number or record to compare with the study."
+larsen2005,3.1,,
+larsen2005,3.2,,
+larsen2005,D3,,
+larsen2005,4.1,,
+larsen2005,4.2,,
+larsen2005,4.3,,
+larsen2005,4.4,,
+larsen2005,4.5,,
+larsen2005,4.6,,
+larsen2005,4.7,,
+larsen2005,4.8,,
+larsen2005,4.9,,
+larsen2005,4.10,,
+larsen2005,4.11,,
+larsen2005,D4,,
+larsen2005,Overall,Serious concerns,I stopped reviewing early as the recruitment process for this study is not present.
+marsch2011,1.1,No,
+marsch2011,1.2,No,
+marsch2011,1.3,No,
+marsch2011,D1,No concerns,Could not find any existing notices or retractions for this paper
+marsch2011,2.1,No,
+marsch2011,2.2,No,
+marsch2011,2.3,No,
+marsch2011,2.4,No,
+marsch2011,2.5,No,
+marsch2011,D2,No concerns,"Registration record present, dates are plausible with the timeline of this study also being published"
+marsch2011,3.1,No,
+marsch2011,3.2,No,
+marsch2011,D3,No concerns,All checks in this domain answered No.
+marsch2011,4.1,No,
+marsch2011,4.2,No,
+marsch2011,4.3,Unclear,Baseline data is not recomputed. Table 3 does not have p-values.
+marsch2011,4.4,No,
+marsch2011,4.5,No,"All the outcomes discussed are essentially immediate, there it is plausible for zero loss to follow up"
+marsch2011,4.6,No,
+marsch2011,4.7,No,
+marsch2011,4.8,Unclear,GRIMMER consistent; but GRIM unclear
+marsch2011,4.9,No,recomputed and reported p-values are fairly consistent
+marsch2011,4.10,No,
+marsch2011,4.11,No,
+marsch2011,D4,Some concerns,Did not see statistical analysis for baseline characteristics
+marsch2011,Overall,Some concerns,"Overal, well conducted study and does not have any major red flags from a study design, data collection and randomization standpoint. Only concern is no statistical analysis of baseline characteristics to ensure no confounding aspect."
+persa2019,1.1,No,
+persa2019,1.2,No,
+persa2019,1.3,No,
+persa2019,D1,No concerns,All checks in this domain answered No.
+persa2019,2.1,No,Ethics registration done and date put down as Oct 2013
+persa2019,2.2,Yes,"Registration of the trial was done retrospectively, which is two years after the start of the trial."
+persa2019,2.3,No,
+persa2019,2.4,No,
+persa2019,2.5,Yes,"Only 46 patients recruited and 30 patients allocated in the study, does not seem adequately powered to provide any meaningful inforation."
+persa2019,D2,Serious concerns,"The trial was registered 2 years after the study was started, but ethics approval was done prior to initiation of the study. Furthermore, the # of patients enrolled seems low, and the rationale for this is not discussed."
+persa2019,3.1,,
+persa2019,3.2,,
+persa2019,D3,,
+persa2019,4.1,,
+persa2019,4.2,,
+persa2019,4.3,,
+persa2019,4.4,,
+persa2019,4.5,,
+persa2019,4.6,,
+persa2019,4.7,,
+persa2019,4.8,,
+persa2019,4.9,,
+persa2019,4.10,,
+persa2019,4.11,,
+persa2019,D4,,
+persa2019,Overall,Serious concerns,See above with regards to registration and recruitment process
+sluga2005,1.1,No,
+sluga2005,1.2,Yes,"The two post-publication editorials criticize the paper and highlights its results are not realistic, and that dosing for rocuronium is also not reflective of RSI dosing."
+sluga2005,1.3,No,Could not find any retraction watch for the authors
+sluga2005,D1,Some concerns,See above
+sluga2005,2.1,Unclear,"Ethics was obtained as per the article, but there is not information about date"
+sluga2005,2.2,Yes,No registration record
+sluga2005,2.3,Yes,No registration record
+sluga2005,2.4,Yes,No registration record
+sluga2005,2.5,Unclear,"The study method is plausible as it is single center. However, unclear the time length of recruitment to get 85 patients in each arm."
+sluga2005,D2,Serious concerns,"No registration record, ethics was ""obtained"" but no information about timeline, and could not find duration of enrollment."
+sluga2005,3.1,No,
+sluga2005,3.2,No,
+sluga2005,D3,,
+sluga2005,4.1,No,
+sluga2005,4.2,No,
+sluga2005,4.3,Unclear,"Baseline data provided and minimal and no p-values to support differences, and did not important aspects such as type of surgery (although all emergent, not all emergent cases are the same)"
+sluga2005,4.4,No,
+sluga2005,4.5,No,"No lost to follow up based on this study, which is plausible as all the outcomes measured will happen at the time of event and no follow up is required"
+sluga2005,4.6,No,
+sluga2005,4.7,No,
+sluga2005,4.8,Unclear,No data analyzed from GRIM or GRIMMER
+sluga2005,4.9,No,
+sluga2005,4.10,No,
+sluga2005,4.11,No,
+sluga2005,D4,Some concerns,No statistical analysis of the baseline characteristics (see above)
+sluga2005,Overall,Serious concerns,"The ethics approval, registraiton record not being present, and the enrollment process not fully described is concerning. Baseline data provided is minimal and not compared."

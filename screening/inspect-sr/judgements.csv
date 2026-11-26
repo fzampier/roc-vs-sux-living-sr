@@ -1,0 +1,131 @@
+study,item,kind,fgz,sf,agreed,response,reasons,guidance
+curasmur,1.1,check,No,No,yes,No,"SF: The article was reviewed on the online version as well as using the Retraction Watch database, and there was none that matched.",v1.1.2
+curasmur,1.2,check,No,No,yes,No,"SF: The comment articles are related to some details about study design such as non-blinded study, etc. There is no raised concerns about the integrity of the study or the results.",v1.1.2
+curasmur,1.3,check,No,No,yes,No,SF: Could not identify any concerns on Retraction database,v1.1.2
+curasmur,D1,domain,No concerns,No concerns,yes,No concerns,All checks in this domain answered No.,v1.1.2
+curasmur,2.1,check,No,Unclear,no,No,Ethics committee and reference number reported; no approval date printed.,v1.1.2
+curasmur,2.2,check,No,No,yes,No,"SF: Study registration date is October 2013, enrollment occurred in 2014. This suggests that the study protocol was prospective rather than retrospective.",v1.1.2
+curasmur,2.3,check,No,No,yes,No,"SF: The final date of follow up is August 31, 2016; the study was published in 2019. There is minimal inconsistencies noted between the registry and the report.",v1.1.2
+curasmur,2.4,check,No,No,yes,No,SF: The randomization period of 2 years is sufficient to achieve the number of eligible patients.,v1.1.2
+curasmur,2.5,check,No,No,yes,No,SF: The conduct of the study seems plausible given the number of centres used and recruitment of patients over 3 year period.,v1.1.2
+curasmur,D2,domain,No concerns,No concerns,yes,No concerns,"FGZ: All checks in this domain answered No.; SF: The only criticism is approval date for ethics, but otherwise the rest of the study conduct is valid.",v1.1.2
+curasmur,3.1,check,No,No,yes,No,,v1.1.2
+curasmur,3.2,check,No,No,yes,No,,v1.1.2
+curasmur,D3,domain,No concerns,No concerns,yes,No concerns,All checks in this domain answered No.,v1.1.2
+curasmur,4.1,check,No,No,yes,No,,v1.1.2
+curasmur,4.2,check,No,No,yes,No,,v1.1.2
+curasmur,4.3,check,No,No,yes,No,,v1.1.2
+curasmur,4.4,check,No,No,yes,No,,v1.1.2
+curasmur,4.5,check,No,No,yes,No,,v1.1.2
+curasmur,4.6,check,No,No,yes,No,"SF: 1225 in the recomputed statistics row vs 1226 included the study, ?one lost to follow up?",v1.1.2
+curasmur,4.7,check,No,No,yes,No,,v1.1.2
+curasmur,4.8,check,No,Unclear,no,No,"No mean or SD testable. 9 of 300 percentages GRIM-inconsistent, each within 0.1-0.3 point of count/n (truncation, or missing data in Nicol 2022); counts printed for all.",v1.1.2
+curasmur,4.9,check,No,Unclear,no,No,"Report's p-values come from GEE clustered by centre (disclosed), not reproducible with unadjusted tests; 13 of 22 close and 9 differ, in both directions; the secondary reports match.",v1.1.2
+curasmur,4.10,check,No,No,yes,No,,v1.1.2
+curasmur,4.11,check,No,No,yes,No,,v1.1.2
+curasmur,D4,domain,No concerns,Some concerns,no,No concerns,All checks in this domain answered No (4.8 and 4.9 settled at consensus).,v1.1.2
+curasmur,Overall,overall,No concerns,Some concerns,no,No concerns,All domains no concerns.,v1.1.2
+larsen2005,1.1,check,No,No,yes,No,,v1.1.2
+larsen2005,1.2,check,No,No,yes,No,,v1.1.2
+larsen2005,1.3,check,No,No,yes,No,,v1.1.2
+larsen2005,D1,domain,No concerns,No concerns,yes,No concerns,All checks in this domain answered No.,v1.1.2
+larsen2005,2.1,check,Unclear,Unclear,yes,Unclear,"FGZ: Ethics committee named (Copenhagen and Frederiksberg) and written consent reported; no approval number or date.; SF: The report mentions that an ethics committee approved the trial protocol. However, I could not find details about approval date, etc.",v1.1.2
+larsen2005,2.2,check,Unclear,Yes,no,Yes,Not registered (published 2005).,v1.1.2
+larsen2005,2.3,check,Unclear,Yes,no,Not applicable,No registration (absence counted under 2.2).,v1.1.2
+larsen2005,2.4,check,Unclear,Yes,no,No,"222 randomised at two university hospitals in emergency abdominal and gynaecological surgery; study period and screening numbers not reported, nothing implausible.",v1.1.2
+larsen2005,2.5,check,Unclear,No,no,No,"Two university hospitals, routine emergency anaesthesia, no extra visits; funding and staffing not described.",v1.1.2
+larsen2005,D2,domain,Some concerns,Serious concerns,no,Some concerns,"Not registered (published 2005); ethics approval number and date not reported (2.1, 2.2).",v1.1.2
+larsen2005,3.1,check,No,,no,No,,v1.1.2
+larsen2005,3.2,check,No,,no,No,,v1.1.2
+larsen2005,D3,domain,No concerns,,no,No concerns,All checks in this domain answered No.,v1.1.2
+larsen2005,4.1,check,No,,no,No,,v1.1.2
+larsen2005,4.2,check,No,,no,No,,v1.1.2
+larsen2005,4.3,check,No,,no,No,,v1.1.2
+larsen2005,4.4,check,No,,no,No,"Discussion gives 95.4% acceptable with rocuronium vs 96.1% (98/102) in Summary and Results; Table 4 footnote says means, Methods say medians. Minor; Table 3 counts are used.",v1.1.2
+larsen2005,4.5,check,No,,no,No,,v1.1.2
+larsen2005,4.6,check,No,,no,No,,v1.1.2
+larsen2005,4.7,check,No,,no,No,,v1.1.2
+larsen2005,4.8,check,No,,no,No,"No mean testable; the Discussion's 95.4% is impossible for n = 102 (same value as 4.4), a single figure; Table 3 counts are used.",v1.1.2
+larsen2005,4.9,check,No,,no,No,All three recomputable p-values reproduce (chi-square 0.1578; doubled one-sided Fisher 0.5938; Fisher 0.0028).,v1.1.2
+larsen2005,4.10,check,No,,no,No,,v1.1.2
+larsen2005,4.11,check,No,,no,No,,v1.1.2
+larsen2005,D4,domain,No concerns,,no,No concerns,All checks in this domain answered No.,v1.1.2
+larsen2005,Overall,overall,Some concerns,Serious concerns,no,Some concerns,"Domain 2: not registered; ethics approval number and date not reported (2.1, 2.2).",v1.1.2
+marsch2011,1.1,check,No,No,yes,No,,v1.1.2
+marsch2011,1.2,check,No,No,yes,No,,v1.1.2
+marsch2011,1.3,check,No,No,yes,No,,v1.1.2
+marsch2011,D1,domain,No concerns,No concerns,yes,No concerns,FGZ: All checks in this domain answered No.; SF: Could not find any existing notices or retractions for this paper,v1.1.2
+marsch2011,2.1,check,No,No,yes,No,,v1.1.2
+marsch2011,2.2,check,No,No,yes,No,,v1.1.2
+marsch2011,2.3,check,No,No,yes,No,,v1.1.2
+marsch2011,2.4,check,No,No,yes,No,,v1.1.2
+marsch2011,2.5,check,No,No,yes,No,,v1.1.2
+marsch2011,D2,domain,No concerns,No concerns,yes,No concerns,"FGZ: All checks in this domain answered No.; SF: Registration record present, dates are plausible with the timeline of this study also being published",v1.1.2
+marsch2011,3.1,check,No,No,yes,No,,v1.1.2
+marsch2011,3.2,check,No,No,yes,No,,v1.1.2
+marsch2011,D3,domain,No concerns,No concerns,yes,No concerns,All checks in this domain answered No.,v1.1.2
+marsch2011,4.1,check,No,No,yes,No,,v1.1.2
+marsch2011,4.2,check,No,No,yes,No,,v1.1.2
+marsch2011,4.3,check,No,Unclear,no,No,"Table 3 baseline data plausible; no baseline p-values, as CONSORT recommends.",v1.1.2
+marsch2011,4.4,check,Yes,No,no,Yes,Failed first attempt: p = 1.0 in the abstract and 0.4 in the text (recomputed 0.61-0.71); figure numbers swapped between the text and the legends.,v1.1.2
+marsch2011,4.5,check,No,No,yes,No,"SF: All the outcomes discussed are essentially immediate, there it is plausible for zero loss to follow up",v1.1.2
+marsch2011,4.6,check,No,No,yes,No,,v1.1.2
+marsch2011,4.7,check,No,No,yes,No,,v1.1.2
+marsch2011,4.8,check,No,Unclear,no,No,GRIMMER consistent for the four sub-scores; other means untestable at this n; two percentage mismatches (registry COPD; rocuronium NIV 43% vs 42.3%) not GRIM-impossible.,v1.1.2
+marsch2011,4.9,check,Yes,No,no,Yes,Primary outcome p = 0.67 not reproducible (0.48-0.55 by four tests; 0.44-0.53 with other denominators); 90-s and failed-first-attempt p also differ; only an undisclosed analysis (e.g. stratified by sex) could explain.,v1.1.2
+marsch2011,4.10,check,Yes,No,no,No,Registry (a non-trial cohort) sex split sums to 148 of 147 and its COPD count 27 is printed as 13%; the trial arms add up; the registry is not used in the review.,v1.1.2
+marsch2011,4.11,check,No,No,yes,No,,v1.1.2
+marsch2011,D4,domain,Some concerns,Some concerns,yes,Some concerns,"Primary outcome p-value (0.67) cannot be reproduced; failed first attempt p printed as 1.0 in the abstract and 0.4 in the text (4.4, 4.9).",v1.1.2
+marsch2011,Overall,overall,Some concerns,Some concerns,yes,Some concerns,"Domain 4: results in the study (4.4, 4.9).",v1.1.2
+persa2019,1.1,check,No,No,yes,No,,v1.1.2
+persa2019,1.2,check,No,No,yes,No,,v1.1.2
+persa2019,1.3,check,No,No,yes,No,,v1.1.2
+persa2019,D1,domain,No concerns,No concerns,yes,No concerns,All checks in this domain answered No.,v1.1.2
+persa2019,2.1,check,No,No,yes,No,SF: Ethics registration done and date put down as Oct 2013,v1.1.2
+persa2019,2.2,check,Yes,Yes,yes,Yes,"FGZ: Registered December 2015, two years after recruitment began (December 2013).; SF: Registration of the trial was done retrospectively, which is two years after the start of the trial.",v1.1.2
+persa2019,2.3,check,Yes,No,no,No,"Eligibility, doses and dates agree between registry and report. The primary outcome change (outcome reporting, for RoB 2) and 30 randomised against 60 planned are outside this check, per the guidance.",v1.1.2
+persa2019,2.4,check,No,No,yes,No,,v1.1.2
+persa2019,2.5,check,No,Yes,no,No,"Single centre, 30 randomised over 31 months within routine anaesthesia care; the small sample is a matter of precision, not feasibility.",v1.1.2
+persa2019,D2,domain,Serious concerns,Serious concerns,yes,Serious concerns,Registered two years after recruitment began (2.2).,v1.1.2
+persa2019,3.1,check,,,yes,,,v1.1.2
+persa2019,3.2,check,,,yes,,,v1.1.2
+persa2019,D3,domain,,,yes,,,v1.1.2
+persa2019,4.1,check,,,yes,,,v1.1.2
+persa2019,4.2,check,,,yes,,,v1.1.2
+persa2019,4.3,check,,,yes,,,v1.1.2
+persa2019,4.4,check,,,yes,,,v1.1.2
+persa2019,4.5,check,,,yes,,,v1.1.2
+persa2019,4.6,check,,,yes,,,v1.1.2
+persa2019,4.7,check,,,yes,,,v1.1.2
+persa2019,4.8,check,,,yes,,,v1.1.2
+persa2019,4.9,check,,,yes,,,v1.1.2
+persa2019,4.10,check,,,yes,,,v1.1.2
+persa2019,4.11,check,,,yes,,,v1.1.2
+persa2019,D4,domain,,,yes,,,v1.1.2
+persa2019,Overall,overall,Serious concerns,Serious concerns,yes,Serious concerns,"Domain 2: conduct, governance and transparency (2.2).",v1.1.2
+sluga2005,1.1,check,No,No,yes,No,,v1.1.2
+sluga2005,1.2,check,No,Yes,no,No,"Two critical letters (Kopman 2006; Chamorro 2006), not notices of concern about trustworthiness; no expression of concern, correction or retraction.",v1.1.2
+sluga2005,1.3,check,No,No,yes,No,SF: Could not find any retraction watch for the authors,v1.1.2
+sluga2005,D1,domain,No concerns,Some concerns,no,No concerns,All checks in this domain answered No (1.2 settled at consensus).,v1.1.2
+sluga2005,2.1,check,No,Unclear,no,Unclear,"Approval by the 'regional Ethics Committee' and written consent reported; committee not named, no reference number or date (published 2005).",v1.1.2
+sluga2005,2.2,check,Yes,Yes,yes,Yes,FGZ: Not registered (published 2005).; SF: No registration record,v1.1.2
+sluga2005,2.3,check,Unclear,Yes,no,Not applicable,No registration (absence counted under 2.2).,v1.1.2
+sluga2005,2.4,check,No,Yes,no,Unclear,"Patient flow reported (234 screened, 180 randomised) but no study period, so the pace of recruitment cannot be judged.",v1.1.2
+sluga2005,2.5,check,Unclear,Unclear,yes,Unclear,"FGZ: No study dates reported; resources not described.; SF: The study method is plausible as it is single center. However, unclear the time length of recruitment to get 85 patients in each arm.",v1.1.2
+sluga2005,D2,domain,Some concerns,Serious concerns,no,Some concerns,"Not registered (published 2005, before the ICMJE registration requirement took effect); ethics committee and study period not reported (2.1, 2.2, 2.4).",v1.1.2
+sluga2005,3.1,check,No,No,yes,No,,v1.1.2
+sluga2005,3.2,check,No,No,yes,No,,v1.1.2
+sluga2005,D3,domain,No concerns,,no,No concerns,All checks in this domain answered No.,v1.1.2
+sluga2005,4.1,check,No,No,yes,No,,v1.1.2
+sluga2005,4.2,check,No,No,yes,No,,v1.1.2
+sluga2005,4.3,check,No,Unclear,no,No,"Table 2 values plausible; a sparse table and no surgery type by arm are reporting gaps, not implausible data.",v1.1.2
+sluga2005,4.4,check,No,No,yes,No,,v1.1.2
+sluga2005,4.5,check,No,No,yes,No,"SF: No lost to follow up based on this study, which is plausible as all the outcomes measured will happen at the time of event and no follow up is required",v1.1.2
+sluga2005,4.6,check,No,No,yes,No,,v1.1.2
+sluga2005,4.7,check,No,No,yes,No,,v1.1.2
+sluga2005,4.8,check,Unclear,Unclear,yes,No,No mean or SD testable (n too large for the printed decimals); no trial percentages to test.,v1.1.2
+sluga2005,4.9,check,Yes,No,no,No,All 7 randomised comparisons consistent; two non-randomised comparisons (pooled desaturation-time; comparison with the Cochrane subgroup) not reproducible and not used in the review.,v1.1.2
+sluga2005,4.10,check,No,No,yes,No,,v1.1.2
+sluga2005,4.11,check,No,No,yes,No,,v1.1.2
+sluga2005,D4,domain,Some concerns,Some concerns,yes,No concerns,"All checks in this domain answered No (4.3, 4.8 and 4.9 settled at consensus).",v1.1.2
+sluga2005,Overall,overall,Some concerns,Serious concerns,no,Some concerns,"Domain 2: not registered; ethics committee and study period not reported (2.1, 2.2, 2.4).",v1.1.2

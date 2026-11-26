@@ -1,0 +1,67 @@
+study,outcome,counts,arm,agent,dose_mg_per_kg,events,total,definition_type,time_window,setting,emergency_surgery,inspect_sr
+curasmur,first_attempt_success,itt,rocuronium_1.2,rocuronium,1.2,456,613,,First intubation attempt during out-of-hospital RSI; registered time frame between 1 and 3 hours after inclusion,prehospital,no,No concerns
+curasmur,first_attempt_success,itt,succinylcholine_1,succinylcholine,1,489,617,,First intubation attempt during out-of-hospital RSI; registered time frame between 1 and 3 hours after inclusion,prehospital,no,No concerns
+curasmur,first_attempt_success,per_protocol,rocuronium_1.2,rocuronium,1.2,455,610,,First intubation attempt during out-of-hospital RSI; registered time frame between 1 and 3 hours after inclusion,prehospital,no,No concerns
+curasmur,first_attempt_success,per_protocol,succinylcholine_1,succinylcholine,1,489,616,,First intubation attempt during out-of-hospital RSI; registered time frame between 1 and 3 hours after inclusion,prehospital,no,No concerns
+curasmur,mortality,itt,rocuronium_1.2,rocuronium,1.2,6,610,,"Out-of-hospital care, until hospital admission (no later time point reported)",prehospital,no,No concerns
+curasmur,mortality,itt,succinylcholine_1,succinylcholine,1,3,616,,"Out-of-hospital care, until hospital admission (no later time point reported)",prehospital,no,No concerns
+curasmur,mortality,per_protocol,rocuronium_1.2,rocuronium,1.2,6,608,,"Out-of-hospital care, until hospital admission (no later time point reported)",prehospital,no,No concerns
+curasmur,mortality,per_protocol,succinylcholine_1,succinylcholine,1,3,615,,"Out-of-hospital care, until hospital admission (no later time point reported)",prehospital,no,No concerns
+curasmur,cardiac_arrest,itt,rocuronium_1.2,rocuronium,1.2,22,611,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,cardiac_arrest,itt,succinylcholine_1,succinylcholine,1,13,616,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,cardiac_arrest,per_protocol,rocuronium_1.2,rocuronium,1.2,22,609,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,cardiac_arrest,per_protocol,succinylcholine_1,succinylcholine,1,13,615,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,any_hypoxaemia,itt,rocuronium_1.2,rocuronium,1.2,56,613,absolute,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,any_hypoxaemia,itt,succinylcholine_1,succinylcholine,1,61,617,absolute,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,any_hypoxaemia,per_protocol,rocuronium_1.2,rocuronium,1.2,55,610,absolute,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,any_hypoxaemia,per_protocol,succinylcholine_1,succinylcholine,1,61,616,absolute,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,hypotension,itt,rocuronium_1.2,rocuronium,1.2,39,612,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,hypotension,itt,succinylcholine_1,succinylcholine,1,62,616,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,hypotension,per_protocol,rocuronium_1.2,rocuronium,1.2,39,610,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,hypotension,per_protocol,succinylcholine_1,succinylcholine,1,62,615,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,bradycardia_arrhythmia,itt,rocuronium_1.2,rocuronium,1.2,13,612,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,bradycardia_arrhythmia,itt,succinylcholine_1,succinylcholine,1,26,617,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,bradycardia_arrhythmia,per_protocol,rocuronium_1.2,rocuronium,1.2,12,610,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,bradycardia_arrhythmia,per_protocol,succinylcholine_1,succinylcholine,1,26,616,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,aspiration,itt,rocuronium_1.2,rocuronium,1.2,19,612,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,aspiration,itt,succinylcholine_1,succinylcholine,1,21,617,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,aspiration,per_protocol,rocuronium_1.2,rocuronium,1.2,19,610,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,aspiration,per_protocol,succinylcholine_1,succinylcholine,1,21,616,,First 15 minutes after intubation,prehospital,no,No concerns
+curasmur,failed_intubation_rescue,itt,rocuronium_1.2,rocuronium,1.2,11,613,,Out-of-hospital care period,prehospital,no,No concerns
+curasmur,failed_intubation_rescue,itt,succinylcholine_1,succinylcholine,1,4,617,,Out-of-hospital care period,prehospital,no,No concerns
+curasmur,failed_intubation_rescue,per_protocol,rocuronium_1.2,rocuronium,1.2,11,610,,Out-of-hospital care period,prehospital,no,No concerns
+curasmur,failed_intubation_rescue,per_protocol,succinylcholine_1,succinylcholine,1,4,616,,Out-of-hospital care period,prehospital,no,No concerns
+larsen2005,first_attempt_success,itt,rocuronium_0.6,rocuronium,0.6,100,102,,"First attempt: laryngoscopy from 50 s after the relaxant, aiming at intubation exactly 60 s after injection, limited to 30 s",emergency_surgery,yes,Some concerns
+larsen2005,first_attempt_success,itt,succinylcholine_1,succinylcholine,1,102,107,,"First attempt: laryngoscopy from 50 s after the relaxant, aiming at intubation exactly 60 s after injection, limited to 30 s",emergency_surgery,yes,Some concerns
+larsen2005,hypotension,itt,rocuronium_0.6,rocuronium,0.6,17,102,,From induction of anaesthesia to 2 min after tracheal intubation (BP measurement period),emergency_surgery,yes,Some concerns
+larsen2005,hypotension,itt,succinylcholine_1,succinylcholine,1,18,107,,From induction of anaesthesia to 2 min after tracheal intubation (BP measurement period),emergency_surgery,yes,Some concerns
+larsen2005,bradycardia_arrhythmia,itt,rocuronium_0.6,rocuronium,0.6,0,102,,After induction of anaesthesia (end of the window not stated),emergency_surgery,yes,Some concerns
+larsen2005,bradycardia_arrhythmia,itt,succinylcholine_1,succinylcholine,1,1,107,,After induction of anaesthesia (end of the window not stated),emergency_surgery,yes,Some concerns
+larsen2005,failed_intubation_rescue,itt,rocuronium_0.6,rocuronium,0.6,0,102,,"Intubation episode, up to the fourth attempt",emergency_surgery,yes,Some concerns
+larsen2005,failed_intubation_rescue,itt,succinylcholine_1,succinylcholine,1,0,107,,"Intubation episode, up to the fourth attempt",emergency_surgery,yes,Some concerns
+larsen2005,awareness,itt,rocuronium_0.6,rocuronium,0.6,0,102,,Postoperative visit after 24 h,emergency_surgery,yes,Some concerns
+larsen2005,awareness,itt,succinylcholine_1,succinylcholine,1,0,107,,Postoperative visit after 24 h,emergency_surgery,yes,Some concerns
+marsch2011,first_attempt_success,itt,rocuronium_0.6,rocuronium,0.6,165,201,,,icu,no,Some concerns
+marsch2011,first_attempt_success,itt,succinylcholine_1,succinylcholine,1,168,200,,,icu,no,Some concerns
+marsch2011,mortality,itt,rocuronium_0.6,rocuronium,0.6,82,201,,28 days,icu,no,Some concerns
+marsch2011,mortality,itt,succinylcholine_1,succinylcholine,1,73,200,,28 days,icu,no,Some concerns
+marsch2011,cardiac_arrest,itt,rocuronium_0.6,rocuronium,0.6,4,201,,"From the start of the induction sequence to five minutes after completion of the intubation (the window the methods give for haemodynamic consequences of intubation, which the results report in Table 4)",icu,no,Some concerns
+marsch2011,cardiac_arrest,itt,succinylcholine_1,succinylcholine,1,6,200,,"From the start of the induction sequence to five minutes after completion of the intubation (the window the methods give for haemodynamic consequences of intubation, which the results report in Table 4)",icu,no,Some concerns
+marsch2011,severe_hypoxaemia,itt,rocuronium_0.6,rocuronium,0.6,20,195,,At any time between the start of the induction sequence and two minutes after completion of the intubation (as for the primary desaturation outcome),icu,no,Some concerns
+marsch2011,severe_hypoxaemia,itt,succinylcholine_1,succinylcholine,1,20,196,,At any time between the start of the induction sequence and two minutes after completion of the intubation (as for the primary desaturation outcome),icu,no,Some concerns
+marsch2011,any_hypoxaemia,itt,rocuronium_0.6,rocuronium,0.6,66,195,relative,At any time between the start of the induction sequence and two minutes after completion of the intubation,icu,no,Some concerns
+marsch2011,any_hypoxaemia,itt,succinylcholine_1,succinylcholine,1,73,196,relative,At any time between the start of the induction sequence and two minutes after completion of the intubation,icu,no,Some concerns
+marsch2011,hypotension,itt,rocuronium_0.6,rocuronium,0.6,90,201,,From the start of the induction sequence to five minutes after completion of the intubation (haemodynamic consequences of intubation),icu,no,Some concerns
+marsch2011,hypotension,itt,succinylcholine_1,succinylcholine,1,84,200,,From the start of the induction sequence to five minutes after completion of the intubation (haemodynamic consequences of intubation),icu,no,Some concerns
+marsch2011,bradycardia_arrhythmia,itt,rocuronium_0.6,rocuronium,0.6,1,201,,"From the start of the induction sequence to five minutes after completion of the intubation (the window the methods give for haemodynamic consequences of intubation, which the results report in Table 4)",icu,no,Some concerns
+marsch2011,bradycardia_arrhythmia,itt,succinylcholine_1,succinylcholine,1,2,200,,"From the start of the induction sequence to five minutes after completion of the intubation (the window the methods give for haemodynamic consequences of intubation, which the results report in Table 4)",icu,no,Some concerns
+marsch2011,aspiration,itt,rocuronium_0.6,rocuronium,0.6,3,201,,During laryngoscopy,icu,no,Some concerns
+marsch2011,aspiration,itt,succinylcholine_1,succinylcholine,1,4,200,,During laryngoscopy,icu,no,Some concerns
+marsch2011,failed_intubation_rescue,itt,rocuronium_0.6,rocuronium,0.6,0,201,,"Intubation episode, up to the fourth attempt",icu,no,Some concerns
+marsch2011,failed_intubation_rescue,itt,succinylcholine_1,succinylcholine,1,0,200,,"Intubation episode, up to the fourth attempt",icu,no,Some concerns
+sluga2005,first_attempt_success,itt,rocuronium_0.6,rocuronium,0.6,85,90,,the first intubation attempt,emergency_surgery,yes,Some concerns
+sluga2005,first_attempt_success,itt,succinylcholine_1,succinylcholine,1,86,90,,the first intubation attempt,emergency_surgery,yes,Some concerns
+sluga2005,any_hypoxaemia,itt,rocuronium_0.6,rocuronium,0.6,9,90,other,from the start of the induction sequence to 3 min after completion of intubation,emergency_surgery,yes,Some concerns
+sluga2005,any_hypoxaemia,itt,succinylcholine_1,succinylcholine,1,5,90,other,from the start of the induction sequence to 3 min after completion of intubation,emergency_surgery,yes,Some concerns
+sluga2005,failed_intubation_rescue,itt,rocuronium_0.6,rocuronium,0.6,0,90,,up to the second intubation attempt,emergency_surgery,yes,Some concerns
+sluga2005,failed_intubation_rescue,itt,succinylcholine_1,succinylcholine,1,0,90,,up to the second intubation attempt,emergency_surgery,yes,Some concerns

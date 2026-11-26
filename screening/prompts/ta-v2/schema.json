@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["decision", "fails", "trace", "reason"],
+  "properties": {
+    "decision": {"type": "string", "enum": ["include", "exclude", "unsure"]},
+    "fails": {"type": "string", "enum": ["population", "setting", "comparison", "design", "outcomes", "report_type", "none"]},
+    "trace": {"type": "boolean"},
+    "reason": {"type": "string"}
+  }
+}

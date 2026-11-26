@@ -1,0 +1,15 @@
+tool,line
+rob2,D1: Bias arising from the randomization process
+rob2,D2: Bias due to deviations from intended interventions
+rob2,D3: Bias due to missing outcome data
+rob2,D4: Bias in measurement of the outcome
+rob2,D5: Bias in selection of the reported result
+rob2,In the synthesis but not assessed: Marsch 2011: Failed intubation requiring a rescue airway.
+robins,D1: Bias due to confounding
+robins,D2: Bias in classification of interventions
+robins,D3: Bias in selection of participants into the study (or into the analysis)
+robins,D4: Bias due to missing data
+robins,D5: Bias in measurement of the outcome
+robins,D6: Bias in selection of the reported result
+robins,Triage: Part B of ROBINS-I V2. Results judged Critical at triage were not assessed further (dash).
+robins,In the synthesis but not assessed: Simmer 2026: Bradycardia or arrhythmia.

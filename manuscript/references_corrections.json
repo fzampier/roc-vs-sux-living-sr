@@ -1,0 +1,26 @@
+{
+ "bakhsh2026": {
+  "set": {
+   "author": [
+    {
+     "family": "Bakhsh",
+     "given": "Abdullah A"
+    },
+    {
+     "family": "Tsiftsis",
+     "given": "Dimitrios D A"
+    }
+   ]
+  }
+ },
+ "demasi2025": {
+  "rename_family": {
+   "Aggarawal": "Aggarwal"
+  }
+ },
+ "april2026": {
+  "rename_family": {
+   "Demasi": "DeMasi"
+  }
+ }
+}

@@ -1,0 +1,251 @@
+order,record_id,year,pub_type,decision,note
+1,EM2027750509,2023,Article,exclude,
+2,PM24830508,2015,Journal Article; Meta-Analysis,exclude,
+3,EM354175053,2008,Article,exclude,
+4,EM2005527908,2020,Article,exclude,
+5,PM38403817,2024,"Journal Article; Meta-Analysis; Research Support, Non-U.S. Gov't; Systematic Review",exclude,
+6,EM71214881,2013,Conference Abstract,exclude,Pediatric population
+7,EM16028247,1986,Article,exclude,
+8,EMNCT04020172,2019,Clinical Trial,exclude,
+9,EMNCT01749501,2012,Clinical Trial,exclude,Pediatric population
+10,EM72052444,2015,Conference Abstract,exclude,
+11,EM36042028,2003,Article,exclude,
+12,EM354988824,2009,Article,unsure,"Unclear type of study, therefore cannot 100% exclude"
+13,PM19284121,2009,Comparative Study; Journal Article; Randomized Controlled Trial,unsure,Unsure if this is purely elective intubations or does it include emergency intubations?
+14,EM24368171,1994,Letter,unsure,"Not clear what type of study based on abstract, but labelled as letter"
+15,EM646621913,2020,Conference Abstract,exclude,
+16,EM39485554,2004,Article,exclude,
+17,PM9398952,1997,Clinical Trial; Journal Article; Randomized Controlled Trial,exclude,
+18,EM364688087,2012,Article,unsure,Unsure type of study and whether it includes NMBs
+19,PM6503524,1984,English Abstract; Journal Article,exclude,
+20,PM1418277,1992,Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,exclude,
+21,EM355615207,2009,Review,exclude,
+22,EM610852820,2016,Review,exclude,
+23,EM71215493,2013,Conference Abstract,exclude,
+24,EM2011023458,2021,Letter,unsure,"Not clear what type of study based on abstract, but labelled as letter"
+25,EM2011962628,2021,Article,exclude,
+26,EM624013917,2018,Article,exclude,
+27,PM3160516,1985,Journal Article,unsure,Not clear what type of study based on title
+28,EM631845209,2020,Article,exclude,
+29,EM52010384,2012,Article,exclude,
+30,EM41131586,2005,Article,exclude,
+31,PM14017295,1962,Journal Article,unsure,"Not clear what type of study based on title, but does use sux"
+32,EM2005042521,2020,Conference Abstract,exclude,
+33,EM36395158,2003,Letter,exclude,"Not clear what type of study based on abstract, labelled as letter, but not intubation"
+34,CTNCT04125550,2019,Clinical Trial,exclude,
+35,PM8238828,1993,"Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",exclude,Not rocuronium
+36,EM36113338,2003,Letter,unsure,No idea what this is based on title
+37,EM2042097810,2025,Article,exclude,
+38,EM358741124,2010,Review,exclude,This sounds to be a narrative review
+39,EM614625569,2017,Conference Abstract,exclude,
+40,EM16205896,1985,Article,exclude,
+41,EM34538382,2002,Article,exclude,
+42,EM622929836,2018,Conference Abstract,exclude,Obstetrics
+43,EM2022709442,2023,Article,exclude,
+44,EM2021245529,2021,Article,exclude,
+45,EM2046556527,2026,Article,exclude,
+46,EM44292487,2006,Letter,unsure,Unsure what this is
+47,EM40385161,2003,Article,exclude,
+48,EM38698373,2004,Note,exclude,
+49,PM27706117,2017,Journal Article,exclude,
+50,CTNCT07363681,2025,Clinical Trial,exclude,
+51,EM618007249,2016,Conference Abstract,exclude,Wrong NMB
+52,EM370025276,2013,Review,exclude,
+53,EM126444434,1996,Article,exclude,
+54,EM2047810856,2026,Article,exclude,
+55,EM70440038,2010,Conference Abstract,exclude,
+56,CTNCT05716256,2023,Clinical Trial,exclude,
+57,EM53235934,2014,Article,exclude,
+58,PM28323670,2017,Journal Article; Review,exclude,Narrative review
+59,EM2021894733,2023,Article,exclude,Feel safe to exclude based on title
+60,EM15200610,1984,Article,exclude,
+61,EM2015606043,2023,Article,exclude,
+62,EM71084153,2012,Conference Abstract,exclude,
+63,EM2005178905,2020,Article,exclude,
+64,EM2035926288,2024,Letter,unsure,"Unsure about the study, suspect related to use of VL vs DL, but cannot tell"
+65,EM71084750,2012,Conference Abstract,exclude,
+66,EMNCT04909944,2021,Clinical Trial,exclude,
+67,EM613522817,2016,Conference Abstract,exclude,
+68,ICChiCTR-IOR-15005906,2015,Trial registration,exclude,
+69,EM372758402,2014,Article,exclude,
+70,EM26013602,1996,Article,exclude,
+71,EM373375548,2014,Article,exclude,
+72,EM50130066,2008,Article,unsure,Unsure based on the abstract what the outcomes were (just says side effects related to tracheal intubation or sedation)
+73,EM43773127,2006,Article,exclude,
+74,PM8767564,1996,Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,exclude,
+75,EM2013223425,2022,Article,exclude,
+76,EM2020119676,2023,Article,exclude,
+77,EM637190426,2022,Conference Abstract,exclude,
+78,EM70587690,2011,Conference Abstract,exclude,
+79,CTNCT05657756,2022,Clinical Trial,exclude,
+80,EM2048001190,2026,Article,exclude,
+81,EM2032990343,2024,Article,exclude,
+82,CTNCT01661907,2012,Clinical Trial,exclude,
+83,EM606590635,2015,Letter,unsure,"Unclear type of study based on title, but does use NMB; suspect case series"
+84,ICChiCTR2100054279,2021,Trial registration,exclude,
+85,EM2036734183,2024,Article,exclude,
+86,CTNCT04238806,2020,Clinical Trial,exclude,
+87,ICJPRN-UMIN000024858,2016,Trial registration,exclude,
+88,EM602446173,2014,Article,exclude,
+89,PM4259784,1971,Clinical Trial; Journal Article,exclude,Not the right NMB
+90,EM612999407,2016,Review,exclude,Narrative review
+91,EM2035859993,2024,Article,exclude,
+92,EM43715968,2006,Article,exclude,
+93,PM26158245,2015,"Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",exclude,
+94,EM612323448,2015,Article,exclude,
+95,EMNCT07553195,2026,Clinical Trial,exclude,
+96,EM21148848,1991,Article,exclude,
+97,PM22875060,2012,Journal Article,exclude,Obstetrics
+98,PM15542964,2004,Journal Article; Systematic Review,exclude,
+99,EMNCT07182851,2025,Clinical Trial,exclude,
+100,EM41627406,2005,Article,exclude,
+101,PM8678246,1995,Clinical Trial; Journal Article; Randomized Controlled Trial,exclude,Strictly just using sux
+102,EM37279717,2003,Article,exclude,
+103,EM2017635995,2021,Article,exclude,
+104,PM8557014,1995,"Clinical Trial; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",exclude,Just roc
+105,PM31756361,2020,Journal Article,exclude,
+106,EM45003505,2006,Article,exclude,
+107,PM10150697,1994,Journal Article; Review,exclude,
+108,EMNCT03809949,2019,Clinical Trial,exclude,
+109,PM21828342,2011,Journal Article; Multicenter Study,unsure,"Unsure what the adverse events/harms were, as well as the NMBs are unspecified"
+110,EM38586287,2004,Conference Paper,exclude,
+111,EM2034819659,2025,Article,exclude,
+112,EM2011095813,2021,Article,exclude,
+113,CTNCT04619225,2020,Clinical Trial,exclude,
+114,EM2016849692,2022,Article,exclude,
+115,EMNCT06332157,2024,Clinical Trial,exclude,
+116,EMNCT04048226,2019,Clinical Trial,exclude,
+117,EM2019261455,2022,Article,exclude,
+118,EM2020551035,2022,Article,exclude,
+119,EM2027262625,2023,Article,exclude,
+120,EM2011662383,2022,Article,exclude,
+121,EM2011882068,2021,Article,exclude,
+122,EM50167419,2008,Letter,exclude,
+123,PM19624361,2009,Journal Article,exclude,
+124,EM52511808,2013,Article,exclude,Sounds like a narrative review based on title
+125,EM354871001,2009,Review,unsure,Unsure if this also includes use of NMBs for TBI management pre-hospital
+126,EM646620057,2020,Conference Abstract,exclude,
+127,PM26955768,2016,Controlled Clinical Trial; Journal Article,exclude,
+128,EM52807040,2013,Article,unsure,Unless if NMB use was part of this
+129,EM364062411,2012,Article,exclude,pigs as subjects
+130,EM640234272,2023,Article,unsure,"Unsure if sux was also used for this, talks about awareness so one of the harms are studied"
+131,EM38745561,2004,Article,exclude,
+132,PM22701204,2012,Journal Article,exclude,No roc
+133,PM17067136,2006,Comparative Study; Journal Article; Randomized Controlled Trial,exclude,No roc
+134,EM2021061246,2023,Note,unsure,No clue what this is about
+135,EM2043490388,2026,Conference Paper,exclude,
+136,PM39179661,2024,Comparative Study; Journal Article; Randomized Controlled Trial,exclude,
+137,EM2038872365,2025,Article,exclude,
+138,EM2015249143,2021,Article,exclude,
+139,EMNCT05816538,2023,Clinical Trial,exclude,
+140,PM42796264,2026,Comparative Study; Journal Article; Randomized Controlled Trial,exclude,
+141,EM607940403,2016,Article,exclude,
+142,EM2048094824,2026,Article,exclude,
+143,EM636287885,2021,Conference Abstract,exclude,
+144,EM24271657,1994,Article,exclude,
+145,EM2034746719,2024,Letter,exclude,
+146,EM2022465012,2023,Article,exclude,
+147,EM2033183347,2023,Article,unsure,"Unsure what type of surgeries this is (?emergent, elective), also talks about arrhythmia/tachycardia related to roc vs sux"
+148,EM365968906,2012,Article,exclude,
+149,EM2034257535,2024,Article,exclude,
+150,CTNCT04634981,2020,Clinical Trial,exclude,
+151,EM28351294,1998,Review,exclude,
+152,EM643294927,2024,Conference Abstract,exclude,
+153,EMNCT03064633,2017,Clinical Trial,exclude,
+154,ICCTRI/2025/08/093785,2025,Trial registration,exclude,
+155,PM35763277,2022,Journal Article,exclude,
+156,PM39081451,2024,Journal Article,exclude,
+157,PM1951997,1991,Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,exclude,No roc
+158,CTNCT03369782,2017,Clinical Trial,exclude,No sux
+159,CTNCT02539706,2015,Clinical Trial,exclude,
+160,EM2017073899,2022,Article,exclude,
+161,EM2040399381,2025,Article,exclude,
+162,EM2035912155,2025,Article,exclude,
+163,PM10500946,1999,Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,exclude,
+164,EM607407488,2015,Article,exclude,No sux
+165,EM2043730146,2026,Article,exclude,
+166,EM2041717877,2025,Article,exclude,
+167,EM605144006,2015,Article,exclude,
+168,CTNCT01511627,2012,Clinical Trial,exclude,
+169,EM2018231860,2022,Article,exclude,
+170,EM72148869,2015,Conference Abstract,exclude,
+171,EM51375833,2012,Article,exclude,
+172,ICChiCTR2100047154,2021,Trial registration,exclude,
+173,PM27080128,2018,Journal Article; Observational Study,exclude,
+174,EM2019091663,2022,Article,exclude,
+175,EM651118208,2026,Conference Abstract,exclude,"No sux, just roc"
+176,EM12155928,1982,Article,exclude,
+177,EM361487293,2011,Article,exclude,
+178,ICChiCTR2300073782,2023,Trial registration,exclude,
+179,CTNCT06374030,2024,Clinical Trial,unsure,RCT about intubation practices in Dutch Eds; unclear if it looks at NMB use
+180,EM11234019,1980,Article,exclude,
+181,EM36379282,2003,Article,unsure,Unsure if this study ends up requiring intubaiton and use of NMB
+182,PM15892403,2005,"Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",unsure,This is an RCT that looks at intubating conditions comparing sux and roc.
+183,EM624068553,2018,Article,exclude,
+184,PM7772357,1995,"Clinical Trial; Clinical Trial, Phase III; Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",exclude,This is an RCT that compares sux + roc vs roc alone; bundle vs single drug.
+185,EM615036517,2017,Article,exclude,
+186,EM11011315,1981,Article,unsure,"Could be looking at sux and MH, but unclear if roc was looked"
+187,PM12827575,2003,Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,exclude,
+188,EM2034188371,2025,Article,exclude,
+189,EM28447877,1998,Conference Paper,unsure,"Very unclear on what adverse effects were studied, ?NMB related"
+190,EM2045823679,2026,Article,exclude,
+191,EM602564820,2015,Article,exclude,
+192,EM36142293,2002,Article,exclude,
+193,EM2011969702,2021,Article,exclude,
+194,EM620222991,2018,Article,exclude,
+195,EM38596117,2004,Article,include,"RCT comparing mivacurium, roc and sux on intubating conditions. Unclear if it looks at harms."
+196,ICJPRN-UMIN000012431,2013,Trial registration,exclude,
+197,EM2017891328,2022,Conference Abstract,exclude,
+198,EMNCT05620108,2022,Clinical Trial,unsure,Unsure if includes roc and sux
+199,EMNCT06689137,2024,Clinical Trial,exclude,
+200,CTNCT01858467,2013,Clinical Trial,exclude,
+201,EM2031386479,2024,Article,exclude,
+202,EM41607105,2005,Article,exclude,
+203,ICCTRI/2024/08/072257,2024,Trial registration,exclude,
+204,ICKCT0005533,2020,Trial registration,exclude,
+205,PM8099978,1993,Clinical Trial; Comparative Study; English Abstract; Journal Article; Randomized Controlled Trial,exclude,Elective cases
+206,PM15815895,2005,Comparative Study; Journal Article; Randomized Controlled Trial,exclude,
+207,EMNCT02167477,2014,Clinical Trial,exclude,
+208,EM615096014,2018,Article,exclude,
+209,EM2042426726,2025,Article,exclude,
+210,EM2035247979,2024,Conference Abstract,exclude,
+211,EM2016323886,2021,Article,unsure,Unclear if NMB type was studied as one of the factors related to complications; does include harms
+212,EMNCT07093125,2025,Clinical Trial,exclude,
+213,EM2023448693,2023,Conference Abstract,exclude,
+214,ICACTRN12615000838516,2015,Trial registration,exclude,
+215,CTNCT06069219,2023,Clinical Trial,exclude,
+216,PM24049534,2013,Journal Article,exclude,
+217,PM26328787,2016,Journal Article; Randomized Controlled Trial,exclude,
+218,PM9585312,1998,Clinical Trial; Journal Article; Randomized Controlled Trial,exclude,
+219,EM350143271,2006,Letter,unsure,"Unclear if this is review of NMB residual blockade in PACU, does this include sux or just roc? Unclear"
+220,PM9099304,1997,Clinical Trial; Journal Article; Randomized Controlled Trial,unsure,"?RCT looking at intubating conditions with NMB, unclear if uses sux vs roc"
+221,EM33435638,2000,Article,exclude,
+222,EM358619835,2010,Article,exclude,
+223,EM29123643,1998,Article,unsure,"Sounds like an RCT comparing roc and sux, but not 100% sure"
+224,EM2016027826,2022,Article,exclude,
+225,CTNCT01718236,2012,Clinical Trial,exclude,
+226,EM2030624578,2024,Article,exclude,
+227,EM350220570,2007,Article,exclude,
+228,PM21097420,2010,Comparative Study; Journal Article; Randomized Controlled Trial,exclude,
+229,EMNCT00966524,2009,Clinical Trial,exclude,
+230,EM610013105,2016,Article,exclude,
+231,EM359738916,2010,Article,exclude,
+232,EM634008266,2020,Conference Abstract,exclude,
+233,EM364254934,2012,Article,exclude,
+234,PM26242743,2015,"Journal Article; Research Support, Non-U.S. Gov't; Review",exclude,
+235,EMNCT04499027,2020,Clinical Trial,exclude,
+236,EM2037037051,2025,Article,exclude,
+237,EM51491169,2011,Article,exclude,
+238,EM2038311212,2025,Article,unsure,Could be using sux or roc; does not sound like RCT
+239,EMNCT02442128,2015,Clinical Trial,exclude,
+240,EM2006167582,2020,Article,exclude,
+241,EM17011281,1987,Article,exclude,
+242,CTNCT03270696,2017,Clinical Trial,exclude,
+243,EM46505522,2007,Letter,exclude,
+244,EM52557787,2013,Review,exclude,
+245,EM17199607,1986,Article,exclude,
+246,EM2016194474,2021,Article,exclude,
+247,EM355784677,2010,Letter,unsure,"Is this related to NMB, unclear"
+248,EM2039764798,2025,Article,exclude,
+249,EM52122209,2012,Note,unsure,Not sure what the study is based on the title besides involving parlaytics
+250,EM2035969777,2024,Article,exclude,

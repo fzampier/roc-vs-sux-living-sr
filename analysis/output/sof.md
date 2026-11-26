@@ -1,0 +1,22 @@
+# Summary of findings
+
+Rocuronium compared with succinylcholine for emergency tracheal intubation in acutely ill adults. Built by `python3 scripts/grade.py report` (plan `docs/superpowers/plans/2026-11-09-grade.md`); the evidence profiles are in `grade_profiles.md`.
+
+| Outcome | Evidence | Participants (studies) | OR (95% CrI) | Risk with succinylcholine per 1,000 | Risk difference with rocuronium (95% CrI) | Certainty | Comments |
+|------------|--------|----------|----------|--------|------------|-------|---------------------------------|
+| First-attempt intubation success; MID 50 per 1,000 | Randomised | 1,631 (2 RCTs) | 0.80 (0.48 to 1.47) | 808 | 35 fewer per 1,000 (145 fewer to 55 more) | Low | Rocuronium may result in little to no difference in first-attempt success. P(any benefit) 0.15; P(important benefit) 0.03; P(important harm) 0.34. |
+| Mortality (closest to 28 days); MID 20 per 1,000 | Randomised | 401 (1 RCT) | 1.19 (0.80 to 1.78) | 365 | 42 more per 1,000 (49 fewer to 140 more) | Very low | The evidence is very uncertain about the effect of rocuronium on mortality at 28 days. P(any benefit) 0.19; P(important benefit) 0.10; P(important harm) 0.68. CURASMUR 6/610 vs 3/616: prehospital deaths only (post hoc), not 28-day mortality; reported beside the analysis, not pooled. |
+| Peri-intubation cardiac arrest; MID 10 per 1,000 | Randomised | 1,628 (2 RCTs) | 1.28 (0.49 to 2.93) | 26 | 7 more per 1,000 (17 fewer to 66 more) | Very low | The evidence is very uncertain about the effect of rocuronium on peri-intubation cardiac arrest. P(any benefit) 0.28; P(important benefit) 0.07; P(important harm) 0.40. |
+|  | Non-randomised | 8,088 (6 studies) | not pooled | — | not pooled | Very low | The evidence from non-randomised studies is very uncertain about the effect of rocuronium on peri-intubation cardiac arrest. 99 events. Crude counts, rocuronium vs succinylcholine: April 2018 16/1800 vs 16/2275; Bakhsh 2026 8/141 vs 10/201; DeMasi 2025 13/1864 vs 0/475; Li 2021 3/126 vs 4/141; Simmer 2026 6/310 vs 1/124; Wang 2024 15/448 vs 7/183. |
+| Severe hypoxaemia (SpO2 80% or less); MID 30 per 1,000 | Randomised | 391 (1 RCT) | 1.00 (0.53 to 1.95) | 102 | 0 fewer per 1,000 (48 fewer to 83 more) | Very low | The evidence is very uncertain about the effect of rocuronium on severe hypoxaemia. P(any benefit) 0.50; P(important benefit) 0.12; P(important harm) 0.19. |
+| Hypotension or cardiovascular collapse; MID 30 per 1,000 | Randomised | 1,629 (2 RCTs) | 0.83 (0.42 to 1.78) | 239 | 26 fewer per 1,000 (149 fewer to 116 more) | Very low | The evidence is very uncertain about the effect of rocuronium on hypotension or cardiovascular collapse. P(any benefit) 0.74; P(important benefit) 0.46; P(important harm) 0.12. |
+| Awareness with paralysis; MID 10 per 1,000 | Randomised | — | — | — | — | — | No randomised evidence. |
+|  | Non-randomised | 1,360 (3 studies) | not pooled | — | not pooled | Very low | The evidence from non-randomised studies is very uncertain about the effect of rocuronium on awareness with paralysis. 112 events. Crude counts, rocuronium vs succinylcholine: Billups 2019 33/38 vs 0/64; Driver 2023 40/495 vs 26/391; Fuller 2022 10/217 vs 3/155. Adjusted: Driver 2023 OR 1.22 (0.73 to 2.05); Fuller 2022 OR 7.22 (1.39 to 37.58). Fuller 2022: comparator is no rocuronium in the ED (mostly succinylcholine). All three studies point towards more awareness with rocuronium. |
+| Hyperkalaemia; MID 10 per 1,000 | Randomised | — | — | — | — | — | No randomised evidence. |
+|  | Non-randomised | — | — | — | — | — | No study reported hyperkalaemia by agent; four non-randomised studies measured it (Groth 2018, Laurin 2000, Pankey 2022, Wang 2024). |
+
+- OR: rocuronium vs succinylcholine. Risk difference: events more or fewer per 1,000 patients given rocuronium instead of succinylcholine (for first-attempt success, more or fewer successes), rounded to whole numbers. Posterior median and 95% credible interval of the primary Bayesian analysis; unrounded values in ESM 1.
+- Risk with succinylcholine: posterior median baseline risk from a binomial-normal model of the same trials' succinylcholine arms.
+- P(any benefit): posterior probability that rocuronium is better by any amount. P(important benefit) and P(important harm): posterior probability that the risk difference lies beyond the MID in that direction.
+- Non-randomised evidence is in its own row and is not pooled (GRADE 24); counts are crude.
+- Certainty: final GRADE judgements; evidence profiles in ESM 1.

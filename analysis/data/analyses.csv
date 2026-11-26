@@ -1,0 +1,118 @@
+analysis,outcome,family,k,studies,counts,model,tau_prior,tau_scale,mu_sd,baseline_studies,mid,illustrative,status,note
+first_attempt_success:primary,first_attempt_success,primary,2,curasmur;marsch2011,itt;itt,random,half_normal,0.5,1.5,curasmur;marsch2011,5,no,run,
+first_attempt_success:sens1,first_attempt_success,sens1,4,curasmur;larsen2005;marsch2011;sluga2005,itt;itt;itt;itt,random,half_normal,0.5,1.5,curasmur;larsen2005;marsch2011;sluga2005,5,no,run,
+first_attempt_success:sens2,first_attempt_success,sens2,,curasmur;marsch2011,itt;itt,,,,,curasmur;marsch2011,5,,same_as_primary,no result judged High risk of bias
+first_attempt_success:sens3,first_attempt_success,sens3,2,curasmur;marsch2011,per_protocol;itt,random,half_normal,0.5,1.5,curasmur;marsch2011,5,no,run,
+first_attempt_success:sens5_hn025,first_attempt_success,sens5_hn025,2,curasmur;marsch2011,itt;itt,random,half_normal,0.25,1.5,curasmur;marsch2011,5,no,run,
+first_attempt_success:sens5_hn1,first_attempt_success,sens5_hn1,2,curasmur;marsch2011,itt;itt,random,half_normal,1,1.5,curasmur;marsch2011,5,no,run,
+first_attempt_success:sens5_turner,first_attempt_success,sens5_turner,2,curasmur;marsch2011,itt;itt,random,turner,,1.5,curasmur;marsch2011,5,no,run,
+first_attempt_success:sens6,first_attempt_success,sens6,2,curasmur;marsch2011,itt;itt,random,half_normal,0.5,10,curasmur;marsch2011,5,no,run,
+first_attempt_success:sens7,first_attempt_success,sens7,2,curasmur;marsch2011,itt;itt,frequentist,,,,curasmur;marsch2011,5,no,run,
+first_attempt_success:sens9,first_attempt_success,sens9,1,curasmur,itt,fixed,,,1.5,curasmur,5,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+first_attempt_success:dose_ge1,first_attempt_success,dose_ge1,1,curasmur,itt,fixed,,,1.5,curasmur,5,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+first_attempt_success:dose_lt1,first_attempt_success,dose_lt1,1,marsch2011,itt,fixed,,,1.5,marsch2011,5,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+first_attempt_success:setting_icu,first_attempt_success,setting_icu,1,marsch2011,itt,fixed,,,1.5,marsch2011,5,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+first_attempt_success:setting_prehospital,first_attempt_success,setting_prehospital,1,curasmur,itt,fixed,,,1.5,curasmur,5,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+first_attempt_success:trial_larsen2005,first_attempt_success,trial_larsen2005,1,larsen2005,itt,fixed,,,1.5,larsen2005,5,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+first_attempt_success:trial_sluga2005,first_attempt_success,trial_sluga2005,1,sluga2005,itt,fixed,,,1.5,sluga2005,5,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+mortality:primary,mortality,primary,1,marsch2011,itt,fixed,,,1.5,marsch2011,2,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+mortality:sens2,mortality,sens2,,marsch2011,itt,,,,,marsch2011,2,,same_as_primary,no result judged High risk of bias
+mortality:sens6,mortality,sens6,1,marsch2011,itt,fixed,,,10,marsch2011,2,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+mortality:sens7,mortality,sens7,1,marsch2011,itt,frequentist,,,,marsch2011,2,no,run,one trial
+mortality:narrative,mortality,narrative,,curasmur,itt,,,,,curasmur,2,,narrative,"prehospital deaths only (post hoc), not 28-day mortality; reported beside the analysis, not pooled (FGZ 2026-10-25)"
+cardiac_arrest:primary,cardiac_arrest,primary,2,curasmur;marsch2011,itt;itt,random,half_normal,0.5,1.5,curasmur;marsch2011,1,no,run,
+cardiac_arrest:sens2,cardiac_arrest,sens2,,curasmur;marsch2011,itt;itt,,,,,curasmur;marsch2011,1,,same_as_primary,no result judged High risk of bias
+cardiac_arrest:sens3,cardiac_arrest,sens3,2,curasmur;marsch2011,per_protocol;itt,random,half_normal,0.5,1.5,curasmur;marsch2011,1,no,run,
+cardiac_arrest:sens5_hn025,cardiac_arrest,sens5_hn025,2,curasmur;marsch2011,itt;itt,random,half_normal,0.25,1.5,curasmur;marsch2011,1,no,run,
+cardiac_arrest:sens5_hn1,cardiac_arrest,sens5_hn1,2,curasmur;marsch2011,itt;itt,random,half_normal,1,1.5,curasmur;marsch2011,1,no,run,
+cardiac_arrest:sens5_turner,cardiac_arrest,sens5_turner,2,curasmur;marsch2011,itt;itt,random,turner,,1.5,curasmur;marsch2011,1,no,run,
+cardiac_arrest:sens6,cardiac_arrest,sens6,2,curasmur;marsch2011,itt;itt,random,half_normal,0.5,10,curasmur;marsch2011,1,no,run,
+cardiac_arrest:sens7,cardiac_arrest,sens7,2,curasmur;marsch2011,itt;itt,frequentist,,,,curasmur;marsch2011,1,no,run,
+cardiac_arrest:sens9,cardiac_arrest,sens9,1,curasmur,itt,fixed,,,1.5,curasmur,1,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+cardiac_arrest:dose_ge1,cardiac_arrest,dose_ge1,1,curasmur,itt,fixed,,,1.5,curasmur,1,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+cardiac_arrest:dose_lt1,cardiac_arrest,dose_lt1,1,marsch2011,itt,fixed,,,1.5,marsch2011,1,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+cardiac_arrest:setting_icu,cardiac_arrest,setting_icu,1,marsch2011,itt,fixed,,,1.5,marsch2011,1,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+cardiac_arrest:setting_prehospital,cardiac_arrest,setting_prehospital,1,curasmur,itt,fixed,,,1.5,curasmur,1,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+severe_hypoxaemia:primary,severe_hypoxaemia,primary,1,marsch2011,itt,fixed,,,1.5,marsch2011,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+severe_hypoxaemia:sens2,severe_hypoxaemia,sens2,,marsch2011,itt,,,,,marsch2011,3,,same_as_primary,no result judged High risk of bias
+severe_hypoxaemia:sens6,severe_hypoxaemia,sens6,1,marsch2011,itt,fixed,,,10,marsch2011,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+severe_hypoxaemia:sens7,severe_hypoxaemia,sens7,1,marsch2011,itt,frequentist,,,,marsch2011,3,no,run,one trial
+any_hypoxaemia:primary,any_hypoxaemia,primary,2,curasmur;marsch2011,itt;itt,random,half_normal,0.5,1.5,curasmur;marsch2011,3,no,run,
+any_hypoxaemia:sens1,any_hypoxaemia,sens1,3,curasmur;marsch2011;sluga2005,itt;itt;itt,random,half_normal,0.5,1.5,curasmur;marsch2011;sluga2005,3,no,run,
+any_hypoxaemia:sens2,any_hypoxaemia,sens2,,curasmur;marsch2011,itt;itt,,,,,curasmur;marsch2011,3,,same_as_primary,no result judged High risk of bias
+any_hypoxaemia:sens3,any_hypoxaemia,sens3,2,curasmur;marsch2011,per_protocol;itt,random,half_normal,0.5,1.5,curasmur;marsch2011,3,no,run,
+any_hypoxaemia:sens4_absolute,any_hypoxaemia,sens4_absolute,1,curasmur,itt,fixed,,,1.5,curasmur,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+any_hypoxaemia:sens4_relative,any_hypoxaemia,sens4_relative,1,marsch2011,itt,fixed,,,1.5,marsch2011,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+any_hypoxaemia:sens5_hn025,any_hypoxaemia,sens5_hn025,2,curasmur;marsch2011,itt;itt,random,half_normal,0.25,1.5,curasmur;marsch2011,3,no,run,
+any_hypoxaemia:sens5_hn1,any_hypoxaemia,sens5_hn1,2,curasmur;marsch2011,itt;itt,random,half_normal,1,1.5,curasmur;marsch2011,3,no,run,
+any_hypoxaemia:sens5_turner,any_hypoxaemia,sens5_turner,2,curasmur;marsch2011,itt;itt,random,turner,,1.5,curasmur;marsch2011,3,no,run,
+any_hypoxaemia:sens6,any_hypoxaemia,sens6,2,curasmur;marsch2011,itt;itt,random,half_normal,0.5,10,curasmur;marsch2011,3,no,run,
+any_hypoxaemia:sens7,any_hypoxaemia,sens7,2,curasmur;marsch2011,itt;itt,frequentist,,,,curasmur;marsch2011,3,no,run,
+any_hypoxaemia:sens9,any_hypoxaemia,sens9,1,curasmur,itt,fixed,,,1.5,curasmur,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+any_hypoxaemia:dose_ge1,any_hypoxaemia,dose_ge1,1,curasmur,itt,fixed,,,1.5,curasmur,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+any_hypoxaemia:dose_lt1,any_hypoxaemia,dose_lt1,1,marsch2011,itt,fixed,,,1.5,marsch2011,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+any_hypoxaemia:setting_icu,any_hypoxaemia,setting_icu,1,marsch2011,itt,fixed,,,1.5,marsch2011,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+any_hypoxaemia:setting_prehospital,any_hypoxaemia,setting_prehospital,1,curasmur,itt,fixed,,,1.5,curasmur,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+any_hypoxaemia:trial_sluga2005,any_hypoxaemia,trial_sluga2005,1,sluga2005,itt,fixed,,,1.5,sluga2005,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+hypotension:primary,hypotension,primary,2,curasmur;marsch2011,itt;itt,random,half_normal,0.5,1.5,curasmur;marsch2011,3,no,run,
+hypotension:sens1,hypotension,sens1,3,curasmur;larsen2005;marsch2011,itt;itt;itt,random,half_normal,0.5,1.5,curasmur;larsen2005;marsch2011,3,no,run,
+hypotension:sens2,hypotension,sens2,,curasmur;marsch2011,itt;itt,,,,,curasmur;marsch2011,3,,same_as_primary,no result judged High risk of bias
+hypotension:sens3,hypotension,sens3,2,curasmur;marsch2011,per_protocol;itt,random,half_normal,0.5,1.5,curasmur;marsch2011,3,no,run,
+hypotension:sens5_hn025,hypotension,sens5_hn025,2,curasmur;marsch2011,itt;itt,random,half_normal,0.25,1.5,curasmur;marsch2011,3,no,run,
+hypotension:sens5_hn1,hypotension,sens5_hn1,2,curasmur;marsch2011,itt;itt,random,half_normal,1,1.5,curasmur;marsch2011,3,no,run,
+hypotension:sens5_turner,hypotension,sens5_turner,2,curasmur;marsch2011,itt;itt,random,turner,,1.5,curasmur;marsch2011,3,no,run,
+hypotension:sens6,hypotension,sens6,2,curasmur;marsch2011,itt;itt,random,half_normal,0.5,10,curasmur;marsch2011,3,no,run,
+hypotension:sens7,hypotension,sens7,2,curasmur;marsch2011,itt;itt,frequentist,,,,curasmur;marsch2011,3,no,run,
+hypotension:sens9,hypotension,sens9,1,curasmur,itt,fixed,,,1.5,curasmur,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+hypotension:dose_ge1,hypotension,dose_ge1,1,curasmur,itt,fixed,,,1.5,curasmur,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+hypotension:dose_lt1,hypotension,dose_lt1,1,marsch2011,itt,fixed,,,1.5,marsch2011,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+hypotension:setting_icu,hypotension,setting_icu,1,marsch2011,itt,fixed,,,1.5,marsch2011,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+hypotension:setting_prehospital,hypotension,setting_prehospital,1,curasmur,itt,fixed,,,1.5,curasmur,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+hypotension:trial_larsen2005,hypotension,trial_larsen2005,1,larsen2005,itt,fixed,,,1.5,larsen2005,3,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+bradycardia_arrhythmia:primary,bradycardia_arrhythmia,primary,2,curasmur;marsch2011,itt;itt,random,half_normal,0.5,1.5,curasmur;marsch2011,1,no,run,
+bradycardia_arrhythmia:sens1,bradycardia_arrhythmia,sens1,3,curasmur;larsen2005;marsch2011,itt;itt;itt,random,half_normal,0.5,1.5,curasmur;larsen2005;marsch2011,1,no,run,
+bradycardia_arrhythmia:sens2,bradycardia_arrhythmia,sens2,,curasmur;marsch2011,itt;itt,,,,,curasmur;marsch2011,1,,same_as_primary,no result judged High risk of bias
+bradycardia_arrhythmia:sens3,bradycardia_arrhythmia,sens3,2,curasmur;marsch2011,per_protocol;itt,random,half_normal,0.5,1.5,curasmur;marsch2011,1,no,run,
+bradycardia_arrhythmia:sens5_hn025,bradycardia_arrhythmia,sens5_hn025,2,curasmur;marsch2011,itt;itt,random,half_normal,0.25,1.5,curasmur;marsch2011,1,no,run,
+bradycardia_arrhythmia:sens5_hn1,bradycardia_arrhythmia,sens5_hn1,2,curasmur;marsch2011,itt;itt,random,half_normal,1,1.5,curasmur;marsch2011,1,no,run,
+bradycardia_arrhythmia:sens5_turner,bradycardia_arrhythmia,sens5_turner,2,curasmur;marsch2011,itt;itt,random,turner,,1.5,curasmur;marsch2011,1,no,run,
+bradycardia_arrhythmia:sens6,bradycardia_arrhythmia,sens6,2,curasmur;marsch2011,itt;itt,random,half_normal,0.5,10,curasmur;marsch2011,1,no,run,
+bradycardia_arrhythmia:sens7,bradycardia_arrhythmia,sens7,2,curasmur;marsch2011,itt;itt,frequentist,,,,curasmur;marsch2011,1,no,run,
+bradycardia_arrhythmia:sens9,bradycardia_arrhythmia,sens9,1,curasmur,itt,fixed,,,1.5,curasmur,1,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+bradycardia_arrhythmia:dose_ge1,bradycardia_arrhythmia,dose_ge1,1,curasmur,itt,fixed,,,1.5,curasmur,1,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+bradycardia_arrhythmia:dose_lt1,bradycardia_arrhythmia,dose_lt1,1,marsch2011,itt,fixed,,,1.5,marsch2011,1,yes,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+bradycardia_arrhythmia:setting_icu,bradycardia_arrhythmia,setting_icu,1,marsch2011,itt,fixed,,,1.5,marsch2011,1,yes,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+bradycardia_arrhythmia:setting_prehospital,bradycardia_arrhythmia,setting_prehospital,1,curasmur,itt,fixed,,,1.5,curasmur,1,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+bradycardia_arrhythmia:trial_larsen2005,bradycardia_arrhythmia,trial_larsen2005,1,larsen2005,itt,fixed,,,1.5,larsen2005,1,yes,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+aspiration:primary,aspiration,primary,2,curasmur;marsch2011,itt;itt,random,half_normal,0.5,1.5,curasmur;marsch2011,1,no,run,
+aspiration:sens2,aspiration,sens2,,curasmur;marsch2011,itt;itt,,,,,curasmur;marsch2011,1,,same_as_primary,no result judged High risk of bias
+aspiration:sens3,aspiration,sens3,2,curasmur;marsch2011,per_protocol;itt,random,half_normal,0.5,1.5,curasmur;marsch2011,1,no,run,
+aspiration:sens5_hn025,aspiration,sens5_hn025,2,curasmur;marsch2011,itt;itt,random,half_normal,0.25,1.5,curasmur;marsch2011,1,no,run,
+aspiration:sens5_hn1,aspiration,sens5_hn1,2,curasmur;marsch2011,itt;itt,random,half_normal,1,1.5,curasmur;marsch2011,1,no,run,
+aspiration:sens5_turner,aspiration,sens5_turner,2,curasmur;marsch2011,itt;itt,random,turner,,1.5,curasmur;marsch2011,1,no,run,
+aspiration:sens6,aspiration,sens6,2,curasmur;marsch2011,itt;itt,random,half_normal,0.5,10,curasmur;marsch2011,1,no,run,
+aspiration:sens7,aspiration,sens7,2,curasmur;marsch2011,itt;itt,frequentist,,,,curasmur;marsch2011,1,no,run,
+aspiration:sens9,aspiration,sens9,1,curasmur,itt,fixed,,,1.5,curasmur,1,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+aspiration:dose_ge1,aspiration,dose_ge1,1,curasmur,itt,fixed,,,1.5,curasmur,1,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+aspiration:dose_lt1,aspiration,dose_lt1,1,marsch2011,itt,fixed,,,1.5,marsch2011,1,yes,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+aspiration:setting_icu,aspiration,setting_icu,1,marsch2011,itt,fixed,,,1.5,marsch2011,1,yes,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+aspiration:setting_prehospital,aspiration,setting_prehospital,1,curasmur,itt,fixed,,,1.5,curasmur,1,no,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+failed_intubation_rescue:primary,failed_intubation_rescue,primary,2,curasmur;marsch2011,itt;itt,random,half_normal,0.5,1.5,curasmur;marsch2011,1,yes,run,double zero: marsch2011
+failed_intubation_rescue:sens1,failed_intubation_rescue,sens1,4,curasmur;larsen2005;marsch2011;sluga2005,itt;itt;itt;itt,random,half_normal,0.5,1.5,curasmur;larsen2005;marsch2011;sluga2005,1,yes,run,"double zero: larsen2005, marsch2011, sluga2005"
+failed_intubation_rescue:sens2,failed_intubation_rescue,sens2,,curasmur;marsch2011,itt;itt,,,,,curasmur;marsch2011,1,,same_as_primary,no result judged High risk of bias
+failed_intubation_rescue:sens3,failed_intubation_rescue,sens3,2,curasmur;marsch2011,per_protocol;itt,random,half_normal,0.5,1.5,curasmur;marsch2011,1,yes,run,double zero: marsch2011
+failed_intubation_rescue:sens5_hn025,failed_intubation_rescue,sens5_hn025,2,curasmur;marsch2011,itt;itt,random,half_normal,0.25,1.5,curasmur;marsch2011,1,yes,run,double zero: marsch2011
+failed_intubation_rescue:sens5_hn1,failed_intubation_rescue,sens5_hn1,2,curasmur;marsch2011,itt;itt,random,half_normal,1,1.5,curasmur;marsch2011,1,yes,run,double zero: marsch2011
+failed_intubation_rescue:sens5_turner,failed_intubation_rescue,sens5_turner,2,curasmur;marsch2011,itt;itt,random,turner,,1.5,curasmur;marsch2011,1,yes,run,double zero: marsch2011
+failed_intubation_rescue:sens6,failed_intubation_rescue,sens6,2,curasmur;marsch2011,itt;itt,random,half_normal,0.5,10,curasmur;marsch2011,1,yes,run,double zero: marsch2011
+failed_intubation_rescue:sens7,failed_intubation_rescue,sens7,2,curasmur;marsch2011,itt;itt,frequentist,,,,curasmur;marsch2011,1,yes,run,double zero: marsch2011; dropped by meta's Mantel-Haenszel default
+failed_intubation_rescue:sens9,failed_intubation_rescue,sens9,1,curasmur,itt,fixed,,,1.5,curasmur,1,yes,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+failed_intubation_rescue:dose_ge1,failed_intubation_rescue,dose_ge1,1,curasmur,itt,fixed,,,1.5,curasmur,1,yes,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+failed_intubation_rescue:dose_lt1,failed_intubation_rescue,dose_lt1,1,marsch2011,itt,,,,1.5,marsch2011,1,,no_events,"no events in any arm: no information on the odds ratio; counts reported, not modelled"
+failed_intubation_rescue:setting_icu,failed_intubation_rescue,setting_icu,1,marsch2011,itt,,,,1.5,marsch2011,1,,no_events,"no events in any arm: no information on the odds ratio; counts reported, not modelled"
+failed_intubation_rescue:setting_prehospital,failed_intubation_rescue,setting_prehospital,1,curasmur,itt,fixed,,,1.5,curasmur,1,yes,run,one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)
+failed_intubation_rescue:trial_larsen2005,failed_intubation_rescue,trial_larsen2005,1,larsen2005,itt,,,,1.5,larsen2005,1,,no_events,"no events in any arm: no information on the odds ratio; counts reported, not modelled"
+failed_intubation_rescue:trial_sluga2005,failed_intubation_rescue,trial_sluga2005,1,sluga2005,itt,,,,1.5,sluga2005,1,,no_events,"no events in any arm: no information on the odds ratio; counts reported, not modelled"
+awareness:sens1,awareness,sens1,1,larsen2005,itt,,,,1.5,larsen2005,1,,no_events,"no events in any arm: no information on the odds ratio; counts reported, not modelled"
+awareness:trial_larsen2005,awareness,trial_larsen2005,1,larsen2005,itt,,,,1.5,larsen2005,1,,no_events,"no events in any arm: no information on the odds ratio; counts reported, not modelled"
+awareness:nrs,awareness,nrs,,driver2023;fuller2022,adjusted;adjusted,,,,,driver2023;fuller2022,1,,critical,"every adjusted estimate at Critical risk of bias: see nrs_narrative.md; Fuller 2022: comparator is no rocuronium in the ED (mostly succinylcholine), kept and flagged (FGZ 2026-10-25)"

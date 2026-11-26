@@ -1,0 +1,39 @@
+{
+  "version": "ta-v8",
+  "readers": {
+    "glm": {
+      "provider": "zai",
+      "model": "glm-5.3",
+      "params": {
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        }
+      },
+      "max_tokens": 4000,
+      "retry_max_tokens": 8000
+    },
+    "sol": {
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "params": {
+        "response_format": {
+          "type": "json_object"
+        }
+      },
+      "max_tokens_param": "max_completion_tokens",
+      "max_tokens": 4000,
+      "retry_max_tokens": 8000
+    }
+  },
+  "claude": {
+    "runs_in": "Claude Code session (no API)",
+    "model": "claude-opus-5-5",
+    "stages": {
+      "claude-reader": "calibration set only; reader_system.md",
+      "adjudicator": "reader_system.md + adjudicator_addendum.md"
+    },
+    "instructions": "claude_code.md"
+  },
+  "notes": "ta-v8 is ta-v7 on OpenAI's standard (default) service tier: same model (`gpt-6.1-sol`), prompts and reader settings. Flex had no capacity on 2026-10-05 (HTTP 429 'insufficient resources', retry-after 300 s), and OpenAI's Flex guide recommends retrying on standard processing. The service tier sets price and priority; it is not a model setting, so the ta-v7 calibration applies (FGZ, 2026-10-05; changes log). Criteria text identical to ta-v1; claude_code.md differs only in the folder name."
+}

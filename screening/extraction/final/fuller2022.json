@@ -1,0 +1,1603 @@
+{
+ "study": "fuller2022",
+ "stratum": "nrs",
+ "fields": {
+  "airway/laryngoscope": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "airway/operator_experience": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "airway/operator_profession": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "airway/opioid": {
+   "value": "Fentanyl after intubation (post-intubation phase, whole cohort): 331/388 (85.3%); cumulative dose median 400 mcg (IQR 200-750), 5.0 mcg/kg (IQR 2.0-9.1). No opioid reported among the RSI drugs.",
+   "doc": "D1",
+   "page": 19,
+   "quote": "5.0 (2.0 – 9.1) Weight-Based Dose (mcg/kg) Propofol, n (%) 400 (200 - 750) Cumulative Dose (mcg) Fentanyl, n (%) 331 (85.3)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "Post-intubation fentanyl in 331 patients (85.3%).",
+   "reader_b": "Fentanyl given in the post-intubation phase: 331/388 (85.3%); cumulative dose 400 mcg (IQR 200-750), weight-based 1.17 mcg/kg (IQR 1.00-1.39)"
+  },
+  "airway/other_cointerventions": {
+   "value": "Post-intubation ED sedation (whole cohort, Table 2): propofol 304/388 (78.4%), midazolam 96 (24.7%), ketamine 41 (10.6%), dexmedetomidine 37 (9.5%), lorazepam 20 (5.2%); deep sedation (RASS -3 to -5 or SAS 1-3) 194 (50.0%). Patients were enrolled in the ED-SED Pilot Trial, a before-and-after trial implementing ED-based targeted sedation after intubation.",
+   "doc": "D1",
+   "page": 5,
+   "quote": "Medications during the post-intubation phase of care included fentanyl, propofol, midazolam, dexmedetomidine, lorazepam, ketamine, etomidate, haloperidol, and neuromuscular blockers.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Parent trial examined implementation of ED-based targeted sedation after intubation.",
+   "reader_b": "Post-intubation analgosedation: fentanyl, propofol, midazolam, dexmedetomidine, lorazepam, ketamine, etomidate, haloperidol; depth of sedation recorded with RASS or SAS; patients participated in a before-and-after targeted sedation (ED-SED) trial"
+  },
+  "airway/preoxygenation": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "airway/sugammadex": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/age_iqr_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/age_iqr_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/age_mean": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/age_median": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/age_sd": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/dose": {
+   "value": "At RSI (217 patients): median 100 mg (IQR 100-100), 1.17 mg/kg (IQR 1.00-1.39). Additional post-RSI bolus (16 patients; Table 2, page 20): median 100 mg (IQR 53-100), 0.87 mg/kg (IQR 0.63-1.08).",
+   "doc": "D1",
+   "page": 19,
+   "quote": "1.17 (1.00 – 1.39) Weight-Based Dose (mg/kg) ED Post-Intubation Variables 100 (100 - 100) Dose (mg) 217 (55.9) Weight-Based Dose (mg/kg) Rocuronium, n (%)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "RSI: median 100 mg (IQR 100–100), 1.17 mg/kg (IQR 1.00–1.39).",
+   "reader_b": "100 mg (median, IQR 100-120); weight-based dose 1.32 mg/kg (IQR 1.12-1.51) for rapid sequence intubation"
+  },
+  "groups/rocuronium/haemodynamics": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/indication": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/induction_agent": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/male_n": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/n": {
+   "value": 230,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Among patients who received rocuronium, 5.5% (n= 12/230) experienced AWP",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "230",
+   "reader_b": "230"
+  },
+  "groups/rocuronium/severity": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/vasopressor_n": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/age_iqr_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/age_iqr_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/age_mean": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/age_median": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/age_sd": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/dose": {
+   "value": "At RSI (155 patients): median 100 mg (IQR 100-120), 1.32 mg/kg (IQR 1.12-1.51).",
+   "doc": "D1",
+   "page": 19,
+   "quote": "100 (100 - 120) 1.32 (1.12 - 1.51) Dose (mg) 155 (39.9) 1.30 (1.09 - 1.66) Weight-Based Dose (mg/kg) Succinylcholine, n (%)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "RSI: median 100 mg (IQR 100–120), 1.32 mg/kg (IQR 1.12–1.51).",
+   "reader_b": "100 mg (median, IQR 100-150); weight-based dose 1.30 mg/kg (IQR 1.09-1.66) for rapid sequence intubation"
+  },
+  "groups/succinylcholine/haemodynamics": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/indication": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/induction_agent": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/male_n": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/n": {
+   "value": 155,
+   "doc": "D1",
+   "page": 19,
+   "quote": "155 (39.9)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "155",
+   "reader_b": "155"
+  },
+  "groups/succinylcholine/severity": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/vasopressor_n": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "study/comparator_composition": {
+   "value": "Analysed contrast is any ED rocuronium exposure, at RSI or as a post-intubation bolus (n=230), vs no ED rocuronium (n=158); not a head-to-head rocuronium vs succinylcholine comparison. At RSI, 217 received rocuronium and 155 succinylcholine (Table 2); 16 received a post-RSI rocuronium bolus, and some succinylcholine-RSI patients later received rocuronium (D2 eTable 2); 16 patients with missing neuromuscular-blocker data were included.",
+   "doc": "D1",
+   "page": 7,
+   "quote": "Among patients who received rocuronium, 5.5% (n= 12/230) experienced AWP, compared to 0.6% (n= 1/158) among patients who did not receive rocuronium in the ED",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Rocuronium exposure during intubation or post-intubation care versus no rocuronium exposure. Separately, succinylcholine recipients for RSI are reported; these are not identical to the no-rocuronium comparator and may also receive post-intubation rocuronium.",
+   "reader_b": "Patients who received rocuronium in the ED (during intubation or the post-intubation period) compared with patients who did not receive rocuronium in the ED; 155 patients received succinylcholine (the study is not a head-to-head rocuronium vs succinylcholine comparison)"
+  },
+  "study/countries": {
+   "value": "United States (country not named; sites not named; author and institution addresses in MO, IA and NJ)",
+   "doc": "D1",
+   "page": 1,
+   "quote": "Departments of Anesthesiology and Emergency Medicine, Division of Critical Care, Washington University School of Medicine in St. Louis, St. Louis, MO 63110",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "United States"
+  },
+  "study/data_source": {
+   "value": "ED-SED Pilot Trial (ClinicalTrials.gov NCT04410783), a multicentre prospective before-and-after pilot trial of ED-based targeted sedation; data abstracted from the electronic medical record into REDCap.",
+   "doc": "D1",
+   "page": 4,
+   "quote": "This was an a priori planned secondary analysis of AWP events collected during the EDSED Pilot Trial, a multicenter, prospective, before-and-after pilot and feasibility trial",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "ED-SED Pilot Trial (NCT04410783); electronic medical record data collated in REDCap.",
+   "reader_b": "ED-SED Pilot Trial (ClinicalTrials.gov NCT04410783)"
+  },
+  "study/design": {
+   "value": "secondary_analysis_of_trial",
+   "doc": "D1",
+   "page": 2,
+   "quote": "Design: An a priori planned secondary analysis of a multicenter, prospective, before-and-after clinical trial.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "secondary_analysis_of_trial",
+   "reader_b": "prospective_cohort"
+  },
+  "study/exclusion_criteria": {
+   "value": "Acute neurologic injury (acute ischemic stroke, intracranial hemorrhage, traumatic brain injury, sudden cardiac arrest, status epilepticus, fulminant hepatic failure, drug overdose); death or transition to comfort measures within 24 hours; transfer from the ED directly to the OR; transfer to another hospital; chronic/home mechanical ventilation.",
+   "doc": "D1",
+   "page": 4,
+   "quote": "The exclusion criteria were: 1) acute neurologic injury (acute ischemic stroke, intracranial hemorrhage, traumatic brain injury, sudden cardiac arrest, status epilepticus, fulminant hepatic failure, and drug overdose); 2) death or transition to comfort measures within 24 hours",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Acute neurologic injury (ischemic stroke, intracranial hemorrhage, traumatic brain injury, sudden cardiac arrest, status epilepticus, fulminant hepatic failure or drug overdose); death or comfort measures within 24 hours; direct ED-to-OR transfer; transfer to another hospital; chronic/home ventilation.",
+   "reader_b": "Acute neurologic injury (acute ischemic stroke, intracranial hemorrhage, traumatic brain injury, sudden cardiac arrest, status epilepticus, fulminant hepatic failure, drug overdose); death or transition to comfort measures within 24 hours; transfer from the ED directly to the OR; transfer to another hospital; chronic/home mechanical ventilation"
+  },
+  "study/inclusion_criteria": {
+   "value": "Consecutive mechanically ventilated ED patients aged >=18 years, ventilated in the ED via an endotracheal tube, who received a neuromuscular blocker (during RSI or the post-intubation phase); 16 patients with missing data on neuromuscular-blocker receipt (mostly intubated at transferring EDs) were also included.",
+   "doc": "D1",
+   "page": 4,
+   "quote": "Patients were eligible if they: 1) were age ≥ 18 years; 2) received mechanical ventilation in the ED via an endotracheal tube; and 3) received a neuromuscular blocker (i.e. during rapid sequence intubation or the post-intubation phase of care).",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Consecutive adults aged ≥18 years receiving mechanical ventilation via an endotracheal tube in the ED and neuromuscular blockade during intubation or post-intubation care; patients with missing blocker data were also included.",
+   "reader_b": "Age >= 18 years; received mechanical ventilation in the ED via an endotracheal tube; received a neuromuscular blocker (during rapid sequence intubation or the post-intubation phase of care)"
+  },
+  "study/recruitment_end": {
+   "value": "2021-08",
+   "doc": "D1",
+   "page": 4,
+   "quote": "The study was conducted at three academic, tertiary medical centers from September 2020 to August 2021.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "2021-08",
+   "reader_b": "2021-08"
+  },
+  "study/recruitment_start": {
+   "value": "2020-09",
+   "doc": "D1",
+   "page": 4,
+   "quote": "The study was conducted at three academic, tertiary medical centers from September 2020 to August 2021.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "2020-09",
+   "reader_b": "2020-09"
+  },
+  "study/setting": {
+   "value": [
+    "emergency_department"
+   ],
+   "doc": "D1",
+   "page": 2,
+   "quote": "Setting: The ED of three academic medical centers.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "emergency_department",
+   "reader_b": "emergency_department"
+  },
+  "study/site_names": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "study/sites": {
+   "value": 3,
+   "doc": "D1",
+   "page": 4,
+   "quote": "The study was conducted at three academic, tertiary medical centers from September 2020 to August 2021.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "3",
+   "reader_b": "3"
+  },
+  "outcomes/anaphylaxis/adjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/adjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/adjusted/covariates": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/adjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/adjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/adjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/adjusted/method": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/counts/rocuronium/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/counts/rocuronium/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/counts/succinylcholine/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/counts/succinylcholine/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/definition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/status": {
+   "value": "not_reported",
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "not_reported",
+   "reader_b": "not_reported"
+  },
+  "outcomes/anaphylaxis/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/unadjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/unadjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/unadjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/unadjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/unadjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/adjusted/ci_high": {
+   "value": 37.58,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Exposure to rocuronium in the ED was a statistically significant predictor of AWP (adjusted odds ratio, 7.22; 95% CI, 1.39 – 37.58",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "37.58"
+  },
+  "outcomes/awareness/adjusted/ci_low": {
+   "value": 1.39,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Exposure to rocuronium in the ED was a statistically significant predictor of AWP (adjusted odds ratio, 7.22; 95% CI, 1.39 – 37.58",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "1.39"
+  },
+  "outcomes/awareness/adjusted/covariates": {
+   "value": "illness severity (SOFA score); depth of ED sedation (deep versus light); age (exposure: ED rocuronium during intubation or post-intubation period)",
+   "doc": "D1",
+   "page": 6,
+   "quote": "1) illness severity (i.e. SOFA score); 2) ED exposure to rocuronium (during intubation or post-intubation period); 3) depth of ED sedation (deep versus light); and 4) age",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "illness severity (SOFA score); ED exposure to rocuronium (during intubation or post-intubation period); depth of ED sedation (deep versus light); age"
+  },
+  "outcomes/awareness/adjusted/direction": {
+   "value": "roc_vs_sux",
+   "doc": "D1",
+   "page": 7,
+   "quote": "Exposure to rocuronium in the ED was a statistically significant predictor of AWP (adjusted odds ratio, 7.22; 95% CI, 1.39 – 37.58",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "roc_vs_sux"
+  },
+  "outcomes/awareness/adjusted/estimate": {
+   "value": 7.22,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Exposure to rocuronium in the ED was a statistically significant predictor of AWP (adjusted odds ratio, 7.22; 95% CI, 1.39 – 37.58",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "7.22"
+  },
+  "outcomes/awareness/adjusted/measure": {
+   "value": "OR",
+   "doc": "D1",
+   "page": 7,
+   "quote": "Exposure to rocuronium in the ED was a statistically significant predictor of AWP (adjusted odds ratio, 7.22; 95% CI, 1.39 – 37.58",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "OR"
+  },
+  "outcomes/awareness/adjusted/method": {
+   "value": "multivariable logistic regression with Firth's bias-reducing penalized likelihood",
+   "doc": "D1",
+   "page": 6,
+   "quote": "we used multivariable logistic regression with Firth’s bias-reducing penalized likelihood method",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "multivariable logistic regression with Firth's bias-reducing penalized likelihood method"
+  },
+  "outcomes/awareness/counts/rocuronium/events": {
+   "value": 10,
+   "doc": "D1",
+   "page": 19,
+   "quote": "10 (76.9)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "10",
+   "reader_b": "12"
+  },
+  "outcomes/awareness/counts/rocuronium/total": {
+   "value": 217,
+   "doc": "D1",
+   "page": 19,
+   "quote": "217 (55.9)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "217",
+   "reader_b": "230"
+  },
+  "outcomes/awareness/counts/succinylcholine/events": {
+   "value": 3,
+   "doc": "D1",
+   "page": 19,
+   "quote": "3 (23.1)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "3",
+   "reader_b": "1"
+  },
+  "outcomes/awareness/counts/succinylcholine/total": {
+   "value": 155,
+   "doc": "D1",
+   "page": 19,
+   "quote": "155 (39.9)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "155",
+   "reader_b": "158"
+  },
+  "outcomes/awareness/definition": {
+   "value": "possible or definite awareness with paralysis: reported memory of wakeful paralysis after losing consciousness or before unconsciousness (paralysis during intubation), assessed with the modified Brice questionnaire and ICU Memory Tool, adjudicated by agreement of at least 2 of 3 independent reviewers",
+   "doc": "D1",
+   "page": 5,
+   "quote": "To be considered for a possible AWP event, patients had to report a memory of wakeful paralysis, which could have occurred after losing consciousness (i.e. waking up while under paralysis) or before unconsciousness (i.e. memory of paralysis during intubation)",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Possible or definite awareness with paralysis, assessed using the modified Brice questionnaire and ICU Memory Tool and adjudicated by agreement of at least two of three reviewers; includes wakeful paralysis before unconsciousness or after losing consciousness.",
+   "reader_b": "memory of wakeful paralysis after losing consciousness (waking up while under paralysis) or before unconsciousness (memory of paralysis during intubation), assessed with the modified Brice questionnaire and adjudicated by three expert reviewers"
+  },
+  "outcomes/awareness/status": {
+   "value": "reported",
+   "doc": "D1",
+   "page": 7,
+   "quote": "After adjudication, the proportion of patients experiencing AWP was 3.4% (13/388; (95% CI 1.8% to 5.7%).",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "reported",
+   "reader_b": "reported"
+  },
+  "outcomes/awareness/time_window": {
+   "value": "assessed after extubation, before hospital discharge or by telephone follow-up after discharge",
+   "doc": "D1",
+   "page": 5,
+   "quote": "AWP was assessed by study team member after extubation, and occurred either before hospital discharge or via telephone follow up after discharge.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Recall of intubation or subsequent wakeful paralysis; assessed after extubation, before hospital discharge or by telephone after discharge.",
+   "reader_b": "assessed after extubation, before hospital discharge or by telephone follow up after discharge"
+  },
+  "outcomes/awareness/unadjusted/ci_high": {
+   "value": 67.15,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Among patients who received rocuronium, 5.5% (n= 12/230) experienced AWP, compared to 0.6% (n= 1/158) among patients who did not receive rocuronium in the ED [odds ratio, 8.64; 95% confidence interval (CI) 1.11 to 67.15",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "67.15"
+  },
+  "outcomes/awareness/unadjusted/ci_low": {
+   "value": 1.11,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Among patients who received rocuronium, 5.5% (n= 12/230) experienced AWP, compared to 0.6% (n= 1/158) among patients who did not receive rocuronium in the ED [odds ratio, 8.64; 95% confidence interval (CI) 1.11 to 67.15",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "1.11"
+  },
+  "outcomes/awareness/unadjusted/direction": {
+   "value": "roc_vs_sux",
+   "doc": "D1",
+   "page": 7,
+   "quote": "Among patients who received rocuronium, 5.5% (n= 12/230) experienced AWP, compared to 0.6% (n= 1/158) among patients who did not receive rocuronium in the ED [odds ratio, 8.64; 95% confidence interval (CI) 1.11 to 67.15",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "roc_vs_sux"
+  },
+  "outcomes/awareness/unadjusted/estimate": {
+   "value": 8.64,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Among patients who received rocuronium, 5.5% (n= 12/230) experienced AWP, compared to 0.6% (n= 1/158) among patients who did not receive rocuronium in the ED [odds ratio, 8.64; 95% confidence interval (CI) 1.11 to 67.15",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "8.64"
+  },
+  "outcomes/awareness/unadjusted/measure": {
+   "value": "OR",
+   "doc": "D1",
+   "page": 7,
+   "quote": "Among patients who received rocuronium, 5.5% (n= 12/230) experienced AWP, compared to 0.6% (n= 1/158) among patients who did not receive rocuronium in the ED [odds ratio, 8.64; 95% confidence interval (CI) 1.11 to 67.15",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "OR"
+  },
+  "outcomes/bradycardia_arrhythmia/adjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/adjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/adjusted/covariates": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/adjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/adjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/adjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/adjusted/method": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/counts/rocuronium/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/counts/rocuronium/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/counts/succinylcholine/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/counts/succinylcholine/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/definition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/status": {
+   "value": "not_reported",
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "not_reported",
+   "reader_b": "not_reported"
+  },
+  "outcomes/bradycardia_arrhythmia/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/unadjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/unadjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/unadjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/unadjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/unadjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/adjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/adjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/adjusted/covariates": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/adjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/adjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/adjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/adjusted/method": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/counts/rocuronium/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/counts/rocuronium/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/counts/succinylcholine/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/counts/succinylcholine/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/definition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/status": {
+   "value": "not_reported",
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "not_reported",
+   "reader_b": "not_reported"
+  },
+  "outcomes/cardiac_arrest/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/unadjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/unadjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/unadjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/unadjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/unadjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/adjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/adjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/adjusted/covariates": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/adjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/adjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/adjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/adjusted/method": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/counts/rocuronium/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/counts/rocuronium/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/counts/succinylcholine/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/counts/succinylcholine/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/definition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/status": {
+   "value": "not_reported",
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "not_reported",
+   "reader_b": "not_reported"
+  },
+  "outcomes/hyperkalaemia/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/unadjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/unadjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/unadjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/unadjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/unadjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/adjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/adjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/adjusted/covariates": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/adjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/adjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/adjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/adjusted/method": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/counts/rocuronium/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/counts/rocuronium/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/counts/succinylcholine/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/counts/succinylcholine/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/definition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/status": {
+   "value": "not_reported",
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "not_reported",
+   "reader_b": "not_reported"
+  },
+  "outcomes/malignant_hyperthermia/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/unadjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/unadjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/unadjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/unadjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/unadjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  }
+ },
+ "pending": [],
+ "notes": {
+  "sol characteristics": "The analysis compares any rocuronium exposure (230 patients) with no rocuronium exposure (158 patients), not a clean rocuronium-versus-succinylcholine comparison. Table 2 reports 217 RSI rocuronium recipients, 155 RSI succinylcholine recipients and 16 recipients of additional post-RSI rocuronium; groups can overlap. D2 documents patients receiving both agents. Baseline characteristics and induction agents are reported by awareness status, not blocker group, so group-specific fields are left null. Sixteen patients with missing neuromuscular-blocker receipt data were included. Site affiliations are listed, but the three participating sites and study country are not explicitly identified.",
+  "deepseek characteristics": "D1 is the main report. The study is an a priori planned secondary analysis of the ED-SED Pilot Trial (NCT04410783), reported by its authors as a prospective cohort study. Country is not stated verbatim; the three study sites are US academic centers (author affiliations give St. Louis, MO; Iowa City, IA; Camden, NJ), and no separate site-name list is given, so site_names is left null. The paper's adult groups are defined by ED rocuronium exposure (rocuronium 230 vs no rocuronium 158; 230+158=388), not by rocuronium vs succinylcholine; Table 2 reports 217 patients given rocuronium for rapid sequence intubation and 155 given succinylcholine. Baseline characteristics (age, sex, severity, haemodynamics, vasopressors, indication, induction agents) are reported only for the whole cohort and by awareness-with-paralysis status, not by neuromuscular blocker, so the per-group baseline fields are null: whole cohort age median 60 (IQR 45-72), 240/388 male (148 female, 38.1%), SOFA median 4.0 (3.0-7.0), mean arterial pressure 98.8 (SD 24.3) mmHg, vasopressor infusion 150/388 (38.7%), indication trauma 81 (20.9%)/medical 307 (79.1%), etomidate 235 (60.6%) and ketamine 131 (33.8%) as rapid-sequence induction agents. Airway details (laryngoscope type, operator, preoxygenation, sugammadex) are not reported.",
+  "sol outcomes": "{\"value\": \"Awareness counts describe groups defined by the paralytic given for RSI: rocuronium 10/217 and succinylcholine 3/155 (D1 Table 2, page 19). The table text layer separates row labels and numerical cells; counts were read from the page image. These groups are not exclusive with respect to subsequent exposure: two succinylcholine-intubated awareness patients subsequently received rocuronium (D2 eTable 3). The main reported comparison instead uses any rocuronium exposure during intubation or post-intubation care (12/230) versus no rocuronium exposure (1/158), not a succinylcholine-only comparator. Its unadjusted OR is 8.64 (95% CI 1.11–67.15), and its adjusted OR is 7.22 (1.39–37.58), using Firth penalized multivariable logistic regression with age, SOFA score and ED sedation depth (deep versus light). These estimates were not entered as direct rocuronium-versus-succinylcholine estimates. Deaths in hospital were included in the primary awareness denominator. The brief cardiac arrest mentioned in D2 is a presenting clinical scenario, not a reported peri-intubation outcome.\", \"doc\": \"D1\", \"page\": 7, \"quote\": \"Among patients who received rocuronium, 5.5% (n= 12/230) experienced AWP, compared to 0.6% (n= 1/158) among patients who did not receive rocuronium in the ED\", \"where\": \"text\"}",
+  "deepseek outcomes": "Only awareness with paralysis (AWP) is reported out of the requested harms; peri-intubation cardiac arrest, bradycardia/arrhythmia, hyperkalaemia, anaphylaxis and malignant hyperthermia are not reported as outcomes. The study compares patients who received rocuronium in the ED (n=230) with patients who did NOT receive rocuronium in the ED (n=158); it gives no separate AWP counts for succinylcholine, so the 1/158 'no rocuronium' counts are placed under succinylcholine, and the 12/230 rocuronium counts are from the reported 5.5% (n=12/230) vs 0.6% (n=1/158). The same counts and unadjusted OR 8.64 (1.11-67.15) also appear in the abstract (D1 p.3). The adjusted OR 7.22 (1.39-37.58) is from the Firth-penalised multivariable logistic regression (Table 3, D1 p.21)."
+ },
+ "dropped": {},
+ "arm_renames": {},
+ "prompt_version": "ex-v2",
+ "run": "screening/runs/ex-v2",
+ "readers": [
+  "sol",
+  "deepseek"
+ ]
+}

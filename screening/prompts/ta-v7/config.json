@@ -1,0 +1,40 @@
+{
+  "version": "ta-v7",
+  "readers": {
+    "glm": {
+      "provider": "zai",
+      "model": "glm-5.3",
+      "params": {
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        }
+      },
+      "max_tokens": 4000,
+      "retry_max_tokens": 8000
+    },
+    "sol": {
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "params": {
+        "response_format": {
+          "type": "json_object"
+        },
+        "service_tier": "flex"
+      },
+      "max_tokens_param": "max_completion_tokens",
+      "max_tokens": 4000,
+      "retry_max_tokens": 8000
+    }
+  },
+  "claude": {
+    "runs_in": "Claude Code session (no API)",
+    "model": "claude-opus-5-5",
+    "stages": {
+      "claude-reader": "calibration set only; reader_system.md",
+      "adjudicator": "reader_system.md + adjudicator_addendum.md"
+    },
+    "instructions": "claude_code.md"
+  },
+  "notes": "ta-v7 calibrates GPT-6.1 Sol (`gpt-6.1-sol`, OpenAI) as a candidate third reader (changes log, 2026-10-04 23:01 MDT). The glm entry repeats ta-v5's GLM 5.3 settings only because a prompt configures two readers. Flex tier (half price, slower) in calibration and in any full-run use, so the settings stay identical. gpt-6.1-sol accepts only the default temperature (1), needs max_completion_tokens (which includes reasoning tokens) and returns no system_fingerprint (API responses, 2026-10-04). Criteria text identical to ta-v1; claude_code.md differs only in the folder name."
+}

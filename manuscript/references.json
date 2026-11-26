@@ -1,0 +1,5086 @@
+[
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "prisma2020",
+  "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+  "author": [
+   {
+    "family": "Page",
+    "given": "Matthew J"
+   },
+   {
+    "family": "McKenzie",
+    "given": "Joanne E"
+   },
+   {
+    "family": "Bossuyt",
+    "given": "Patrick M"
+   },
+   {
+    "family": "Boutron",
+    "given": "Isabelle"
+   },
+   {
+    "family": "Hoffmann",
+    "given": "Tammy C"
+   },
+   {
+    "family": "Mulrow",
+    "given": "Cynthia D"
+   },
+   {
+    "family": "Shamseer",
+    "given": "Larissa"
+   },
+   {
+    "family": "Tetzlaff",
+    "given": "Jennifer M"
+   },
+   {
+    "family": "Akl",
+    "given": "Elie A"
+   },
+   {
+    "family": "Brennan",
+    "given": "Sue E"
+   },
+   {
+    "family": "Chou",
+    "given": "Roger"
+   },
+   {
+    "family": "Glanville",
+    "given": "Julie"
+   },
+   {
+    "family": "Grimshaw",
+    "given": "Jeremy M"
+   },
+   {
+    "family": "Hróbjartsson",
+    "given": "Asbjørn"
+   },
+   {
+    "family": "Lalu",
+    "given": "Manoj M"
+   },
+   {
+    "family": "Li",
+    "given": "Tianjing"
+   },
+   {
+    "family": "Loder",
+    "given": "Elizabeth W"
+   },
+   {
+    "family": "Mayo-Wilson",
+    "given": "Evan"
+   },
+   {
+    "family": "McDonald",
+    "given": "Steve"
+   },
+   {
+    "family": "McGuinness",
+    "given": "Luke A"
+   },
+   {
+    "family": "Stewart",
+    "given": "Lesley A"
+   },
+   {
+    "family": "Thomas",
+    "given": "James"
+   },
+   {
+    "family": "Tricco",
+    "given": "Andrea C"
+   },
+   {
+    "family": "Welch",
+    "given": "Vivian A"
+   },
+   {
+    "family": "Whiting",
+    "given": "Penny"
+   },
+   {
+    "family": "Moher",
+    "given": "David"
+   }
+  ],
+  "container-title-short": "BMJ",
+  "container-title": "BMJ (Clinical research ed.)",
+  "publisher-place": "England",
+  "ISSN": "0959-8138",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     29
+    ]
+   ]
+  },
+  "page": "n71",
+  "volume": "372",
+  "PMID": "33782057",
+  "PMCID": "PMC8005924",
+  "DOI": "10.1136/bmj.n71",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "prismas2021",
+  "title": "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews",
+  "author": [
+   {
+    "family": "Rethlefsen",
+    "given": "Melissa L"
+   },
+   {
+    "family": "Kirtley",
+    "given": "Shona"
+   },
+   {
+    "family": "Waffenschmidt",
+    "given": "Siw"
+   },
+   {
+    "family": "Ayala",
+    "given": "Ana Patricia"
+   },
+   {
+    "family": "Moher",
+    "given": "David"
+   },
+   {
+    "family": "Page",
+    "given": "Matthew J"
+   },
+   {
+    "family": "Koffel",
+    "given": "Jonathan B"
+   },
+   {
+    "family": "PRISMA-S Group"
+   }
+  ],
+  "container-title-short": "Syst Rev",
+  "container-title": "Systematic reviews",
+  "publisher-place": "England",
+  "ISSN": "2046-4053",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     1,
+     26
+    ]
+   ]
+  },
+  "page": "39",
+  "volume": "10",
+  "issue": "1",
+  "PMID": "33499930",
+  "PMCID": "PMC7839230",
+  "DOI": "10.1186/s13643-020-01542-z",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "prismalsr2024",
+  "title": "Extension of the PRISMA 2020 statement for living systematic reviews (PRISMA-LSR): checklist and explanation",
+  "author": [
+   {
+    "family": "Akl",
+    "given": "Elie A"
+   },
+   {
+    "family": "Khabsa",
+    "given": "Joanne"
+   },
+   {
+    "family": "Iannizzi",
+    "given": "Claire"
+   },
+   {
+    "family": "Piechotta",
+    "given": "Vanessa"
+   },
+   {
+    "family": "Kahale",
+    "given": "Lara A"
+   },
+   {
+    "family": "Barker",
+    "given": "James M"
+   },
+   {
+    "family": "McKenzie",
+    "given": "Joanne E"
+   },
+   {
+    "family": "Page",
+    "given": "Matthew J"
+   },
+   {
+    "family": "Skoetz",
+    "given": "Nicole"
+   },
+   {
+    "family": "PRISMA-LSR Group"
+   }
+  ],
+  "container-title-short": "BMJ",
+  "container-title": "BMJ (Clinical research ed.)",
+  "publisher-place": "England",
+  "ISSN": "0959-8138",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     11,
+     19
+    ]
+   ]
+  },
+  "page": "e079183",
+  "volume": "387",
+  "PMID": "39562017",
+  "PMCID": "PMC12036629",
+  "DOI": "10.1136/bmj-2024-079183",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "raise",
+  "title": "Position statement on artificial intelligence (AI) use in evidence synthesis across Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence 2025",
+  "author": [
+   {
+    "family": "Flemyng",
+    "given": "Ella"
+   },
+   {
+    "family": "Noel-Storr",
+    "given": "Anna"
+   },
+   {
+    "family": "Macura",
+    "given": "Biljana"
+   },
+   {
+    "family": "Gartlehner",
+    "given": "Gerald"
+   },
+   {
+    "family": "Thomas",
+    "given": "James"
+   },
+   {
+    "family": "Meerpohl",
+    "given": "Joerg J"
+   },
+   {
+    "family": "Jordan",
+    "given": "Zoe"
+   },
+   {
+    "family": "Minx",
+    "given": "Jan"
+   },
+   {
+    "family": "Eisele-Metzger",
+    "given": "Angelika"
+   },
+   {
+    "family": "Hamel",
+    "given": "Candyce"
+   },
+   {
+    "family": "Jemioło",
+    "given": "Paweł"
+   },
+   {
+    "family": "Porritt",
+    "given": "Kylie"
+   },
+   {
+    "family": "Grainger",
+    "given": "Matthew"
+   }
+  ],
+  "container-title-short": "Environ Evid",
+  "container-title": "Environmental evidence",
+  "publisher-place": "England",
+  "ISSN": "2047-2382",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     31
+    ]
+   ]
+  },
+  "page": "20",
+  "volume": "14",
+  "issue": "1",
+  "PMID": "41174758",
+  "PMCID": "PMC12577299",
+  "DOI": "10.1186/s13750-025-00374-5",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "inspectsr2026",
+  "title": "INSPECT-SR tool for assessing trustworthiness of randomised controlled trials",
+  "author": [
+   {
+    "family": "Wilkinson",
+    "given": "Jack"
+   },
+   {
+    "family": "Bero",
+    "given": "Lisa"
+   },
+   {
+    "family": "Heal",
+    "given": "Calvin"
+   },
+   {
+    "family": "Flemyng",
+    "given": "Ella"
+   },
+   {
+    "family": "Antoniou",
+    "given": "Georgios A"
+   },
+   {
+    "family": "Aburrow",
+    "given": "Tony"
+   },
+   {
+    "family": "Alfirevic",
+    "given": "Zarko"
+   },
+   {
+    "family": "Avenell",
+    "given": "Alison"
+   },
+   {
+    "family": "Barbour",
+    "given": "Virginia"
+   },
+   {
+    "family": "Berghella",
+    "given": "Vincenzo"
+   },
+   {
+    "family": "Bishop",
+    "given": "Dorothy V M"
+   },
+   {
+    "family": "Bordewijk",
+    "given": "Esmée M"
+   },
+   {
+    "family": "Brown",
+    "given": "Nicholas J L"
+   },
+   {
+    "family": "Christopher",
+    "given": "Jana"
+   },
+   {
+    "family": "Clarke",
+    "given": "Mike"
+   },
+   {
+    "family": "Dahly",
+    "given": "Darren"
+   },
+   {
+    "family": "Dennis",
+    "given": "Jane"
+   },
+   {
+    "family": "Dicker",
+    "given": "Patrick"
+   },
+   {
+    "family": "Dumville",
+    "given": "Jo"
+   },
+   {
+    "family": "Frankish",
+    "given": "Helen"
+   },
+   {
+    "family": "Grey",
+    "given": "Andrew"
+   },
+   {
+    "family": "Grohmann",
+    "given": "Steph"
+   },
+   {
+    "family": "Gurrin",
+    "given": "Lyle C"
+   },
+   {
+    "family": "Hayden",
+    "given": "Jill A"
+   },
+   {
+    "family": "Heathers",
+    "given": "James A J"
+   },
+   {
+    "family": "Hunter",
+    "given": "Kylie E"
+   },
+   {
+    "family": "Hussey",
+    "given": "Ian"
+   },
+   {
+    "family": "Jung",
+    "given": "Lukas"
+   },
+   {
+    "family": "Lam",
+    "given": "Emily"
+   },
+   {
+    "family": "Lasserson",
+    "given": "Toby J"
+   },
+   {
+    "family": "Lensen",
+    "given": "Sarah"
+   },
+   {
+    "family": "Li",
+    "given": "Tianjing"
+   },
+   {
+    "family": "Li",
+    "given": "Wentao"
+   },
+   {
+    "family": "Liu",
+    "given": "Jianping"
+   },
+   {
+    "family": "Loder",
+    "given": "Elizabeth"
+   },
+   {
+    "family": "Lundh",
+    "given": "Andreas"
+   },
+   {
+    "family": "Meyerowitz-Katz",
+    "given": "Gideon"
+   },
+   {
+    "family": "Mol",
+    "given": "Ben W"
+   },
+   {
+    "family": "Naudet",
+    "given": "Florian"
+   },
+   {
+    "family": "Noel-Storr",
+    "given": "Anna"
+   },
+   {
+    "family": "O'Connell",
+    "given": "Neil E"
+   },
+   {
+    "family": "Parker",
+    "given": "Lisa"
+   },
+   {
+    "family": "Redberg",
+    "given": "Rita F"
+   },
+   {
+    "family": "Redman",
+    "given": "Barbara K"
+   },
+   {
+    "family": "Richardson",
+    "given": "Rachel"
+   },
+   {
+    "family": "Seidler",
+    "given": "Anna Lene"
+   },
+   {
+    "family": "Sheldrick",
+    "given": "Kyle"
+   },
+   {
+    "family": "Sydenham",
+    "given": "Emma"
+   },
+   {
+    "family": "van Wely",
+    "given": "Madelon"
+   },
+   {
+    "family": "Vorland",
+    "given": "Colby J"
+   },
+   {
+    "family": "Wang",
+    "given": "Rui"
+   },
+   {
+    "family": "Weibel",
+    "given": "Stephanie"
+   },
+   {
+    "family": "Wjst",
+    "given": "Matthias"
+   },
+   {
+    "family": "Kirkham",
+    "given": "Jamie J"
+   }
+  ],
+  "container-title-short": "BMJ",
+  "container-title": "BMJ (Clinical research ed.)",
+  "publisher-place": "England",
+  "ISSN": "0959-8138",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     24
+    ]
+   ]
+  },
+  "page": "e100611",
+  "volume": "394",
+  "PMID": "42785807",
+  "DOI": "10.1136/bmj-2026-100611",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "rob2",
+  "title": "RoB 2: a revised tool for assessing risk of bias in randomised trials",
+  "author": [
+   {
+    "family": "Sterne",
+    "given": "Jonathan A C"
+   },
+   {
+    "family": "Savović",
+    "given": "Jelena"
+   },
+   {
+    "family": "Page",
+    "given": "Matthew J"
+   },
+   {
+    "family": "Elbers",
+    "given": "Roy G"
+   },
+   {
+    "family": "Blencowe",
+    "given": "Natalie S"
+   },
+   {
+    "family": "Boutron",
+    "given": "Isabelle"
+   },
+   {
+    "family": "Cates",
+    "given": "Christopher J"
+   },
+   {
+    "family": "Cheng",
+    "given": "Hung-Yuan"
+   },
+   {
+    "family": "Corbett",
+    "given": "Mark S"
+   },
+   {
+    "family": "Eldridge",
+    "given": "Sandra M"
+   },
+   {
+    "family": "Emberson",
+    "given": "Jonathan R"
+   },
+   {
+    "family": "Hernán",
+    "given": "Miguel A"
+   },
+   {
+    "family": "Hopewell",
+    "given": "Sally"
+   },
+   {
+    "family": "Hróbjartsson",
+    "given": "Asbjørn"
+   },
+   {
+    "family": "Junqueira",
+    "given": "Daniela R"
+   },
+   {
+    "family": "Jüni",
+    "given": "Peter"
+   },
+   {
+    "family": "Kirkham",
+    "given": "Jamie J"
+   },
+   {
+    "family": "Lasserson",
+    "given": "Toby"
+   },
+   {
+    "family": "Li",
+    "given": "Tianjing"
+   },
+   {
+    "family": "McAleenan",
+    "given": "Alexandra"
+   },
+   {
+    "family": "Reeves",
+    "given": "Barnaby C"
+   },
+   {
+    "family": "Shepperd",
+    "given": "Sasha"
+   },
+   {
+    "family": "Shrier",
+    "given": "Ian"
+   },
+   {
+    "family": "Stewart",
+    "given": "Lesley A"
+   },
+   {
+    "family": "Tilling",
+    "given": "Kate"
+   },
+   {
+    "family": "White",
+    "given": "Ian R"
+   },
+   {
+    "family": "Whiting",
+    "given": "Penny F"
+   },
+   {
+    "family": "Higgins",
+    "given": "Julian P T"
+   }
+  ],
+  "container-title-short": "BMJ",
+  "container-title": "BMJ (Clinical research ed.)",
+  "publisher-place": "England",
+  "ISSN": "0959-8138",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     8,
+     28
+    ]
+   ]
+  },
+  "page": "l4898",
+  "volume": "366",
+  "PMID": "31462531",
+  "DOI": "10.1136/bmj.l4898",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "grade18",
+  "title": "GRADE guidelines: 18. How ROBINS-I and other tools to assess risk of bias in nonrandomized studies should be used to rate the certainty of a body of evidence",
+  "author": [
+   {
+    "family": "Schünemann",
+    "given": "Holger J"
+   },
+   {
+    "family": "Cuello",
+    "given": "Carlos"
+   },
+   {
+    "family": "Akl",
+    "given": "Elie A"
+   },
+   {
+    "family": "Mustafa",
+    "given": "Reem A"
+   },
+   {
+    "family": "Meerpohl",
+    "given": "Jörg J"
+   },
+   {
+    "family": "Thayer",
+    "given": "Kris"
+   },
+   {
+    "family": "Morgan",
+    "given": "Rebecca L"
+   },
+   {
+    "family": "Gartlehner",
+    "given": "Gerald"
+   },
+   {
+    "family": "Kunz",
+    "given": "Regina"
+   },
+   {
+    "family": "Katikireddi",
+    "given": "S Vittal"
+   },
+   {
+    "family": "Sterne",
+    "given": "Jonathan"
+   },
+   {
+    "family": "Higgins",
+    "given": "Julian Pt"
+   },
+   {
+    "family": "Guyatt",
+    "given": "Gordon"
+   },
+   {
+    "family": "GRADE Working Group"
+   }
+  ],
+  "container-title-short": "J Clin Epidemiol",
+  "container-title": "Journal of clinical epidemiology",
+  "publisher-place": "United States",
+  "ISSN": "0895-4356",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     7
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2018,
+     2,
+     9
+    ]
+   ]
+  },
+  "page": "105-114",
+  "volume": "111",
+  "PMID": "29432858",
+  "PMCID": "PMC6692166",
+  "DOI": "10.1016/j.jclinepi.2018.01.012",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "grade24",
+  "title": "GRADE guidance 24 optimizing the integration of randomized and non-randomized studies of interventions in evidence syntheses and health guidelines",
+  "author": [
+   {
+    "family": "Cuello-Garcia",
+    "given": "Carlos A"
+   },
+   {
+    "family": "Santesso",
+    "given": "Nancy"
+   },
+   {
+    "family": "Morgan",
+    "given": "Rebecca L"
+   },
+   {
+    "family": "Verbeek",
+    "given": "Jos"
+   },
+   {
+    "family": "Thayer",
+    "given": "Kris"
+   },
+   {
+    "family": "Ansari",
+    "given": "Mohammed T"
+   },
+   {
+    "family": "Meerpohl",
+    "given": "Joerg"
+   },
+   {
+    "family": "Schwingshackl",
+    "given": "Lukas"
+   },
+   {
+    "family": "Katikireddi",
+    "given": "Srinivasa Vittal"
+   },
+   {
+    "family": "Brozek",
+    "given": "Jan L"
+   },
+   {
+    "family": "Reeves",
+    "given": "Barnaby"
+   },
+   {
+    "family": "Murad",
+    "given": "Mohammad H"
+   },
+   {
+    "family": "Falavigna",
+    "given": "Maicon"
+   },
+   {
+    "family": "Mustafa",
+    "given": "Reem"
+   },
+   {
+    "family": "Regidor",
+    "given": "Deborah L"
+   },
+   {
+    "family": "Alexander",
+    "given": "Paul Elias"
+   },
+   {
+    "family": "Garner",
+    "given": "Paul"
+   },
+   {
+    "family": "Akl",
+    "given": "Elie A"
+   },
+   {
+    "family": "Guyatt",
+    "given": "Gordon"
+   },
+   {
+    "family": "Schünemann",
+    "given": "Holger J"
+   }
+  ],
+  "container-title-short": "J Clin Epidemiol",
+  "container-title": "Journal of clinical epidemiology",
+  "publisher-place": "United States",
+  "ISSN": "0895-4356",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     2
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2021,
+     11,
+     17
+    ]
+   ]
+  },
+  "page": "200-208",
+  "volume": "142",
+  "PMID": "34800676",
+  "PMCID": "PMC8982640",
+  "DOI": "10.1016/j.jclinepi.2021.11.026",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "grade34",
+  "title": "GRADE Guidance 34: update on rating imprecision using a minimally contextualized approach",
+  "author": [
+   {
+    "family": "Zeng",
+    "given": "Linan"
+   },
+   {
+    "family": "Brignardello-Petersen",
+    "given": "Romina"
+   },
+   {
+    "family": "Hultcrantz",
+    "given": "Monica"
+   },
+   {
+    "family": "Mustafa",
+    "given": "Reem A"
+   },
+   {
+    "family": "Murad",
+    "given": "Mohammad H"
+   },
+   {
+    "family": "Iorio",
+    "given": "Alfonso"
+   },
+   {
+    "family": "Traversy",
+    "given": "Gregory"
+   },
+   {
+    "family": "Akl",
+    "given": "Elie A"
+   },
+   {
+    "family": "Mayer",
+    "given": "Martin"
+   },
+   {
+    "family": "Schünemann",
+    "given": "Holger J"
+   },
+   {
+    "family": "Guyatt",
+    "given": "Gordon H"
+   }
+  ],
+  "container-title-short": "J Clin Epidemiol",
+  "container-title": "Journal of clinical epidemiology",
+  "publisher-place": "United States",
+  "ISSN": "0895-4356",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     10
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2022,
+     8,
+     4
+    ]
+   ]
+  },
+  "page": "216-224",
+  "volume": "150",
+  "PMID": "35934265",
+  "DOI": "10.1016/j.jclinepi.2022.07.014",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "friede2017",
+  "title": "Meta-analysis of few small studies in orphan diseases",
+  "author": [
+   {
+    "family": "Friede",
+    "given": "Tim"
+   },
+   {
+    "family": "Röver",
+    "given": "Christian"
+   },
+   {
+    "family": "Wandel",
+    "given": "Simon"
+   },
+   {
+    "family": "Neuenschwander",
+    "given": "Beat"
+   }
+  ],
+  "container-title-short": "Res Synth Methods",
+  "container-title": "Research synthesis methods",
+  "publisher-place": "England",
+  "ISSN": "1759-2879",
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     3
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2016,
+     6,
+     30
+    ]
+   ]
+  },
+  "page": "79-91",
+  "volume": "8",
+  "issue": "1",
+  "PMID": "27362487",
+  "PMCID": "PMC5347842",
+  "DOI": "10.1002/jrsm.1217",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "rover2021",
+  "title": "On weakly informative prior distributions for the heterogeneity parameter in Bayesian random-effects meta-analysis",
+  "author": [
+   {
+    "family": "Röver",
+    "given": "Christian"
+   },
+   {
+    "family": "Bender",
+    "given": "Ralf"
+   },
+   {
+    "family": "Dias",
+    "given": "Sofia"
+   },
+   {
+    "family": "Schmid",
+    "given": "Christopher H"
+   },
+   {
+    "family": "Schmidli",
+    "given": "Heinz"
+   },
+   {
+    "family": "Sturtz",
+    "given": "Sibylle"
+   },
+   {
+    "family": "Weber",
+    "given": "Sebastian"
+   },
+   {
+    "family": "Friede",
+    "given": "Tim"
+   }
+  ],
+  "container-title-short": "Res Synth Methods",
+  "container-title": "Research synthesis methods",
+  "publisher-place": "England",
+  "ISSN": "1759-2879",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     7
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2021,
+     2,
+     15
+    ]
+   ]
+  },
+  "page": "448-474",
+  "volume": "12",
+  "issue": "4",
+  "PMID": "33486828",
+  "DOI": "10.1002/jrsm.1475",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "turner2015",
+  "title": "Predictive distributions for between-study heterogeneity and simple methods for their application in Bayesian meta-analysis",
+  "author": [
+   {
+    "family": "Turner",
+    "given": "Rebecca M"
+   },
+   {
+    "family": "Jackson",
+    "given": "Dan"
+   },
+   {
+    "family": "Wei",
+    "given": "Yinghui"
+   },
+   {
+    "family": "Thompson",
+    "given": "Simon G"
+   },
+   {
+    "family": "Higgins",
+    "given": "Julian P T"
+   }
+  ],
+  "container-title-short": "Stat Med",
+  "container-title": "Statistics in medicine",
+  "publisher-place": "England",
+  "ISSN": "0277-6715",
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     3,
+     15
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2014,
+     12,
+     5
+    ]
+   ]
+  },
+  "page": "984-98",
+  "volume": "34",
+  "issue": "6",
+  "PMID": "25475839",
+  "PMCID": "PMC4383649",
+  "DOI": "10.1002/sim.6381",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "guihard2019",
+  "title": "Effect of Rocuronium vs Succinylcholine on Endotracheal Intubation Success Rate Among Patients Undergoing Out-of-Hospital Rapid Sequence Intubation: A Randomized Clinical Trial",
+  "author": [
+   {
+    "family": "Guihard",
+    "given": "Bertrand"
+   },
+   {
+    "family": "Chollet-Xémard",
+    "given": "Charlotte"
+   },
+   {
+    "family": "Lakhnati",
+    "given": "Philippe"
+   },
+   {
+    "family": "Vivien",
+    "given": "Benoit"
+   },
+   {
+    "family": "Broche",
+    "given": "Claire"
+   },
+   {
+    "family": "Savary",
+    "given": "Dominique"
+   },
+   {
+    "family": "Ricard-Hibon",
+    "given": "Agnes"
+   },
+   {
+    "family": "Marianne Dit Cassou",
+    "given": "Pierre-Jean"
+   },
+   {
+    "family": "Adnet",
+    "given": "Frédéric"
+   },
+   {
+    "family": "Wiel",
+    "given": "Eric"
+   },
+   {
+    "family": "Deutsch",
+    "given": "Juliette"
+   },
+   {
+    "family": "Tissier",
+    "given": "Cindy"
+   },
+   {
+    "family": "Loeb",
+    "given": "Thomas"
+   },
+   {
+    "family": "Bounes",
+    "given": "Vincent"
+   },
+   {
+    "family": "Rousseau",
+    "given": "Emmanuel"
+   },
+   {
+    "family": "Jabre",
+    "given": "Patricia"
+   },
+   {
+    "family": "Huiart",
+    "given": "Laetitia"
+   },
+   {
+    "family": "Ferdynus",
+    "given": "Cyril"
+   },
+   {
+    "family": "Combes",
+    "given": "Xavier"
+   }
+  ],
+  "container-title-short": "JAMA",
+  "container-title": "JAMA",
+  "publisher-place": "United States",
+  "ISSN": "0098-7484",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     12,
+     17
+    ]
+   ]
+  },
+  "page": "2303-2312",
+  "volume": "322",
+  "issue": "23",
+  "PMID": "31846014",
+  "PMCID": "PMC6990819",
+  "DOI": "10.1001/jama.2019.18254",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "nicol2022",
+  "title": "Incidence, Complications, and Factors Associated with Out-of-Hospital First Attempt Intubation Failure in Adult Patients: A Secondary Analysis of the CURASMUR Trial Data",
+  "author": [
+   {
+    "family": "Nicol",
+    "given": "Thomas"
+   },
+   {
+    "family": "Gil-Jardiné",
+    "given": "Cédric"
+   },
+   {
+    "family": "Jabre",
+    "given": "Patricia"
+   },
+   {
+    "family": "Adnet",
+    "given": "Frederic"
+   },
+   {
+    "family": "Ecollan",
+    "given": "Patrick"
+   },
+   {
+    "family": "Guihard",
+    "given": "Bertrand"
+   },
+   {
+    "family": "Ferdynus",
+    "given": "Cyril"
+   },
+   {
+    "family": "Combes",
+    "given": "Xavier"
+   }
+  ],
+  "container-title-short": "Prehosp Emerg Care",
+  "container-title": "Prehospital emergency care",
+  "publisher-place": "England",
+  "ISSN": "1090-3127",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     16
+    ]
+   ]
+  },
+  "page": "280-285",
+  "volume": "26",
+  "issue": "2",
+  "PMID": "33595420",
+  "DOI": "10.1080/10903127.2021.1891357",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "giljardine2022",
+  "title": "Incidence and factors associated with out-of-hospital peri-intubation cardiac arrest: a secondary analysis of the CURASMUR trial",
+  "author": [
+   {
+    "family": "Gil-Jardiné",
+    "given": "Cédric"
+   },
+   {
+    "family": "Jabre",
+    "given": "Patricia"
+   },
+   {
+    "family": "Adnet",
+    "given": "Frederic"
+   },
+   {
+    "family": "Nicol",
+    "given": "Thomas"
+   },
+   {
+    "family": "Ecollan",
+    "given": "Patrick"
+   },
+   {
+    "family": "Guihard",
+    "given": "Bertrand"
+   },
+   {
+    "family": "Ferdynus",
+    "given": "Cyril"
+   },
+   {
+    "family": "Bocquet",
+    "given": "Valery"
+   },
+   {
+    "family": "Combes",
+    "given": "Xavier"
+   }
+  ],
+  "container-title-short": "Intern Emerg Med",
+  "container-title": "Internal and emergency medicine",
+  "publisher-place": "Italy",
+  "ISSN": "1828-0447",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     3
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2022,
+     1,
+     17
+    ]
+   ]
+  },
+  "page": "611-617",
+  "volume": "17",
+  "issue": "2",
+  "PMID": "35037125",
+  "DOI": "10.1007/s11739-021-02903-9",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "marsch2011",
+  "title": "Succinylcholine versus rocuronium for rapid sequence intubation in intensive care: a prospective, randomized controlled trial",
+  "author": [
+   {
+    "family": "Marsch",
+    "given": "Stephan C"
+   },
+   {
+    "family": "Steiner",
+    "given": "Luzius"
+   },
+   {
+    "family": "Bucher",
+    "given": "Evelyne"
+   },
+   {
+    "family": "Pargger",
+    "given": "Hans"
+   },
+   {
+    "family": "Schumann",
+    "given": "Martin"
+   },
+   {
+    "family": "Aebi",
+    "given": "Timothy"
+   },
+   {
+    "family": "Hunziker",
+    "given": "Patrick R"
+   },
+   {
+    "family": "Siegemund",
+    "given": "Martin"
+   }
+  ],
+  "container-title-short": "Crit Care",
+  "container-title": "Critical care (London, England)",
+  "publisher-place": "England",
+  "ISSN": "1364-8535",
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     8,
+     16
+    ]
+   ]
+  },
+  "page": "R199",
+  "volume": "15",
+  "issue": "4",
+  "PMID": "21846380",
+  "PMCID": "PMC3387641",
+  "DOI": "10.1186/cc10367",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "larsen2005",
+  "title": "Intubation conditions after rocuronium or succinylcholine for rapid sequence induction with alfentanil and propofol in the emergency patient",
+  "author": [
+   {
+    "family": "Larsen",
+    "given": "P B"
+   },
+   {
+    "family": "Hansen",
+    "given": "E G"
+   },
+   {
+    "family": "Jacobsen",
+    "given": "L S"
+   },
+   {
+    "family": "Wiis",
+    "given": "J"
+   },
+   {
+    "family": "Holst",
+    "given": "P"
+   },
+   {
+    "family": "Rottensten",
+    "given": "H"
+   },
+   {
+    "family": "Siddiqui",
+    "given": "R"
+   },
+   {
+    "family": "Wittrup",
+    "given": "H"
+   },
+   {
+    "family": "Sørensen",
+    "given": "A M"
+   },
+   {
+    "family": "Persson",
+    "given": "S"
+   },
+   {
+    "family": "Engbaek",
+    "given": "J"
+   }
+  ],
+  "container-title-short": "Eur J Anaesthesiol",
+  "container-title": "European journal of anaesthesiology",
+  "publisher-place": "England",
+  "ISSN": "0265-0215",
+  "issued": {
+   "date-parts": [
+    [
+     2005,
+     10
+    ]
+   ]
+  },
+  "page": "748-53",
+  "volume": "22",
+  "issue": "10",
+  "PMID": "16211732",
+  "DOI": "10.1017/s0265021505001249",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "sluga2005",
+  "title": "Rocuronium versus succinylcholine for rapid sequence induction of anesthesia and endotracheal intubation: a prospective, randomized trial in emergent cases",
+  "author": [
+   {
+    "family": "Sluga",
+    "given": "Mathias"
+   },
+   {
+    "family": "Ummenhofer",
+    "given": "Wolfgang"
+   },
+   {
+    "family": "Studer",
+    "given": "Wolfgang"
+   },
+   {
+    "family": "Siegemund",
+    "given": "Martin"
+   },
+   {
+    "family": "Marsch",
+    "given": "Stephan C"
+   }
+  ],
+  "container-title-short": "Anesth Analg",
+  "container-title": "Anesthesia and analgesia",
+  "publisher-place": "United States",
+  "ISSN": "0003-2999",
+  "issued": {
+   "date-parts": [
+    [
+     2005,
+     11
+    ]
+   ]
+  },
+  "page": "1356-1361",
+  "volume": "101",
+  "issue": "5",
+  "PMID": "16243994",
+  "DOI": "10.1213/01.ANE.0000180196.58567.FE",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "april2018",
+  "title": "Emergency Department Intubation Success With Succinylcholine Versus Rocuronium: A National Emergency Airway Registry Study",
+  "author": [
+   {
+    "family": "April",
+    "given": "Michael D"
+   },
+   {
+    "family": "Arana",
+    "given": "Allyson"
+   },
+   {
+    "family": "Pallin",
+    "given": "Daniel J"
+   },
+   {
+    "family": "Schauer",
+    "given": "Steven G"
+   },
+   {
+    "family": "Fantegrossi",
+    "given": "Andrea"
+   },
+   {
+    "family": "Fernandez",
+    "given": "Jessie"
+   },
+   {
+    "family": "Maddry",
+    "given": "Joseph K"
+   },
+   {
+    "family": "Summers",
+    "given": "Shane M"
+   },
+   {
+    "family": "Antonacci",
+    "given": "Mark A"
+   },
+   {
+    "family": "Brown",
+    "given": "Calvin A",
+    "suffix": "3rd"
+   },
+   {
+    "family": "NEAR Investigators"
+   }
+  ],
+  "container-title-short": "Ann Emerg Med",
+  "container-title": "Annals of emergency medicine",
+  "publisher-place": "United States",
+  "ISSN": "0196-0644",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     12
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2018,
+     5,
+     7
+    ]
+   ]
+  },
+  "page": "645-653",
+  "volume": "72",
+  "issue": "6",
+  "PMID": "29747958",
+  "DOI": "10.1016/j.annemergmed.2018.03.042",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "bakhsh2026",
+  "title": "Comparison of full-dose succinylcholine and rocuronium for rapid sequence intubation in an academic emergency department: a retrospective cohort study",
+  "author": [
+   {
+    "family": "Bakhsh",
+    "given": "Abdullah A"
+   },
+   {
+    "family": "Tsiftsis",
+    "given": "Dimitrios D A"
+   }
+  ],
+  "container-title-short": "World J Emerg Med",
+  "container-title": "World journal of emergency medicine",
+  "publisher-place": "China",
+  "ISSN": "1920-8642",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     1
+    ]
+   ]
+  },
+  "page": "425-431",
+  "volume": "17",
+  "issue": "5",
+  "PMID": "42807333",
+  "PMCID": "PMC13616878",
+  "DOI": "10.5847/wjem.j.1920-8642.2026.079",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "billups2019",
+  "title": "Impact of Paralytic Agent on Postintubation Sedation",
+  "author": [
+   {
+    "family": "Billups",
+    "given": "Kelsey"
+   },
+   {
+    "family": "Larrimore",
+    "given": "Ashley"
+   },
+   {
+    "family": "Li",
+    "given": "Junan"
+   },
+   {
+    "family": "Werman",
+    "given": "Howard"
+   },
+   {
+    "family": "Shirk",
+    "given": "Mary Beth"
+   }
+  ],
+  "container-title-short": "Air Med J",
+  "container-title": "Air medical journal",
+  "publisher-place": "United States",
+  "ISSN": "1067-991X",
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2018,
+     10,
+     25
+    ]
+   ]
+  },
+  "page": "39-44",
+  "volume": "38",
+  "issue": "1",
+  "PMID": "30711084",
+  "DOI": "10.1016/j.amj.2018.09.006",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "demasi2025",
+  "title": "Association Between Neuromuscular Blocking Agents and Outcomes of Emergency Tracheal Intubation: A Secondary Analysis of Randomized Trials",
+  "author": [
+   {
+    "family": "DeMasi",
+    "given": "Stephanie C"
+   },
+   {
+    "family": "Self",
+    "given": "Wesley H"
+   },
+   {
+    "family": "Aggarwal",
+    "given": "Neil R"
+   },
+   {
+    "family": "April",
+    "given": "Michael D"
+   },
+   {
+    "family": "Andrea",
+    "given": "Luke"
+   },
+   {
+    "family": "Barnes",
+    "given": "Christopher R"
+   },
+   {
+    "family": "Brainard",
+    "given": "Jason"
+   },
+   {
+    "family": "Blinder",
+    "given": "Veronika"
+   },
+   {
+    "family": "Dagan",
+    "given": "Alon"
+   },
+   {
+    "family": "Driver",
+    "given": "Brian"
+   },
+   {
+    "family": "Doerschug",
+    "given": "Kevin C"
+   },
+   {
+    "family": "Douglas",
+    "given": "Ivor"
+   },
+   {
+    "family": "Exline",
+    "given": "Matthew"
+   },
+   {
+    "family": "Fein",
+    "given": "Daniel G"
+   },
+   {
+    "family": "Gaillard",
+    "given": "John P"
+   },
+   {
+    "family": "Gandotra",
+    "given": "Sheetal"
+   },
+   {
+    "family": "Gibbs",
+    "given": "Kevin W"
+   },
+   {
+    "family": "Ginde",
+    "given": "Adit A"
+   },
+   {
+    "family": "Halliday",
+    "given": "Stephen J"
+   },
+   {
+    "family": "Han",
+    "given": "Jin H"
+   },
+   {
+    "family": "Herbert",
+    "given": "Taylor"
+   },
+   {
+    "family": "High",
+    "given": "Kevin"
+   },
+   {
+    "family": "Hughes",
+    "given": "Christopher G"
+   },
+   {
+    "family": "Khan",
+    "given": "Akram"
+   },
+   {
+    "family": "Latimer",
+    "given": "Andrew J"
+   },
+   {
+    "family": "Maiga",
+    "given": "Amelia W"
+   },
+   {
+    "family": "Mitchell",
+    "given": "Steven H"
+   },
+   {
+    "family": "Muhs",
+    "given": "Amelia L"
+   },
+   {
+    "family": "Mohamed",
+    "given": "Amira"
+   },
+   {
+    "family": "Moskowitz",
+    "given": "Ari"
+   },
+   {
+    "family": "Page",
+    "given": "David B"
+   },
+   {
+    "family": "Palakshappa",
+    "given": "Jessica A"
+   },
+   {
+    "family": "Prekker",
+    "given": "Matthew E"
+   },
+   {
+    "family": "Qian",
+    "given": "Edward T"
+   },
+   {
+    "family": "Resnick-Ault",
+    "given": "Dan"
+   },
+   {
+    "family": "Rice",
+    "given": "Todd W"
+   },
+   {
+    "family": "Russel",
+    "given": "Derek W"
+   },
+   {
+    "family": "Schauer",
+    "given": "Steven G"
+   },
+   {
+    "family": "Seitz",
+    "given": "Kevin P"
+   },
+   {
+    "family": "Shapiro",
+    "given": "Nathan I"
+   },
+   {
+    "family": "Smith",
+    "given": "Lane M"
+   },
+   {
+    "family": "Sottile",
+    "given": "Peter"
+   },
+   {
+    "family": "Stempek",
+    "given": "Susan"
+   },
+   {
+    "family": "Trent",
+    "given": "Stacy A"
+   },
+   {
+    "family": "Vonderhaar",
+    "given": "Derek J"
+   },
+   {
+    "family": "Walker",
+    "given": "James E"
+   },
+   {
+    "family": "Wang",
+    "given": "Li"
+   },
+   {
+    "family": "Whitson",
+    "given": "Micah R"
+   },
+   {
+    "family": "Casey",
+    "given": "Jonathan D"
+   },
+   {
+    "family": "Semler",
+    "given": "Matthew W"
+   },
+   {
+    "family": "Pragmatic Critical Care Research Group"
+   }
+  ],
+  "container-title-short": "Ann Emerg Med",
+  "container-title": "Annals of emergency medicine",
+  "publisher-place": "United States",
+  "ISSN": "0196-0644",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     1
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     9
+    ]
+   ]
+  },
+  "page": "6-13",
+  "volume": "85",
+  "issue": "1",
+  "PMID": "39387758",
+  "PMCID": "PMC13182865",
+  "DOI": "10.1016/j.annemergmed.2024.08.509",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "driver2023",
+  "title": "Recall of Awareness During Paralysis Among ED Patients Undergoing Tracheal Intubation",
+  "author": [
+   {
+    "family": "Driver",
+    "given": "Brian E"
+   },
+   {
+    "family": "Prekker",
+    "given": "Matthew E"
+   },
+   {
+    "family": "Wagner",
+    "given": "Emily"
+   },
+   {
+    "family": "Cole",
+    "given": "Jon B"
+   },
+   {
+    "family": "Puskarich",
+    "given": "Michael A"
+   },
+   {
+    "family": "Stang",
+    "given": "Jamie"
+   },
+   {
+    "family": "DeVries",
+    "given": "Paige"
+   },
+   {
+    "family": "Maruggi",
+    "given": "Ellen"
+   },
+   {
+    "family": "Miner",
+    "given": "James R"
+   }
+  ],
+  "container-title-short": "Chest",
+  "container-title": "Chest",
+  "publisher-place": "United States",
+  "ISSN": "0012-3692",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     2
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2022,
+     9,
+     8
+    ]
+   ]
+  },
+  "page": "313-323",
+  "volume": "163",
+  "issue": "2",
+  "PMID": "36089069",
+  "DOI": "10.1016/j.chest.2022.08.2232",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "fuller2022",
+  "title": "Awareness With Paralysis Among Critically Ill Emergency Department Patients: A Prospective Cohort Study",
+  "author": [
+   {
+    "family": "Fuller",
+    "given": "Brian M"
+   },
+   {
+    "family": "Pappal",
+    "given": "Ryan D"
+   },
+   {
+    "family": "Mohr",
+    "given": "Nicholas M"
+   },
+   {
+    "family": "Roberts",
+    "given": "Brian W"
+   },
+   {
+    "family": "Faine",
+    "given": "Brett"
+   },
+   {
+    "family": "Yeary",
+    "given": "Julianne"
+   },
+   {
+    "family": "Sewatsky",
+    "given": "Thomas"
+   },
+   {
+    "family": "Johnson",
+    "given": "Nicholas J"
+   },
+   {
+    "family": "Driver",
+    "given": "Brian E"
+   },
+   {
+    "family": "Ablordeppey",
+    "given": "Enyo"
+   },
+   {
+    "family": "Drewry",
+    "given": "Anne M"
+   },
+   {
+    "family": "Wessman",
+    "given": "Brian T"
+   },
+   {
+    "family": "Yan",
+    "given": "Yan"
+   },
+   {
+    "family": "Kollef",
+    "given": "Marin H"
+   },
+   {
+    "family": "Carpenter",
+    "given": "Christopher R"
+   },
+   {
+    "family": "Avidan",
+    "given": "Michael S"
+   }
+  ],
+  "container-title-short": "Crit Care Med",
+  "container-title": "Critical care medicine",
+  "publisher-place": "United States",
+  "ISSN": "0090-3493",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     1
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2022,
+     7,
+     21
+    ]
+   ]
+  },
+  "page": "1449-1460",
+  "volume": "50",
+  "issue": "10",
+  "PMID": "35866657",
+  "PMCID": "PMC10040234",
+  "DOI": "10.1097/CCM.0000000000005626",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "groth2018",
+  "title": "Current practices and safety of medication use during rapid sequence intubation",
+  "author": [
+   {
+    "family": "Groth",
+    "given": "Christine M"
+   },
+   {
+    "family": "Acquisto",
+    "given": "Nicole M"
+   },
+   {
+    "family": "Khadem",
+    "given": "Tina"
+   }
+  ],
+  "container-title-short": "J Crit Care",
+  "container-title": "Journal of critical care",
+  "publisher-place": "United States",
+  "ISSN": "0883-9441",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     6
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2018,
+     3,
+     23
+    ]
+   ]
+  },
+  "page": "65-70",
+  "volume": "45",
+  "PMID": "29413725",
+  "DOI": "10.1016/j.jcrc.2018.01.017",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "laurin2000",
+  "title": "A comparison of succinylcholine and rocuronium for rapid-sequence intubation of emergency department patients",
+  "author": [
+   {
+    "family": "Laurin",
+    "given": "E G"
+   },
+   {
+    "family": "Sakles",
+    "given": "J C"
+   },
+   {
+    "family": "Panacek",
+    "given": "E A"
+   },
+   {
+    "family": "Rantapaa",
+    "given": "A A"
+   },
+   {
+    "family": "Redd",
+    "given": "J"
+   }
+  ],
+  "container-title-short": "Acad Emerg Med",
+  "container-title": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+  "publisher-place": "United States",
+  "ISSN": "1069-6563",
+  "issued": {
+   "date-parts": [
+    [
+     2000,
+     12
+    ]
+   ]
+  },
+  "page": "1362-9",
+  "volume": "7",
+  "issue": "12",
+  "PMID": "11099426",
+  "DOI": "10.1111/j.1553-2712.2000.tb00493.x",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "li2021",
+  "title": "Comparison of Rocuronium with Succinylcholine for Rapid Sequence Induction Intubation in the Emergency Department: A Retrospective Study at a Single Center in China",
+  "author": [
+   {
+    "family": "Li",
+    "given": "Gui"
+   },
+   {
+    "family": "Cheng",
+    "given": "Lin"
+   },
+   {
+    "family": "Wang",
+    "given": "Jianke"
+   }
+  ],
+  "container-title-short": "Med Sci Monit",
+  "container-title": "Medical science monitor : international medical journal of experimental and clinical research",
+  "publisher-place": "United States",
+  "ISSN": "1234-1010",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     1,
+     14
+    ]
+   ]
+  },
+  "page": "e928462",
+  "volume": "27",
+  "PMID": "33441534",
+  "PMCID": "PMC7814511",
+  "DOI": "10.12659/MSM.928462",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "oconnell2026",
+  "title": "Outcomes of Succinylcholine and Rocuronium for Rapid Sequence Intubation in the Emergency Department",
+  "author": [
+   {
+    "family": "O'Connell",
+    "given": "Danielle H"
+   },
+   {
+    "family": "Yeager",
+    "given": "Joseph"
+   },
+   {
+    "family": "Abrams",
+    "given": "Rebecca A"
+   },
+   {
+    "family": "Zatarain",
+    "given": "John R"
+   },
+   {
+    "family": "Paul",
+    "given": "Krishna K"
+   },
+   {
+    "family": "Goswami",
+    "given": "Rekha R"
+   },
+   {
+    "family": "Hill",
+    "given": "Kelsey"
+   },
+   {
+    "family": "Farmer",
+    "given": "Lisa R"
+   },
+   {
+    "family": "Jayes",
+    "given": "Julio"
+   },
+   {
+    "family": "Jehle",
+    "given": "Dietrich Vk"
+   }
+  ],
+  "container-title-short": "West J Emerg Med",
+  "container-title": "The western journal of emergency medicine",
+  "publisher-place": "United States",
+  "ISSN": "1936-900X",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     3
+    ]
+   ]
+  },
+  "page": "766-774",
+  "volume": "27",
+  "issue": "3",
+  "PMID": "42258841",
+  "PMCID": "PMC13246191",
+  "DOI": "10.5811/westjem.50495",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "pankey2022",
+  "title": "Effect of Paralytic Agents on Post-Intubation Sedation in the Emergency Department",
+  "author": [
+   {
+    "family": "Pankey",
+    "given": "Jessica A"
+   },
+   {
+    "family": "Christofferson",
+    "given": "Scott"
+   },
+   {
+    "family": "Barrick",
+    "given": "Ginger"
+   },
+   {
+    "family": "Knettel",
+    "given": "Brandon A"
+   },
+   {
+    "family": "Knettel",
+    "given": "Christine"
+   }
+  ],
+  "container-title-short": "Hosp Pharm",
+  "container-title": "Hospital pharmacy",
+  "publisher-place": "United States",
+  "ISSN": "0018-5787",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     12
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2022,
+     7,
+     30
+    ]
+   ]
+  },
+  "page": "759-766",
+  "volume": "57",
+  "issue": "6",
+  "PMID": "36340623",
+  "PMCID": "PMC9631015",
+  "DOI": "10.1177/00185787221115664",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "simmer2026",
+  "title": "Hyperkalemic emergency department patients intubated with rocuronium or succinylcholine: Retrospective study of clinical outcomes",
+  "author": [
+   {
+    "family": "Simmer",
+    "given": "Patricia E"
+   },
+   {
+    "family": "Perza",
+    "given": "Michael"
+   },
+   {
+    "family": "Cho",
+    "given": "Young D"
+   },
+   {
+    "family": "Boustila",
+    "given": "Elaine"
+   },
+   {
+    "family": "Stowens",
+    "given": "Justin C"
+   }
+  ],
+  "container-title-short": "Am J Emerg Med",
+  "container-title": "The American journal of emergency medicine",
+  "publisher-place": "United States",
+  "ISSN": "0735-6757",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     2
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     2
+    ]
+   ]
+  },
+  "page": "154-164",
+  "volume": "100",
+  "PMID": "41380422",
+  "DOI": "10.1016/j.ajem.2025.11.030",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "press2016",
+  "title": "PRESS Peer Review of Electronic Search Strategies: 2015 Guideline Statement",
+  "author": [
+   {
+    "family": "McGowan",
+    "given": "Jessie"
+   },
+   {
+    "family": "Sampson",
+    "given": "Margaret"
+   },
+   {
+    "family": "Salzwedel",
+    "given": "Douglas M"
+   },
+   {
+    "family": "Cogo",
+    "given": "Elise"
+   },
+   {
+    "family": "Foerster",
+    "given": "Vicki"
+   },
+   {
+    "family": "Lefebvre",
+    "given": "Carol"
+   }
+  ],
+  "container-title-short": "J Clin Epidemiol",
+  "container-title": "Journal of clinical epidemiology",
+  "publisher-place": "United States",
+  "ISSN": "0895-4356",
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     7
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2016,
+     3,
+     19
+    ]
+   ]
+  },
+  "page": "40-6",
+  "volume": "75",
+  "PMID": "27005575",
+  "DOI": "10.1016/j.jclinepi.2016.01.021",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "russotto2021",
+  "title": "Intubation Practices and Adverse Peri-intubation Events in Critically Ill Patients From 29 Countries",
+  "author": [
+   {
+    "family": "Russotto",
+    "given": "Vincenzo"
+   },
+   {
+    "family": "Myatra",
+    "given": "Sheila Nainan"
+   },
+   {
+    "family": "Laffey",
+    "given": "John G"
+   },
+   {
+    "family": "Tassistro",
+    "given": "Elena"
+   },
+   {
+    "family": "Antolini",
+    "given": "Laura"
+   },
+   {
+    "family": "Bauer",
+    "given": "Philippe"
+   },
+   {
+    "family": "Lascarrou",
+    "given": "Jean Baptiste"
+   },
+   {
+    "family": "Szuldrzynski",
+    "given": "Konstanty"
+   },
+   {
+    "family": "Camporota",
+    "given": "Luigi"
+   },
+   {
+    "family": "Pelosi",
+    "given": "Paolo"
+   },
+   {
+    "family": "Sorbello",
+    "given": "Massimiliano"
+   },
+   {
+    "family": "Higgs",
+    "given": "Andy"
+   },
+   {
+    "family": "Greif",
+    "given": "Robert"
+   },
+   {
+    "family": "Putensen",
+    "given": "Christian"
+   },
+   {
+    "family": "Agvald-Öhman",
+    "given": "Christina"
+   },
+   {
+    "family": "Chalkias",
+    "given": "Athanasios"
+   },
+   {
+    "family": "Bokums",
+    "given": "Kristaps"
+   },
+   {
+    "family": "Brewster",
+    "given": "David"
+   },
+   {
+    "family": "Rossi",
+    "given": "Emanuela"
+   },
+   {
+    "family": "Fumagalli",
+    "given": "Roberto"
+   },
+   {
+    "family": "Pesenti",
+    "given": "Antonio"
+   },
+   {
+    "family": "Foti",
+    "given": "Giuseppe"
+   },
+   {
+    "family": "Bellani",
+    "given": "Giacomo"
+   },
+   {
+    "family": "INTUBE Study Investigators"
+   }
+  ],
+  "container-title-short": "JAMA",
+  "container-title": "JAMA",
+  "publisher-place": "United States",
+  "ISSN": "0098-7484",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     23
+    ]
+   ]
+  },
+  "page": "1164-1172",
+  "volume": "325",
+  "issue": "12",
+  "PMID": "33755076",
+  "PMCID": "PMC7988368",
+  "DOI": "10.1001/jama.2021.1727",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "maia2025",
+  "title": "Peri-intubation adverse events and clinical outcomes in emergency department patients: the BARCO study",
+  "author": [
+   {
+    "family": "Maia",
+    "given": "Ian Ward A"
+   },
+   {
+    "family": "Besen",
+    "given": "Bruno A M Pinheiro"
+   },
+   {
+    "family": "Silva",
+    "given": "Lucas Oliveira J E"
+   },
+   {
+    "family": "von Hellmann",
+    "given": "Rafael"
+   },
+   {
+    "family": "Hajjar",
+    "given": "Ludhmila Abrahao"
+   },
+   {
+    "family": "Sandefur",
+    "given": "Benjamin J"
+   },
+   {
+    "family": "Pedrollo",
+    "given": "Daniel Fontana"
+   },
+   {
+    "family": "Nogueira",
+    "given": "Caio Goncalves"
+   },
+   {
+    "family": "Figueiredo",
+    "given": "Natalia Mansur P"
+   },
+   {
+    "family": "Miranda",
+    "given": "Carlos Henrique"
+   },
+   {
+    "family": "Martins",
+    "given": "Danilo"
+   },
+   {
+    "family": "Baumgratz",
+    "given": "Thiago Dias"
+   },
+   {
+    "family": "Bergesch",
+    "given": "Bruno"
+   },
+   {
+    "family": "Costa",
+    "given": "Diogo"
+   },
+   {
+    "family": "Colleoni",
+    "given": "Osmar"
+   },
+   {
+    "family": "Zanettini",
+    "given": "Juliana"
+   },
+   {
+    "family": "Freitas",
+    "given": "Ana Paula"
+   },
+   {
+    "family": "Moreira",
+    "given": "Nicole Pinheiro"
+   },
+   {
+    "family": "Gaspar",
+    "given": "Patricia Lopes"
+   },
+   {
+    "family": "Tambelli",
+    "given": "Renato"
+   },
+   {
+    "family": "Costa",
+    "given": "Maria Cristina"
+   },
+   {
+    "family": "Silveira",
+    "given": "Samara"
+   },
+   {
+    "family": "Correia",
+    "given": "Wilsterman"
+   },
+   {
+    "family": "de Maria",
+    "given": "Rafael Garcia"
+   },
+   {
+    "family": "Filho",
+    "given": "Ubirajara A Vinholes"
+   },
+   {
+    "family": "Weber",
+    "given": "Andre P"
+   },
+   {
+    "family": "da Silva Castro",
+    "given": "Vinicius"
+   },
+   {
+    "family": "Dornelles",
+    "given": "Carlos Fernando D"
+   },
+   {
+    "family": "Tabach",
+    "given": "Barbara S"
+   },
+   {
+    "family": "Guimarães",
+    "given": "Hélio P"
+   },
+   {
+    "family": "Stanzani",
+    "given": "Gabriela"
+   },
+   {
+    "family": "Gava",
+    "given": "Thiago F"
+   },
+   {
+    "family": "Mullan",
+    "given": "Aidan"
+   },
+   {
+    "family": "Souza",
+    "given": "Heraldo P"
+   },
+   {
+    "family": "Ranzani",
+    "given": "Otavio T"
+   },
+   {
+    "family": "Bellolio",
+    "given": "Fernanda"
+   },
+   {
+    "family": "Alencar",
+    "given": "Julio C G"
+   },
+   {
+    "family": "BARCO group"
+   }
+  ],
+  "container-title-short": "Crit Care",
+  "container-title": "Critical care (London, England)",
+  "publisher-place": "England",
+  "ISSN": "1364-8535",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     17
+    ]
+   ]
+  },
+  "page": "155",
+  "volume": "29",
+  "issue": "1",
+  "PMID": "40247381",
+  "PMCID": "PMC12007353",
+  "DOI": "10.1186/s13054-025-05392-w",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "gibbs2024",
+  "title": "Noninvasive Ventilation for Preoxygenation during Emergency Intubation",
+  "author": [
+   {
+    "family": "Gibbs",
+    "given": "Kevin W"
+   },
+   {
+    "family": "Semler",
+    "given": "Matthew W"
+   },
+   {
+    "family": "Driver",
+    "given": "Brian E"
+   },
+   {
+    "family": "Seitz",
+    "given": "Kevin P"
+   },
+   {
+    "family": "Stempek",
+    "given": "Susan B"
+   },
+   {
+    "family": "Taylor",
+    "given": "Caleb"
+   },
+   {
+    "family": "Resnick-Ault",
+    "given": "Daniel"
+   },
+   {
+    "family": "White",
+    "given": "Heath D"
+   },
+   {
+    "family": "Gandotra",
+    "given": "Sheetal"
+   },
+   {
+    "family": "Doerschug",
+    "given": "Kevin C"
+   },
+   {
+    "family": "Mohamed",
+    "given": "Amira"
+   },
+   {
+    "family": "Prekker",
+    "given": "Matthew E"
+   },
+   {
+    "family": "Khan",
+    "given": "Akram"
+   },
+   {
+    "family": "Gaillard",
+    "given": "John P"
+   },
+   {
+    "family": "Andrea",
+    "given": "Luke"
+   },
+   {
+    "family": "Aggarwal",
+    "given": "Neil R"
+   },
+   {
+    "family": "Brainard",
+    "given": "Jason C"
+   },
+   {
+    "family": "Barnett",
+    "given": "LuAnn H"
+   },
+   {
+    "family": "Halliday",
+    "given": "Stephen J"
+   },
+   {
+    "family": "Blinder",
+    "given": "Veronika"
+   },
+   {
+    "family": "Dagan",
+    "given": "Alon"
+   },
+   {
+    "family": "Whitson",
+    "given": "Micah R"
+   },
+   {
+    "family": "Schauer",
+    "given": "Steven G"
+   },
+   {
+    "family": "Walker",
+    "given": "James E",
+    "suffix": "Jr"
+   },
+   {
+    "family": "Barker",
+    "given": "Andrew B"
+   },
+   {
+    "family": "Palakshappa",
+    "given": "Jessica A"
+   },
+   {
+    "family": "Muhs",
+    "given": "Amelia"
+   },
+   {
+    "family": "Wozniak",
+    "given": "Joanne M"
+   },
+   {
+    "family": "Kramer",
+    "given": "Patrick J"
+   },
+   {
+    "family": "Withers",
+    "given": "Cori"
+   },
+   {
+    "family": "Ghamande",
+    "given": "Shekhar A"
+   },
+   {
+    "family": "Russell",
+    "given": "Derek W"
+   },
+   {
+    "family": "Schwartz",
+    "given": "Andrei"
+   },
+   {
+    "family": "Moskowitz",
+    "given": "Ari"
+   },
+   {
+    "family": "Hansen",
+    "given": "Sydney J"
+   },
+   {
+    "family": "Allada",
+    "given": "Gopal"
+   },
+   {
+    "family": "Goranson",
+    "given": "Jordan K"
+   },
+   {
+    "family": "Fein",
+    "given": "Daniel G"
+   },
+   {
+    "family": "Sottile",
+    "given": "Peter D"
+   },
+   {
+    "family": "Kelly",
+    "given": "Nicholas"
+   },
+   {
+    "family": "Alwood",
+    "given": "Shannon M"
+   },
+   {
+    "family": "Long",
+    "given": "Micah T"
+   },
+   {
+    "family": "Malhotra",
+    "given": "Rishi"
+   },
+   {
+    "family": "Shapiro",
+    "given": "Nathan I"
+   },
+   {
+    "family": "Page",
+    "given": "David B"
+   },
+   {
+    "family": "Long",
+    "given": "Brit J"
+   },
+   {
+    "family": "Thomas",
+    "given": "Christopher B"
+   },
+   {
+    "family": "Trent",
+    "given": "Stacy A"
+   },
+   {
+    "family": "Janz",
+    "given": "David R"
+   },
+   {
+    "family": "Rice",
+    "given": "Todd W"
+   },
+   {
+    "family": "Self",
+    "given": "Wesley H"
+   },
+   {
+    "family": "Bebarta",
+    "given": "Vikhyat S"
+   },
+   {
+    "family": "Lloyd",
+    "given": "Bradley D"
+   },
+   {
+    "family": "Rhoads",
+    "given": "Jillian"
+   },
+   {
+    "family": "Womack",
+    "given": "Kelsey"
+   },
+   {
+    "family": "Imhoff",
+    "given": "Brant"
+   },
+   {
+    "family": "Ginde",
+    "given": "Adit A"
+   },
+   {
+    "family": "Casey",
+    "given": "Jonathan D"
+   },
+   {
+    "family": "PREOXI Investigators and the Pragmatic Critical Care Research Group"
+   }
+  ],
+  "container-title-short": "N Engl J Med",
+  "container-title": "The New England journal of medicine",
+  "publisher-place": "United States",
+  "ISSN": "0028-4793",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     20
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     13
+    ]
+   ]
+  },
+  "page": "2165-2177",
+  "volume": "390",
+  "issue": "23",
+  "PMID": "38869091",
+  "PMCID": "PMC11282951",
+  "DOI": "10.1056/NEJMoa2313680",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "prekker2023",
+  "title": "Video versus Direct Laryngoscopy for Tracheal Intubation of Critically Ill Adults",
+  "author": [
+   {
+    "family": "Prekker",
+    "given": "Matthew E"
+   },
+   {
+    "family": "Driver",
+    "given": "Brian E"
+   },
+   {
+    "family": "Trent",
+    "given": "Stacy A"
+   },
+   {
+    "family": "Resnick-Ault",
+    "given": "Daniel"
+   },
+   {
+    "family": "Seitz",
+    "given": "Kevin P"
+   },
+   {
+    "family": "Russell",
+    "given": "Derek W"
+   },
+   {
+    "family": "Gaillard",
+    "given": "John P"
+   },
+   {
+    "family": "Latimer",
+    "given": "Andrew J"
+   },
+   {
+    "family": "Ghamande",
+    "given": "Shekhar A"
+   },
+   {
+    "family": "Gibbs",
+    "given": "Kevin W"
+   },
+   {
+    "family": "Vonderhaar",
+    "given": "Derek J"
+   },
+   {
+    "family": "Whitson",
+    "given": "Micah R"
+   },
+   {
+    "family": "Barnes",
+    "given": "Christopher R"
+   },
+   {
+    "family": "Walco",
+    "given": "Jeremy P"
+   },
+   {
+    "family": "Douglas",
+    "given": "Ivor S"
+   },
+   {
+    "family": "Krishnamoorthy",
+    "given": "Vijay"
+   },
+   {
+    "family": "Dagan",
+    "given": "Alon"
+   },
+   {
+    "family": "Bastman",
+    "given": "Jill J"
+   },
+   {
+    "family": "Lloyd",
+    "given": "Bradley D"
+   },
+   {
+    "family": "Gandotra",
+    "given": "Sheetal"
+   },
+   {
+    "family": "Goranson",
+    "given": "Jordan K"
+   },
+   {
+    "family": "Mitchell",
+    "given": "Steven H"
+   },
+   {
+    "family": "White",
+    "given": "Heath D"
+   },
+   {
+    "family": "Palakshappa",
+    "given": "Jessica A"
+   },
+   {
+    "family": "Espinera",
+    "given": "Alyssa"
+   },
+   {
+    "family": "Page",
+    "given": "David B"
+   },
+   {
+    "family": "Joffe",
+    "given": "Aaron"
+   },
+   {
+    "family": "Hansen",
+    "given": "Sydney J"
+   },
+   {
+    "family": "Hughes",
+    "given": "Christopher G"
+   },
+   {
+    "family": "George",
+    "given": "Tobias"
+   },
+   {
+    "family": "Herbert",
+    "given": "J Taylor"
+   },
+   {
+    "family": "Shapiro",
+    "given": "Nathan I"
+   },
+   {
+    "family": "Schauer",
+    "given": "Steven G"
+   },
+   {
+    "family": "Long",
+    "given": "Brit J"
+   },
+   {
+    "family": "Imhoff",
+    "given": "Brant"
+   },
+   {
+    "family": "Wang",
+    "given": "Li"
+   },
+   {
+    "family": "Rhoads",
+    "given": "Jillian P"
+   },
+   {
+    "family": "Womack",
+    "given": "Kelsey N"
+   },
+   {
+    "family": "Janz",
+    "given": "David R"
+   },
+   {
+    "family": "Self",
+    "given": "Wesley H"
+   },
+   {
+    "family": "Rice",
+    "given": "Todd W"
+   },
+   {
+    "family": "Ginde",
+    "given": "Adit A"
+   },
+   {
+    "family": "Casey",
+    "given": "Jonathan D"
+   },
+   {
+    "family": "Semler",
+    "given": "Matthew W"
+   },
+   {
+    "family": "DEVICE Investigators and the Pragmatic Critical Care Research Group"
+   }
+  ],
+  "container-title-short": "N Engl J Med",
+  "container-title": "The New England journal of medicine",
+  "publisher-place": "United States",
+  "ISSN": "0028-4793",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     8,
+     3
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     16
+    ]
+   ]
+  },
+  "page": "418-429",
+  "volume": "389",
+  "issue": "5",
+  "PMID": "37326325",
+  "PMCID": "PMC11075576",
+  "DOI": "10.1056/NEJMoa2301601",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "casey2026",
+  "title": "Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults",
+  "author": [
+   {
+    "family": "Casey",
+    "given": "Jonathan D"
+   },
+   {
+    "family": "Seitz",
+    "given": "Kevin P"
+   },
+   {
+    "family": "Driver",
+    "given": "Brian E"
+   },
+   {
+    "family": "Gibbs",
+    "given": "Kevin W"
+   },
+   {
+    "family": "Ginde",
+    "given": "Adit A"
+   },
+   {
+    "family": "Trent",
+    "given": "Stacy A"
+   },
+   {
+    "family": "Russell",
+    "given": "Derek W"
+   },
+   {
+    "family": "Muhs",
+    "given": "Amelia L"
+   },
+   {
+    "family": "Prekker",
+    "given": "Matthew E"
+   },
+   {
+    "family": "Gaillard",
+    "given": "John P"
+   },
+   {
+    "family": "Resnick-Ault",
+    "given": "Daniel"
+   },
+   {
+    "family": "Stewart",
+    "given": "L Jane"
+   },
+   {
+    "family": "Whitson",
+    "given": "Micah R"
+   },
+   {
+    "family": "DeMasi",
+    "given": "Stephanie C"
+   },
+   {
+    "family": "Robinson",
+    "given": "Aaron E"
+   },
+   {
+    "family": "Palakshappa",
+    "given": "Jessica A"
+   },
+   {
+    "family": "Aggarwal",
+    "given": "Neil R"
+   },
+   {
+    "family": "Brainard",
+    "given": "Jason C"
+   },
+   {
+    "family": "Douin",
+    "given": "David J"
+   },
+   {
+    "family": "Marvi",
+    "given": "Tanya K"
+   },
+   {
+    "family": "Scott",
+    "given": "Benjamin K"
+   },
+   {
+    "family": "Alber",
+    "given": "Sarah M"
+   },
+   {
+    "family": "Lyle",
+    "given": "Carolynn"
+   },
+   {
+    "family": "Gandotra",
+    "given": "Sheetal"
+   },
+   {
+    "family": "Van Schaik",
+    "given": "Graham W"
+   },
+   {
+    "family": "Lacy",
+    "given": "Aaron J"
+   },
+   {
+    "family": "Sherlin",
+    "given": "Kristen C"
+   },
+   {
+    "family": "Erickson",
+    "given": "Heidi L"
+   },
+   {
+    "family": "Cain",
+    "given": "J Maycee"
+   },
+   {
+    "family": "Redman",
+    "given": "Brianne"
+   },
+   {
+    "family": "Beach",
+    "given": "Logan L"
+   },
+   {
+    "family": "Gould",
+    "given": "Barbara"
+   },
+   {
+    "family": "McIntosh",
+    "given": "Jasmine"
+   },
+   {
+    "family": "Lewis",
+    "given": "Ariel A"
+   },
+   {
+    "family": "Lloyd",
+    "given": "Bradley D"
+   },
+   {
+    "family": "Israel",
+    "given": "Tiffany L"
+   },
+   {
+    "family": "Imhoff",
+    "given": "Brant"
+   },
+   {
+    "family": "Wang",
+    "given": "Li"
+   },
+   {
+    "family": "Spicer",
+    "given": "Alexandra B"
+   },
+   {
+    "family": "Churpek",
+    "given": "Matthew M"
+   },
+   {
+    "family": "Rice",
+    "given": "Todd W"
+   },
+   {
+    "family": "Self",
+    "given": "Wesley H"
+   },
+   {
+    "family": "Han",
+    "given": "Jin H"
+   },
+   {
+    "family": "Semler",
+    "given": "Matthew W"
+   },
+   {
+    "family": "RSI Investigators and the Pragmatic Critical Care Research Group"
+   }
+  ],
+  "container-title-short": "N Engl J Med",
+  "container-title": "The New England journal of medicine",
+  "publisher-place": "United States",
+  "ISSN": "0028-4793",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     23
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     9
+    ]
+   ]
+  },
+  "page": "1608-1620",
+  "volume": "394",
+  "issue": "16",
+  "PMID": "41369227",
+  "PMCID": "PMC12711137",
+  "DOI": "10.1056/NEJMoa2511420",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "tran2015",
+  "title": "Rocuronium versus succinylcholine for rapid sequence induction intubation",
+  "author": [
+   {
+    "family": "Tran",
+    "given": "Diem T T"
+   },
+   {
+    "family": "Newton",
+    "given": "Ethan K"
+   },
+   {
+    "family": "Mount",
+    "given": "Victoria A H"
+   },
+   {
+    "family": "Lee",
+    "given": "Jacques S"
+   },
+   {
+    "family": "Wells",
+    "given": "George A"
+   },
+   {
+    "family": "Perry",
+    "given": "Jeffrey J"
+   }
+  ],
+  "container-title-short": "Cochrane Database Syst Rev",
+  "container-title": "The Cochrane database of systematic reviews",
+  "publisher-place": "England",
+  "ISSN": "1361-6137",
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     10,
+     29
+    ]
+   ]
+  },
+  "page": "CD002788",
+  "volume": "2015",
+  "issue": "10",
+  "PMID": "26512948",
+  "PMCID": "PMC7104695",
+  "DOI": "10.1002/14651858.CD002788.pub3",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "acquisto2023",
+  "title": "Society of Critical Care Medicine Clinical Practice Guidelines for Rapid Sequence Intubation in the Critically Ill Adult Patient",
+  "author": [
+   {
+    "family": "Acquisto",
+    "given": "Nicole M"
+   },
+   {
+    "family": "Mosier",
+    "given": "Jarrod M"
+   },
+   {
+    "family": "Bittner",
+    "given": "Edward A"
+   },
+   {
+    "family": "Patanwala",
+    "given": "Asad E"
+   },
+   {
+    "family": "Hirsch",
+    "given": "Karen G"
+   },
+   {
+    "family": "Hargwood",
+    "given": "Pamela"
+   },
+   {
+    "family": "Oropello",
+    "given": "John M"
+   },
+   {
+    "family": "Bodkin",
+    "given": "Ryan P"
+   },
+   {
+    "family": "Groth",
+    "given": "Christine M"
+   },
+   {
+    "family": "Kaucher",
+    "given": "Kevin A"
+   },
+   {
+    "family": "Slampak-Cindric",
+    "given": "Angela A"
+   },
+   {
+    "family": "Manno",
+    "given": "Edward M"
+   },
+   {
+    "family": "Mayer",
+    "given": "Stephen A"
+   },
+   {
+    "family": "Peterson",
+    "given": "Lars-Kristofer N"
+   },
+   {
+    "family": "Fulmer",
+    "given": "Jeremy"
+   },
+   {
+    "family": "Galton",
+    "given": "Christopher"
+   },
+   {
+    "family": "Bleck",
+    "given": "Thomas P"
+   },
+   {
+    "family": "Chase",
+    "given": "Karin"
+   },
+   {
+    "family": "Heffner",
+    "given": "Alan C"
+   },
+   {
+    "family": "Gunnerson",
+    "given": "Kyle J"
+   },
+   {
+    "family": "Boling",
+    "given": "Bryan"
+   },
+   {
+    "family": "Murray",
+    "given": "Michael J"
+   }
+  ],
+  "container-title-short": "Crit Care Med",
+  "container-title": "Critical care medicine",
+  "publisher-place": "United States",
+  "ISSN": "0090-3493",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     10,
+     1
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2023,
+     9,
+     14
+    ]
+   ]
+  },
+  "page": "1411-1430",
+  "volume": "51",
+  "issue": "10",
+  "PMID": "37707379",
+  "DOI": "10.1097/CCM.0000000000006000",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "mendes2026",
+  "title": "Neuromuscular blocking agents for tracheal intubation of critically ill adults: a systematic review and meta-analysis",
+  "author": [
+   {
+    "family": "Mendes",
+    "given": "Pedro Vitale"
+   },
+   {
+    "family": "Maia",
+    "given": "Ian Ward Abdalla"
+   },
+   {
+    "family": "Hellmann",
+    "given": "Rafael von"
+   },
+   {
+    "family": "Gerberi",
+    "given": "Danielle"
+   },
+   {
+    "family": "Besen",
+    "given": "Bruno Adler Maccagnan Pinheiro"
+   },
+   {
+    "family": "Oliveira J E Silva",
+    "given": "Lucas"
+   }
+  ],
+  "container-title-short": "Eur J Emerg Med",
+  "container-title": "European journal of emergency medicine : official journal of the European Society for Emergency Medicine",
+  "publisher-place": "England",
+  "ISSN": "0969-9546",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     1
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     24
+    ]
+   ]
+  },
+  "page": "324-333",
+  "volume": "33",
+  "issue": "5",
+  "PMID": "41955334",
+  "DOI": "10.1097/MEJ.0000000000001338",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "kei2025",
+  "title": "Intubation Practices in Community Emergency Departments",
+  "author": [
+   {
+    "family": "Kei",
+    "given": "Jonathan"
+   },
+   {
+    "family": "Eurick",
+    "given": "Travis"
+   },
+   {
+    "family": "Hauck",
+    "given": "Tom A"
+   }
+  ],
+  "container-title-short": "Ann Emerg Med",
+  "container-title": "Annals of emergency medicine",
+  "publisher-place": "United States",
+  "ISSN": "0196-0644",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     8
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     10
+    ]
+   ]
+  },
+  "page": "169-174",
+  "volume": "86",
+  "issue": "2",
+  "PMID": "39797884",
+  "DOI": "10.1016/j.annemergmed.2024.11.021",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "marcus2026",
+  "title": "Rapid Sequence Induction Practices and Outcomes in Abdominal Surgery Patients: A Multicenter Observational Cohort Study",
+  "author": [
+   {
+    "family": "Marcus",
+    "given": "Sivan G"
+   },
+   {
+    "family": "Mathis",
+    "given": "Michael"
+   },
+   {
+    "family": "Bokoch",
+    "given": "Michael P"
+   },
+   {
+    "family": "Freundlich",
+    "given": "Robert"
+   },
+   {
+    "family": "Chen",
+    "given": "David"
+   },
+   {
+    "family": "Chen",
+    "given": "Lee-Lynn"
+   },
+   {
+    "family": "Legrand",
+    "given": "Matthieu"
+   },
+   {
+    "family": "MPOG Collaborators"
+   }
+  ],
+  "container-title-short": "Anesthesiology",
+  "container-title": "Anesthesiology",
+  "publisher-place": "United States",
+  "ISSN": "0003-3022",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     1
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     8
+    ]
+   ]
+  },
+  "page": "580-590",
+  "volume": "145",
+  "issue": "3",
+  "PMID": "42257652",
+  "DOI": "10.1097/ALN.0000000000006165",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "pappal2021",
+  "title": "The ED-AWARENESS Study: A Prospective, Observational Cohort Study of Awareness With Paralysis in Mechanically Ventilated Patients Admitted From the Emergency Department",
+  "author": [
+   {
+    "family": "Pappal",
+    "given": "Ryan D"
+   },
+   {
+    "family": "Roberts",
+    "given": "Brian W"
+   },
+   {
+    "family": "Mohr",
+    "given": "Nicholas M"
+   },
+   {
+    "family": "Ablordeppey",
+    "given": "Enyo"
+   },
+   {
+    "family": "Wessman",
+    "given": "Brian T"
+   },
+   {
+    "family": "Drewry",
+    "given": "Anne M"
+   },
+   {
+    "family": "Winkler",
+    "given": "Winston"
+   },
+   {
+    "family": "Yan",
+    "given": "Yan"
+   },
+   {
+    "family": "Kollef",
+    "given": "Marin H"
+   },
+   {
+    "family": "Avidan",
+    "given": "Michael S"
+   },
+   {
+    "family": "Fuller",
+    "given": "Brian M"
+   }
+  ],
+  "container-title-short": "Ann Emerg Med",
+  "container-title": "Annals of emergency medicine",
+  "publisher-place": "United States",
+  "ISSN": "0196-0644",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     5
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2021,
+     1,
+     21
+    ]
+   ]
+  },
+  "page": "532-544",
+  "volume": "77",
+  "issue": "5",
+  "PMID": "33485698",
+  "PMCID": "PMC8166299",
+  "DOI": "10.1016/j.annemergmed.2020.10.012",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "elliott2017",
+  "title": "Living systematic review: 1. Introduction-the why, what, when, and how",
+  "author": [
+   {
+    "family": "Elliott",
+    "given": "Julian H"
+   },
+   {
+    "family": "Synnot",
+    "given": "Anneliese"
+   },
+   {
+    "family": "Turner",
+    "given": "Tari"
+   },
+   {
+    "family": "Simmonds",
+    "given": "Mark"
+   },
+   {
+    "family": "Akl",
+    "given": "Elie A"
+   },
+   {
+    "family": "McDonald",
+    "given": "Steve"
+   },
+   {
+    "family": "Salanti",
+    "given": "Georgia"
+   },
+   {
+    "family": "Meerpohl",
+    "given": "Joerg"
+   },
+   {
+    "family": "MacLehose",
+    "given": "Harriet"
+   },
+   {
+    "family": "Hilton",
+    "given": "John"
+   },
+   {
+    "family": "Tovey",
+    "given": "David"
+   },
+   {
+    "family": "Shemilt",
+    "given": "Ian"
+   },
+   {
+    "family": "Thomas",
+    "given": "James"
+   },
+   {
+    "family": "Living Systematic Review Network"
+   }
+  ],
+  "container-title-short": "J Clin Epidemiol",
+  "container-title": "Journal of clinical epidemiology",
+  "publisher-place": "United States",
+  "ISSN": "0895-4356",
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     11
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2017,
+     9,
+     11
+    ]
+   ]
+  },
+  "page": "23-30",
+  "volume": "91",
+  "PMID": "28912002",
+  "DOI": "10.1016/j.jclinepi.2017.08.010",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "april2026",
+  "title": "Rocuronium dose and first-attempt intubation success in the critically ill: secondary analysis of two multicenter trials",
+  "author": [
+   {
+    "family": "April",
+    "given": "Michael D"
+   },
+   {
+    "family": "Butler",
+    "given": "Harris"
+   },
+   {
+    "family": "DeMasi",
+    "given": "Stephanie C"
+   },
+   {
+    "family": "Aggarwal",
+    "given": "Neil R"
+   },
+   {
+    "family": "Andrea",
+    "given": "Luke J"
+   },
+   {
+    "family": "Barker",
+    "given": "Andrew B"
+   },
+   {
+    "family": "Barnes",
+    "given": "Christopher R"
+   },
+   {
+    "family": "Brainard",
+    "given": "Jason C"
+   },
+   {
+    "family": "Brewer",
+    "given": "Joseph Michael"
+   },
+   {
+    "family": "Driver",
+    "given": "Brian E"
+   },
+   {
+    "family": "Gaillard",
+    "given": "John P"
+   },
+   {
+    "family": "Gandotra",
+    "given": "Sheetal"
+   },
+   {
+    "family": "Ghamande",
+    "given": "Shekhar A"
+   },
+   {
+    "family": "Gibbs",
+    "given": "Kevin W"
+   },
+   {
+    "family": "Herbert",
+    "given": "James Taylor"
+   },
+   {
+    "family": "Hughes",
+    "given": "Christopher G"
+   },
+   {
+    "family": "Janz",
+    "given": "David R"
+   },
+   {
+    "family": "Joffe",
+    "given": "Aaron M"
+   },
+   {
+    "family": "Khan",
+    "given": "Akram"
+   },
+   {
+    "family": "Kramer",
+    "given": "Patrick J"
+   },
+   {
+    "family": "Latimer",
+    "given": "Andrew J"
+   },
+   {
+    "family": "Mitchell",
+    "given": "Steven H"
+   },
+   {
+    "family": "Moskowitz",
+    "given": "Ari L"
+   },
+   {
+    "family": "Page",
+    "given": "David B"
+   },
+   {
+    "family": "Prekker",
+    "given": "Matthew E"
+   },
+   {
+    "family": "Resnick-Ault",
+    "given": "Daniel"
+   },
+   {
+    "family": "Self",
+    "given": "Wesley H"
+   },
+   {
+    "family": "Smith",
+    "given": "Lane M"
+   },
+   {
+    "family": "Sottile",
+    "given": "Peter D"
+   },
+   {
+    "family": "Stempek",
+    "given": "Susan B"
+   },
+   {
+    "family": "Trent",
+    "given": "Stacy A"
+   },
+   {
+    "family": "Vonderhaar",
+    "given": "Derek J"
+   },
+   {
+    "family": "Walker",
+    "given": "James E"
+   },
+   {
+    "family": "White",
+    "given": "Heath D"
+   },
+   {
+    "family": "Semler",
+    "given": "Matthew W"
+   },
+   {
+    "family": "Casey",
+    "given": "Jonathan D"
+   },
+   {
+    "family": "Schauer",
+    "given": "Steven G"
+   },
+   {
+    "family": "Ginde",
+    "given": "Adit A"
+   }
+  ],
+  "container-title-short": "Am J Respir Crit Care Med",
+  "container-title": "American journal of respiratory and critical care medicine",
+  "publisher-place": "England",
+  "ISSN": "1073-449X",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     1
+    ]
+   ]
+  },
+  "page": "1740-1749",
+  "volume": "212",
+  "issue": "8",
+  "PMID": "42149702",
+  "PMCID": "PMC13424686",
+  "DOI": "10.1093/ajrccm/aamag203",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "cao2025",
+  "title": "Development of Prompt Templates for Large Language Model-Driven Screening in Systematic Reviews",
+  "author": [
+   {
+    "family": "Cao",
+    "given": "Christian"
+   },
+   {
+    "family": "Sang",
+    "given": "Jason"
+   },
+   {
+    "family": "Arora",
+    "given": "Rohit"
+   },
+   {
+    "family": "Chen",
+    "given": "David"
+   },
+   {
+    "family": "Kloosterman",
+    "given": "Robert"
+   },
+   {
+    "family": "Cecere",
+    "given": "Matthew"
+   },
+   {
+    "family": "Gorla",
+    "given": "Jaswanth"
+   },
+   {
+    "family": "Saleh",
+    "given": "Richard"
+   },
+   {
+    "family": "Drennan",
+    "given": "Ian"
+   },
+   {
+    "family": "Teja",
+    "given": "Bijan"
+   },
+   {
+    "family": "Fehlings",
+    "given": "Michael"
+   },
+   {
+    "family": "Ronksley",
+    "given": "Paul"
+   },
+   {
+    "family": "Leung",
+    "given": "Alexander A"
+   },
+   {
+    "family": "Weisz",
+    "given": "Dany E"
+   },
+   {
+    "family": "Ware",
+    "given": "Harriet"
+   },
+   {
+    "family": "Whelan",
+    "given": "Mairead"
+   },
+   {
+    "family": "Emerson",
+    "given": "David B"
+   },
+   {
+    "family": "Arora",
+    "given": "Rahul K"
+   },
+   {
+    "family": "Bobrovitz",
+    "given": "Niklas"
+   }
+  ],
+  "container-title-short": "Ann Intern Med",
+  "container-title": "Annals of internal medicine",
+  "publisher-place": "United States",
+  "ISSN": "0003-4819",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     3
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2025,
+     2,
+     25
+    ]
+   ]
+  },
+  "page": "389-401",
+  "volume": "178",
+  "issue": "3",
+  "PMID": "39993313",
+  "DOI": "10.7326/ANNALS-24-02189",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "gartlehner2025",
+  "title": "Artificial Intelligence-Assisted Data Extraction With a Large Language Model: A Study Within Reviews",
+  "author": [
+   {
+    "family": "Gartlehner",
+    "given": "Gerald"
+   },
+   {
+    "family": "Kugley",
+    "given": "Shannon"
+   },
+   {
+    "family": "Crotty",
+    "given": "Karen"
+   },
+   {
+    "family": "Viswanathan",
+    "given": "Meera"
+   },
+   {
+    "family": "Dobrescu",
+    "given": "Andreea"
+   },
+   {
+    "family": "Nussbaumer-Streit",
+    "given": "Barbara"
+   },
+   {
+    "family": "Booth",
+    "given": "Graham"
+   },
+   {
+    "family": "Treadwell",
+    "given": "Jonathan R"
+   },
+   {
+    "family": "Han",
+    "given": "Jung Min"
+   },
+   {
+    "family": "Wagner",
+    "given": "Jesse"
+   },
+   {
+    "family": "Apaydin",
+    "given": "Eric A"
+   },
+   {
+    "family": "Coppola",
+    "given": "Erin L"
+   },
+   {
+    "family": "Maglione",
+    "given": "Margaret"
+   },
+   {
+    "family": "Hilscher",
+    "given": "Rainer"
+   },
+   {
+    "family": "Chew",
+    "given": "Robert"
+   },
+   {
+    "family": "Pilar",
+    "given": "Meagan"
+   },
+   {
+    "family": "Swanton",
+    "given": "Bryan"
+   },
+   {
+    "family": "Kahwati",
+    "given": "Leila C"
+   }
+  ],
+  "container-title-short": "Ann Intern Med",
+  "container-title": "Annals of internal medicine",
+  "publisher-place": "United States",
+  "ISSN": "0003-4819",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     12
+    ]
+   ]
+  },
+  "epub-date": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     4
+    ]
+   ]
+  },
+  "page": "1763-1771",
+  "volume": "178",
+  "issue": "12",
+  "PMID": "41183336",
+  "PMCID": "PMC13091441",
+  "DOI": "10.7326/ANNALS-25-00739",
+  "type": "article-journal"
+ },
+ {
+  "source": "PubMed",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "id": "edawareness2protocol",
+  "title": "Awareness with paralysis and symptoms of post-traumatic stress disorder among mechanically ventilated emergency department survivors (ED-AWARENESS-2 Trial): study protocol for a pragmatic, multicenter, stepped wedge cluster randomized trial",
+  "author": [
+   {
+    "family": "Fuller",
+    "given": "Brian M"
+   },
+   {
+    "family": "Driver",
+    "given": "Brian E"
+   },
+   {
+    "family": "Roberts",
+    "given": "Michael B"
+   },
+   {
+    "family": "Schorr",
+    "given": "Christa A"
+   },
+   {
+    "family": "Thompson",
+    "given": "Kathryn"
+   },
+   {
+    "family": "Faine",
+    "given": "Brett"
+   },
+   {
+    "family": "Yeary",
+    "given": "Julianne"
+   },
+   {
+    "family": "Mohr",
+    "given": "Nicholas M"
+   },
+   {
+    "family": "Pappal",
+    "given": "Ryan D"
+   },
+   {
+    "family": "Stephens",
+    "given": "Robert J"
+   },
+   {
+    "family": "Yan",
+    "given": "Yan"
+   },
+   {
+    "family": "Johnson",
+    "given": "Nicholas J"
+   },
+   {
+    "family": "Roberts",
+    "given": "Brian W"
+   }
+  ],
+  "container-title-short": "Trials",
+  "container-title": "Trials",
+  "publisher-place": "England",
+  "ISSN": "1745-6215",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     11,
+     25
+    ]
+   ]
+  },
+  "page": "753",
+  "volume": "24",
+  "issue": "1",
+  "PMID": "38001507",
+  "PMCID": "PMC10675941",
+  "DOI": "10.1186/s13063-023-07764-5",
+  "type": "article-journal"
+ },
+ {
+  "id": "robinsiv2",
+  "type": "webpage",
+  "title": "Risk Of Bias In Non-randomized Studies - of Interventions, Version 2 (ROBINS-I V2), draft version",
+  "author": [
+   {
+    "family": "Sterne",
+    "given": "Jonathan A. C."
+   },
+   {
+    "family": "Higgins",
+    "given": "Julian P. T."
+   }
+  ],
+  "container-title": "riskofbias.info",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     20
+    ]
+   ]
+  },
+  "URL": "https://www.riskofbias.info/welcome/robins-i-v2",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": "brms2017",
+  "type": "article-journal",
+  "title": "brms: An R package for Bayesian multilevel models using Stan",
+  "author": [
+   {
+    "family": "Bürkner",
+    "given": "Paul-Christian"
+   }
+  ],
+  "container-title": "Journal of Statistical Software",
+  "volume": "80",
+  "issue": "1",
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "DOI": "10.18637/jss.v080.i01",
+  "page": "1-28"
+ },
+ {
+  "id": "nct05534243",
+  "type": "webpage",
+  "title": "Awareness With Paralysis and Post-Traumatic Stress Disorder Among Mechanically Ventilated Emergency Department Survivors: the ED-AWARENESS-2 Trial (NCT05534243)",
+  "container-title": "ClinicalTrials.gov",
+  "URL": "https://clinicaltrials.gov/study/NCT05534243",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "type": "journal-article",
+  "title": "Comparison of Rocuronium and Succinylcholine for First‐Attempt Intubation Success in the Emergency Department",
+  "container-title": "Journal of Clinical Pharmacy and Therapeutics",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-5306-0072",
+    "authenticated-orcid": false,
+    "given": "Helen Y.",
+    "family": "Wang",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3918-7824",
+    "authenticated-orcid": false,
+    "given": "Kaitlin E.",
+    "family": "Crowley",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7047-7512",
+    "authenticated-orcid": false,
+    "given": "Lena K.",
+    "family": "Tran",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1313-5241",
+    "authenticated-orcid": false,
+    "given": "Calvin A.",
+    "family": "Brown",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0003-0261",
+    "authenticated-orcid": false,
+    "given": "Kaylee",
+    "family": "Marino",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     1
+    ]
+   ]
+  },
+  "volume": "2024",
+  "DOI": "10.1155/2024/5581626",
+  "issue": "1",
+  "id": "wang2024",
+  "page": "5581626"
+ }
+]

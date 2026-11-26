@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "required": ["report_kind", "stratum", "criteria", "decision", "fails", "emergency_surgery", "sugammadex_arm",
+               "default_policy", "trial_ids", "reason"],
+  "properties": {
+    "report_kind": {"enum": ["article", "preprint", "registry_record", "conference_abstract", "protocol", "other"]},
+    "stratum": {"enum": ["rct", "nrs", "none"]},
+    "criteria": {
+      "type": "object",
+      "required": ["report_type", "design", "population_setting", "comparison", "outcomes"],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["status", "quote", "page"],
+        "properties": {"status": {"enum": ["met", "not_met", "unclear"]}, "quote": {"type": "string"},
+                       "page": {"type": ["integer", "null"], "minimum": 1}}
+      }
+    },
+    "decision": {"enum": ["include", "exclude", "unsure"]},
+    "fails": {"enum": ["report_type", "design", "population_setting", "comparison", "outcomes", "none"]},
+    "emergency_surgery": {"type": "boolean"},
+    "sugammadex_arm": {"type": "boolean"},
+    "default_policy": {"type": "boolean"},
+    "trial_ids": {"type": "array", "items": {"type": "string"}},
+    "reason": {"type": "string"}
+  }
+}

@@ -1,0 +1,7 @@
+outcome,factors
+cardiac_arrest,Shock; peri-arrest state or severity; pre-induction hypoxaemia; hyperkalaemia risk; baseline arrhythmia or bradycardia; site default and era
+bradycardia_arrhythmia,Baseline arrhythmia or bradycardia; hyperkalaemia risk; shock; pre-induction hypoxaemia; site default and era
+awareness,Pre-intubation coma; shock; site default and era
+hyperkalaemia,"Hyperkalaemia risk (renal failure, burns, crush injury, neuromuscular disease, immobilisation); site default and era"
+anaphylaxis,History of allergy or anaphylaxis; site default and era
+malignant_hyperthermia,Personal or family history of malignant hyperthermia

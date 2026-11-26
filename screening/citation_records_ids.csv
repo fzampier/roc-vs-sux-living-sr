@@ -1,0 +1,693 @@
+record_id,in_pubmed,in_embase,pmid,embase_an,doi,year,first_author,pub_type,language,source_ids
+CIOAW142486544,0,0,,,10.1007/978-2-287-99029-8_8,2010,Fabrice Cook,Book chapter,French,fwd:sluga2005:PM16243994
+CIOAW1445397438,0,0,,,10.1017/cbo9781107323919.009,2014,Titus C Yeung,Book chapter,English,fwd:sluga2005:PM16243994
+CIOAW1507161653,0,0,,,10.7326/0003-4819-117-8-703_2,1992,,Article,English,back:review:tran2015
+CIOAW1607778606,0,0,,,10.11606/d.5.2010.tde-03092010-114901,2010,Graziela de Almeida Sukys,Dissertation,Portuguese,fwd:larsen2005:PM16211732
+CIOAW1677780114,0,0,,,10.1080/312704000917,2004,Henry E. Wang,Article,English,fwd:laurin2000:PM11099426
+CIOAW1953379242,0,0,,,,2006,Rébecca Têtu,Article,French,fwd:laurin2000:PM11099426
+CIOAW196023538,0,0,,,10.1007/978-1-4471-6362-6_27,2014,Derek S. Wheeler,Book chapter,English,fwd:sluga2005:PM16243994
+CIOAW1965558839,0,0,,,10.1001/jama.1994.03520040080048,1994,Mark L. Mitchell,Article,English,back:review:karcioglu2006
+CIOAW1972534993,0,0,,,10.1016/j.rca.2012.07.005,2012,Ricardo Poveda-Jaramillo,Article,Spanish,fwd:sluga2005:PM16243994
+CIOAW1972851996,0,0,,,10.1016/j.rcae.2012.09.001,2012,Ricardo Poveda-Jaramillo,Article,English,fwd:sluga2005:PM16243994
+CIOAW1990107482,0,0,,,10.1016/j.amj.2011.10.004,2012,Daniel G. Hankins,Article,English,back:billups2019:PM30711084
+CIOAW2002796391,0,0,,,10.1097/00000542-199109001-01065,1991,Michäel Dubois,Article,English,back:review:perry2003; back:review:perry2008; back:review:tran2015
+CIOAW2015040485,0,0,,,10.1097/00005373-200101000-00024,2001,Maj Eisinger,Article,English,back:review:karcioglu2006
+CIOAW2019225259,0,0,,,10.1213/00000539-196307000-00021,1963,Elizabeth G. Dowdy,Article,English,back:laurin2000:PM11099426
+CIOAW2020094799,0,0,,,10.1053/sane.2002.34123,2002,James E. Caldwell,Article,English,fwd:laurin2000:PM11099426
+CIOAW2026053404,0,0,,,10.1046/j.1442-2026.2001.00222.x,2001,Anna Holdgate,Article,English,back:review:perry2002; back:review:perry2003; back:review:perry2008; back:review:tran2015; back:review:tran2017
+CIOAW2045147493,0,0,,,10.1097/01.ccm.0000070163.50638.c8,2003,Katheryn E. Gambetta,Article,English,back:pankey2022:PM36340623
+CIOAW2047722659,0,0,,,10.1001/jama.279.15.1223-a,1998,M. H. Bell,Article,English,back:review:karcioglu2006
+CIOAW2056099355,0,0,,,10.2199/jjsca.28.828,2008,Takahiro Suzuki,Article,English,fwd:larsen2005:PM16211732
+CIOAW2063048193,0,0,,,10.4097/kjae.2007.52.4.392,2007,Soo Hwan Kim,Article,English,fwd:sluga2005:PM16243994
+CIOAW2078129874,0,0,,,10.1093/biomet/80.1.27,1993,David Firth,Article,English,back:fuller2022:PM35866657
+CIOAW2084562251,0,0,,,10.1111/j.1365-2044.1988.tb05778.x,1988,W.A. Horton,Article,English,back:laurin2000:PM11099426
+CIOAW2088564498,0,0,,,10.1097/00003643-199709001-00021,1997,A. M. Lam,Article,English,back:review:perry2003; back:review:perry2008; back:review:tran2015
+CIOAW2089181474,0,0,,,10.2199/jjsca.28.822,2008,Takasumi Katoh,Article,English,fwd:sluga2005:PM16243994
+CIOAW2121646669,0,0,,,,2007,David Neilipovitz,Article,French,fwd:sluga2005:PM16243994
+CIOAW2159573703,0,0,,,10.1136/emermed-2020-211011.1,2020,Kevin C Mackway-Jones,Article,English,back:review:tran2017
+CIOAW2172768833,0,0,,,10.7439/ijpr.v3i2.46,2013,Virendrakumar Belekar,Article,English,fwd:larsen2005:PM16211732; fwd:laurin2000:PM11099426
+CIOAW2182637537,0,0,,,,2014,Matthew DiGiusto,Article,English,fwd:laurin2000:PM11099426
+CIOAW2184922352,0,0,,,10.21649/akemu.v14i1.100,2008,Ali A. Sheikh N A,Article,English,fwd:larsen2005:PM16211732; fwd:sluga2005:PM16243994
+CIOAW2282278689,0,0,,,10.1017/cbo9781107323919.002,2014,John Fuller,Book chapter,English,fwd:sluga2005:PM16243994
+CIOAW2283807822,0,0,,,,2015,M. Le Colonel Serres,Dissertation,French,fwd:marsch2011:PM21846380; fwd:sluga2005:PM16243994
+CIOAW2306327799,0,0,,,10.1056/em200102140000001,2001,DM Birnbaumer,Article,English,fwd:laurin2000:PM11099426
+CIOAW2314268663,0,0,,,10.4103/2455-7765.173005,2016,Ling Pei,Article,English,fwd:sluga2005:PM16243994
+CIOAW2323677565,0,0,,,10.4097/kjae.2004.46.4.402,2004,Jung‐Won Park,Article,English,fwd:laurin2000:PM11099426
+CIOAW2331961593,0,0,,,10.1097/01.sa.0000422036.99262.93,2012,G.D. Simpson,Article,English,back:review:sccm2023
+CIOAW2333632346,0,0,,,10.2199/jjsca.30.438,2010,Junzo Takeda,Article,English,fwd:sluga2005:PM16243994
+CIOAW2339499749,0,0,,,10.1056/em200512210000006,2005,Ron M. Walls,Article,English,fwd:sluga2005:PM16243994
+CIOAW2396252081,0,0,,,10.1007/s10049-016-0171-8,2016,Markus Roeßler,Article,German,fwd:larsen2005:PM16211732
+CIOAW2461244245,0,0,,,10.5580/2707,2003,,Article,English,fwd:laurin2000:PM11099426
+CIOAW2486054487,0,0,,,10.1016/b978-1-4160-3623-4.00005-5,2010,Laura R. Hopson,Book chapter,English,fwd:laurin2000:PM11099426
+CIOAW2490463529,0,0,,,10.1016/b978-1-4377-1614-6.00023-9,2011,Ronald D. Miller,Book chapter,English,fwd:sluga2005:PM16243994
+CIOAW2491925601,0,0,,,10.1016/b978-1-4377-2764-7.00046-4,2012,Kurt Ruetzler,Book chapter,English,fwd:sluga2005:PM16243994
+CIOAW2494302393,0,0,,,10.1016/b978-1-4160-5996-7.00019-5,2009,Richard P. Dutton,Book chapter,English,fwd:sluga2005:PM16243994
+CIOAW2513061643,0,0,,,10.1016/s0012-3692(15)51297-x,2007,J. Matthias Walz,Article,English,fwd:sluga2005:PM16243994
+CIOAW2528120611,0,0,,,10.1007/978-3-319-33341-0_47,2016,Mark‐Alan Pizzini,Book chapter,English,fwd:marsch2011:PM21846380
+CIOAW2584164242,0,0,,,10.21474/ijar01/2888,2017,Dr.Mayank. Agrey.,Article,English,fwd:sluga2005:PM16243994
+CIOAW2584607770,0,0,,,10.9790/0853-1601100105,2017,Rajesh Panda,Article,English,fwd:marsch2011:PM21846380
+CIOAW2603390547,0,0,,,,2015,Omid Azizi Farzan Modarresi,Article,English,back:review:tran2015
+CIOAW2605135015,0,0,,,10.14260/jemds/2015/693,2015,Abhishek Kumar,Article,English,back:review:sccm2023; fwd:marsch2011:PM21846380
+CIOAW2685082938,0,0,,,10.14260/jemds/2017/127,2017,Biswajit Sutradhar,Article,English,fwd:laurin2000:PM11099426; fwd:sluga2005:PM16243994
+CIOAW2735514997,0,0,,,10.18410/jebmh/2017/67,2017,Radha Korumbil Raghavan,Article,English,fwd:sluga2005:PM16243994
+CIOAW2740293376,0,0,,,10.18410/jebmh/2017/599,2017,Dadichiluka Veeragouri Sankararao,Article,English,fwd:sluga2005:PM16243994
+CIOAW2755647908,0,0,,,10.1007/978-3-319-31512-6_5-1,2017,Tomohiro Yamamoto,Book chapter,English,fwd:sluga2005:PM16243994
+CIOAW2759916696,0,0,,,10.18535/jmscr/v5i9.96,2017,Shiny Gangadharan,Article,English,fwd:sluga2005:PM16243994
+CIOAW2782288696,0,0,,,,2005,Kathy Kendrick,Article,English,fwd:laurin2000:PM11099426
+CIOAW2791233239,0,0,,,10.15446/rcciquifa.v46n3.69467,2017,Roger Caraballo Marimón,Article,Spanish,fwd:marsch2011:PM21846380
+CIOAW2802507341,0,0,,,10.3166/rea-2018-0021,2018,Jean-Charles Delmas,Article,French,fwd:marsch2011:PM21846380
+CIOAW2893761596,0,0,,,10.18203/2320-6012.ijrms20184060,2018,M. Sajina,Article,English,fwd:sluga2005:PM16243994
+CIOAW2898451778,0,0,,,,2019,Michael Gulenay,Article,English,back:demasi2025:PM39387758
+CIOAW2900667721,0,0,,,10.14260/jemds/2018/686,2018,Srinivasa Rao M,Article,English,back:review:sccm2023; fwd:larsen2005:PM16211732; fwd:laurin2000:PM11099426
+CIOAW2907314679,0,0,,,10.14260/jemds/2018/870,2018,Gudala Prasanna Kumar,Article,English,fwd:sluga2005:PM16243994
+CIOAW2913473125,0,0,,,10.1016/s1280-4703(15)73876-4,2015,S. Malaquin,Article,Spanish,fwd:marsch2011:PM21846380
+CIOAW2917785908,0,0,,,,2010,Juraj Istvan,Article,French,fwd:larsen2005:PM16211732; fwd:sluga2005:PM16243994
+CIOAW2918020710,0,0,,,,2009,Sahar M. Siddik‐Sayyid,Article,French,fwd:larsen2005:PM16211732; fwd:sluga2005:PM16243994
+CIOAW2956014878,0,0,,,10.18535/jmscr/v7i6.124,2019,Dr Neetika Mishra,Article,English,fwd:sluga2005:PM16243994
+CIOAW2961378501,0,0,,,,2019,Derek T. Clar,Article,English,fwd:groth2018:PM29413725
+CIOAW2968455621,0,0,,,10.18231/j.ijca.2019.040,2019,Manisha Bhatt Dwivedi,Article,English,fwd:marsch2011:PM21846380
+CIOAW2979736454,0,0,,,10.14260/jemds/2014/3718,2014,Usha Devi R,Article,English,fwd:larsen2005:PM16211732
+CIOAW3005782324,0,0,,,10.1016/j.anrea.2020.01.011,2020,Bertrand Debaene,Article,French,fwd:curasmur:PM31846014
+CIOAW3005913453,0,0,,,10.59284/jgpeman145,2014,Roshan Piya,Article,English,fwd:sluga2005:PM16243994
+CIOAW3011189624,0,0,,,10.1177/1024907920910835,2020,Prihatma Kriswidyatomo,Article,English,fwd:marsch2011:PM21846380
+CIOAW3012015319,0,0,,,10.1177/1024907920910631,2020,Paul Weng Wan,Article,English,back:bakhsh2026:PM42807333
+CIOAW3014349161,0,0,,,10.29309/tpmj/2020.27.04.3667,2020,Aisha Ahmad,Article,English,fwd:marsch2011:PM21846380; fwd:sluga2005:PM16243994
+CIOAW3023961451,0,0,,,10.1016/b978-141603134-5.50041-x,2009,Lucinda L. Everett,Book chapter,English,fwd:laurin2000:PM11099426
+CIOAW3028224157,0,0,,,10.1007/978-3-030-43873-9_4,2020,Beatrice Penzo,Book chapter,English,fwd:marsch2011:PM21846380
+CIOAW3044783806,0,0,,,10.1007/978-981-15-5975-4_5,2020,Xiaomeng Zhang,Book chapter,English,fwd:april2018:PM29747958
+CIOAW3046930980,0,0,,,10.21608/mjcu.2020.104888,2020,M. Taher,Article,English,fwd:sluga2005:PM16243994
+CIOAW3083482174,0,0,,,10.1055/a-1063-6100,2020,Jürgen Knapp,Article,German,fwd:curasmur:PM31846014
+CIOAW3095369324,0,0,,,10.31434/rms.v5i11.609,2020,Alina Castillo Jiménez,Article,Spanish,fwd:groth2018:PM29413725
+CIOAW3108584441,0,0,,,10.5772/intechopen.93923,2020,Elsayed M. Elkarta,Book chapter,English,fwd:marsch2011:PM21846380
+CIOAW3109313198,0,0,,,10.1007/s10049-020-00697-5,2020,D. Sander,Article,German,fwd:curasmur:PM31846014; fwd:marsch2011:PM21846380
+CIOAW3110038501,0,0,,,10.1007/978-3-030-56813-9_8,2020,Colleen A. Barthol,Book chapter,English,fwd:groth2018:PM29413725
+CIOAW3110506095,0,0,,,10.1007/978-3-030-56813-9_12,2020,Rahul K. Shah,Book chapter,English,fwd:marsch2011:PM21846380
+CIOAW3125488265,0,0,,,,2020,Jan Burke,Dissertation,English,fwd:marsch2011:PM21846380
+CIOAW3144529596,0,0,,,10.1007/978-3-030-62215-2_6,2021,Bianca Maria Wahlen,Book chapter,English,fwd:marsch2011:PM21846380
+CIOAW3151838315,0,0,,,10.5772/intechopen.96477,2021,Kemal Tolga Saraçoğlu,Book chapter,English,fwd:april2018:PM29747958
+CIOAW4205302293,0,0,,,10.1186/s42077-021-00200-3,2022,Ossama Hamdy Salman,Article,English,fwd:sluga2005:PM16243994
+CIOAW4210826521,0,0,,,10.51859/amplla.aca075.1122-1,2022,Thayson Silva Pinheiro,Book chapter,Portuguese,fwd:li2021:PM33441534
+CIOAW4210856122,0,0,,,10.51859/amplla.apa075.1122-5,2022,Antonio Demitros de Oliveira Barreto,Book chapter,Portuguese,fwd:li2021:PM33441534
+CIOAW4210935268,0,0,,,10.51859/amplla.apa075.1122-2,2022,Lucas da Silva Moreira,Book chapter,Portuguese,fwd:li2021:PM33441534
+CIOAW4211036324,0,0,,,10.51859/amplla.apa075.1122-3,2022,Gustavo Moreira Siqueira,Book chapter,Portuguese,fwd:li2021:PM33441534
+CIOAW4225012157,0,0,,,10.1016/j.redar.2022.02.005,2022,Óscar Díaz‐Cambronero,Article,Spanish,fwd:curasmur:PM31846014
+CIOAW4225959579,0,0,,,10.36348/sjm.2022.v07i03.001,2022,Md. Rejaul Hasan,Article,English,fwd:sluga2005:PM16243994
+CIOAW4232189098,0,0,,,10.1016/j.anrea.2018.08.004,2018,Hervé Quintard,Article,French,fwd:marsch2011:PM21846380
+CIOAW4232736221,0,0,,,10.1007/978-3-319-59680-8_153,2018,Adam Sachs,Book chapter,English,fwd:sluga2005:PM16243994
+CIOAW4232917131,0,0,,,10.1016/s1283-0771(15)73956-3,2015,S. Malaquin,Article,Italian,fwd:marsch2011:PM21846380
+CIOAW4238669169,0,0,,,10.1016/s0750-7658(82)80084-1,1982,,Article,French,back:curasmur:PM35037125
+CIOAW4244380217,0,0,,,10.1007/978-3-319-72168-2_5,2020,Tomohiro Yamamoto,Book chapter,English,fwd:sluga2005:PM16243994
+CIOAW4249998585,0,0,,,10.3410/f.725380460.793560825,2019,Richard M. Cooper,Peer review,English,fwd:larsen2005:PM16211732; fwd:laurin2000:PM11099426; fwd:marsch2011:PM21846380; fwd:sluga2005:PM16243994
+CIOAW4281651389,0,0,,,10.21203/rs.3.rs-1520314/v1,2022,Winchana Srivilaithon,Preprint,English,fwd:groth2018:PM29413725
+CIOAW4285376073,0,0,,,10.36347/sasjs.2021.v07i08.014,2021,Nga Nomo Serge,Article,English,fwd:sluga2005:PM16243994
+CIOAW4292663495,0,0,,,10.11144/javeriana.umed62-4.sris,2021,Javier Andrés Piñeros Pérez,Article,Spanish,fwd:groth2018:PM29413725; fwd:li2021:PM33441534
+CIOAW4293242440,0,0,,,10.1097/00003246-198510000-00009,1985,William A. Knaus,Article,English,back:marsch2011:PM21846380
+CIOAW4295791137,0,0,,,10.3166/afmu-2022-0433,2022,Michel Galinski,Article,French,fwd:curasmur:PM33595420
+CIOAW4295872602,0,0,,,10.34192/cienciaysalud.v6i3.377,2022,Pedro Ignacio Quirós Portuguez,Article,Spanish,fwd:groth2018:PM29413725
+CIOAW4311890260,0,0,,,10.52692/1857-0011.2022.2-73.31,2022,Natalia Belîi,Article,ro,fwd:curasmur:PM31846014
+CIOAW4312252897,0,0,,,10.1016/s1283-0771(22)46720-x,2022,Marc Raucoules-Aimé,Article,Italian,fwd:curasmur:PM31846014
+CIOAW4312847551,0,0,,,10.1016/s1286-9341(22)46864-5,2022,Sébastien Mirek,Article,Italian,fwd:curasmur:PM31846014
+CIOAW4312847852,0,0,,,10.1016/s1280-4703(22)46697-7,2022,Marc Raucoules-Aimé,Article,Spanish,fwd:curasmur:PM31846014
+CIOAW4321513658,0,0,,,10.7202/1096435ar,2023,Lysane Paquette,Article,French,fwd:groth2018:PM29413725; fwd:li2021:PM33441534
+CIOAW4324124238,0,0,,,10.36290/aim.2022.042,2022,K Cvachovec,Article,Czech,fwd:curasmur:PM31846014; fwd:curasmur:PM35037125
+CIOAW4353045601,0,0,,,10.31636/pmjua.v7i4.2,2023,Nuthalapaty Syama Kumar,Article,English,fwd:sluga2005:PM16243994
+CIOAW4360758950,0,0,,,10.1016/b978-1-4557-2768-1.00018-x,2013,Richard P. Dutton,Book chapter,English,fwd:sluga2005:PM16243994
+CIOAW4360759092,0,0,,,10.1016/b978-1-4377-3548-2.00001-x,2013,David A. Caro,Book chapter,English,fwd:laurin2000:PM11099426
+CIOAW4367592917,0,0,,,10.18103/mra.v11i4.3720,2023,Jennifer Stahl,Article,English,fwd:groth2018:PM29413725
+CIOAW4382134589,0,0,,,10.5005/ijrc-3-1-374,2022,Nanda Shetty,Article,English,fwd:sluga2005:PM16243994
+CIOAW4385432965,0,0,,,10.14744/cm.2023.66376,2023,Pınar Küçükdemirci Kaya,Article,English,fwd:larsen2005:PM16211732
+CIOAW4385524710,0,0,,,10.1016/b978-0-323-69787-3.00102-7,2023,Rahul Iyengar,Book chapter,English,fwd:april2018:PM29747958; fwd:marsch2011:PM21846380
+CIOAW4386191326,0,0,,,10.5005/jp-journals-10089-0066,2023,Kolli S Chalam,Article,English,fwd:groth2018:PM29413725
+CIOAW4387773108,0,0,,,10.1007/s10049-023-01233-x,2023,Fabian Spies,Article,German,fwd:curasmur:PM35037125
+CIOAW4387907258,0,0,,,10.1007/s40140-023-00581-1,2023,Luca J. Wachtendorf,Article,English,fwd:curasmur:PM31846014
+CIOAW4388449997,0,0,,,10.1016/j.redar.2023.07.002,2023,Manuel Taboada,Article,Spanish,fwd:curasmur:PM31846014
+CIOAW4389196170,0,0,,,10.1016/j.redar.2023.08.002,2023,Manuel Ángel Gómez‐Ríos,Article,Spanish,fwd:curasmur:PM31846014; fwd:groth2018:PM29413725
+CIOAW4389377790,0,0,,,10.21203/rs.3.rs-3421321/v1,2023,Rui Zhou,Preprint,English,fwd:driver2023:PM36089069
+CIOAW4389795331,0,0,,,10.1002/jac5.1898,2023,Madeline Jane Foertsch,Article,English,fwd:april2018:PM29747958; fwd:curasmur:PM31846014; fwd:fuller2022:PM35866657; fwd:groth2018:PM29413725
+CIOAW4390075170,0,0,,,10.3166/afmu-2022-0540,2023,Yonathan Freund,Article,French,fwd:curasmur:PM31846014
+CIOAW4391066015,0,0,,,10.1016/j.anrea.2023.11.001,2024,Hugues de Courson,Article,French,fwd:curasmur:PM31846014
+CIOAW4394575572,0,0,,,10.1016/j.japhar.2024.100007,2024,Joanna Dukes,Article,English,fwd:fuller2022:PM35866657
+CIOAW4394752418,0,0,,,10.1016/b978-1-4160-2455-2.00006-2,2014,Meghan Brooks Lane-Fall,Book chapter,English,fwd:marsch2011:PM21846380
+CIOAW4394755037,0,0,,,10.1016/b978-1-4557-0412-5.00029-2,2014,Michael T. Bialos,Book chapter,English,fwd:marsch2011:PM21846380
+CIOAW4400168531,0,0,,,10.1007/978-3-031-43891-2_6,2024,Stefano Romagnoli,Book chapter,English,fwd:fuller2022:PM35866657
+CIOAW4400193575,0,0,,,10.1007/978-981-97-2776-6_4,2024,Moitreyee Chattopadhyay,Book chapter,English,fwd:marsch2011:PM21846380
+CIOAW4400387959,0,0,,,10.1016/j.chstcc.2024.100089,2024,Isabel A. Mangaoang,Article,English,fwd:driver2023:PM36089069; fwd:fuller2022:PM35866657; fwd:pankey2022:PM36340623
+CIOAW4400742886,0,0,,,10.59779/jiomnepal.1192,2021,Jukel Shrestha,Article,English,fwd:april2018:PM29747958
+CIOAW4401813421,0,0,,,10.1007/s40140-024-00650-z,2024,Siddharth Dave,Article,English,fwd:curasmur:PM31846014
+CIOAW4401953190,0,0,,,10.33915/etd.12498,2024,Jared Copeland,Dissertation,English,fwd:curasmur:PM33595420
+CIOAW4403545278,0,0,,,10.1007/978-3-031-62224-3_14,2024,Angelo Guglielmi,Book chapter,English,fwd:groth2018:PM29413725
+CIOAW4403636272,0,0,,,10.24884/2078-5658-2024-21-5-42-49,2024,Mohammed AbdulZahra Sasaa,Article,English,fwd:curasmur:PM31846014
+CIOAW4404329492,0,0,,,10.53730/ijhs.v8ns1.15329,2024,Sultan Mohammed Alanazi,Article,English,fwd:curasmur:PM31846014
+CIOAW4406508768,0,0,,,10.1016/s0246-0289(14)65636-x,2000,,Article,English,fwd:marsch2011:PM21846380
+CIOAW4406508777,0,0,,,10.1016/s0246-0289(21)76622-9,2000,,Article,English,fwd:curasmur:PM31846014
+CIOAW4406572989,0,0,,,10.1016/s1959-5182(21)81915-7,2000,,Article,English,fwd:curasmur:PM31846014
+CIOAW4406582250,0,0,,,10.1016/s1241-8234(22)45988-8,2000,,Article,English,fwd:curasmur:PM31846014
+CIOAW4406664517,0,0,,,10.1016/b978-0-323-42881-1.00044-4,2000,,Article,English,fwd:marsch2011:PM21846380
+CIOAW4406787650,0,0,,,10.18203/2394-6040.ijcmph20250076,2025,Ahmed Amin Aljefri,Article,English,fwd:pankey2022:PM36340623
+CIOAW4409048264,0,0,,,10.1016/b978-0-443-21707-4.00042-2,2025,Dana Darwish,Book chapter,English,fwd:li2021:PM33441534
+CIOAW4409112343,0,0,,,10.1007/978-3-031-77335-8_48,2025,Alyson M. Esteves,Book chapter,English,fwd:april2018:PM29747958; fwd:driver2023:PM36089069; fwd:marsch2011:PM21846380
+CIOAW4409146317,0,0,,,10.1007/978-3-031-77335-8_47,2025,Omar Elnaggar,Book chapter,English,fwd:marsch2011:PM21846380
+CIOAW4410825803,0,0,,,10.1007/978-3-031-88260-9_9,2025,Ashraf A. Dahaba,Book chapter,English,fwd:fuller2022:PM35866657
+CIOAW7124682288,0,0,,,10.1016/j.chstcc.2026.100237,2026,Stephanie Lee,Article,English,fwd:driver2023:PM36089069; fwd:fuller2022:PM35866657
+CIOAW7125820514,0,0,,,10.31435/ijitss.1(49).2026.4564,2026,Radosław Krzysztof Binkowski,Review,English,fwd:groth2018:PM29413725
+CIOAW7155493187,0,0,,,10.1016/b978-0-443-44037-3.00095-6,2026,J. Emily Wecht,Book chapter,English,fwd:curasmur:PM31846014
+CIOAW7172117411,0,0,,,10.1007/978-3-032-30769-9_13,2026,JoséAlfonso Sastre,Book chapter,English,fwd:groth2018:PM29413725
+CIOAW7202318176,0,0,,,10.1016/j.chstcc.2026.100310,2026,Mojdeh S. Heavner,Article,English,fwd:fuller2022:PM35866657
+CIOAW7213945695,0,0,,,10.1016/j.emc.2026.07.001,2026,Amoreena K. Most,Article,English,fwd:driver2023:PM36089069
+CIOAW7215117067,0,0,,,10.4103/sja.sja_11_26,2026,Jumana M. Zakaria Baaj,Review,English,fwd:marsch2011:PM21846380
+CIOAW856793495,0,0,,,10.26481/dis.20100702js,2010,Jan‐Uwe Schreiber,Dissertation,English,fwd:larsen2005:PM16211732
+CIOAW890838476,0,0,,,,2014,Lalit Vasant Patil,Article,English,fwd:larsen2005:PM16211732; fwd:laurin2000:PM11099426
+CIPM10553856,1,0,10553856,,10.1213/00000539-199911000-00043,1999,"Murali, N",Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,eng,back:sluga2005:PM16243994
+CIPM10553858,1,0,10553858,,,1999,"Schraag, S",Journal Article,eng,back:review:lysakowski2007; back:review:perry2002
+CIPM10562787,1,0,10562787,,10.1093/bja/82.6.904,1999,"Sato, K","Journal Article; Research Support, Non-U.S. Gov't",eng,back:oconnell2026:PM42258841
+CIPM10670114,1,0,10670114,,,1999,"Kim, J H",Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,eng,back:review:karcioglu2006
+CIPM10690155,1,0,10690155,,10.1093/bja/83.5.824,1999,"Cadamy, A J",Comment; Comparative Study; Letter,eng,back:review:karcioglu2006
+CIPM10703802,1,0,10703802,,10.1016/s0140-6736(99)11010-9,2000,"Sandin, R H","Journal Article; Research Support, Non-U.S. Gov't",eng,back:driver2023:PM36089069; back:fuller2022:PM35866657
+CIPM10866919,1,0,10866919,,10.1097/00000539-200007000-00044,2000,"Thapa, S",Journal Article; Review,eng,back:oconnell2026:PM42258841; back:simmer2026:PM41380422
+CIPM10992834,1,0,10992834,,10.1093/bja/85.2.251,2000,"Hemmerling, T M",Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,eng,back:review:karcioglu2006; back:review:perry2008; back:review:tran2015
+CIPM11373423,1,0,11373423,,10.1097/00003246-200103000-00019,2001,"Jones, C","Journal Article; Research Support, Non-U.S. Gov't",eng,back:driver2023:PM36089069; back:fuller2022:PM35866657
+CIPM11403757,1,0,11403757,,10.1016/s0002-9343(01)00702-1,2001,"Pittler, M H",Journal Article; Meta-Analysis,eng,back:review:karcioglu2006
+CIPM1147311,1,0,1147311,,10.1097/00000542-197507000-00018,1975,"Gronert, G A","Journal Article; Research Support, U.S. Gov't, P.H.S.",eng,back:laurin2000:PM11099426
+CIPM11493786,1,0,11493786,,10.1097/00005373-200108000-00010,2001,"Holbrook, T L","Journal Article; Research Support, U.S. Gov't, P.H.S.",eng,back:fuller2022:PM35866657
+CIPM1167764,1,0,1167764,,10.1213/00000539-197501000-00014,1975,"Domaoal, A M",Comparative Study; Journal Article,eng,back:laurin2000:PM11099426
+CIPM11703243,1,0,11703243,,10.1046/j.1365-2044.2001.01962.x,2001,"Morris, J",Journal Article,eng,back:review:karcioglu2006
+CIPM11939910,1,0,11939910,,10.1034/j.1399-6576.2002.t01-1-460301.x,2002,"Lennmarken, C","Journal Article; Research Support, Non-U.S. Gov't",eng,back:driver2023:PM36089069
+CIPM11943125,1,0,11943125,,10.1016/s0002-9610(02)00795-x,2002,"Urschel, John D",Comparative Study; Journal Article; Meta-Analysis; Systematic Review,eng,back:review:karcioglu2006
+CIPM12088954,1,0,12088954,,10.1097/00000539-200207000-00021,2002,"Schow, Adam J",Journal Article,eng,back:simmer2026:PM41380422
+CIPM12091515,1,0,12091515,,10.1177/014107680209500713,2002,"Raghavendra, Thandla",Historical Article; Journal Article,eng,back:li2021:PM33441534
+CIPM12210625,1,0,12210625,,10.1002/sim.1047,2002,"Heinze, Georg",Comparative Study; Journal Article,eng,back:fuller2022:PM35866657
+CIPM12563574,1,0,12563574,,10.1053/ajem.2003.50002,2003,"Marvez, Eduardo",Evaluation Study; Journal Article,eng,fwd:laurin2000:PM11099426
+CIPM12574010,1,0,12574010,,10.1111/j.1553-2712.2003.tb00030.x,2003,"Guldner, Gregory",Journal Article,eng,fwd:laurin2000:PM11099426
+CIPM12605198,1,0,12605198,,10.1067/mem.2003.87,2003,"Levitan, Richard M",Journal Article,eng,back:review:sccm2023
+CIPM12710789,1,0,12710789,,10.1080/10903120390936897,2003,"Pinchalk, Mark",Journal Article,eng,back:review:sccm2023
+CIPM12781882,1,0,12781882,,10.1016/s0002-9610(03)00066-7,2003,"Urschel, John D",Comparative Study; Journal Article; Meta-Analysis; Systematic Review,eng,back:review:karcioglu2006
+CIPM12958120,1,0,12958120,,10.1136/bmj.327.7414.557,2003,"Higgins, Julian P T","Journal Article; Research Support, Non-U.S. Gov't; Review",eng,back:review:tran2015; back:review:tran2017
+CIPM13749923,1,0,13749923,,10.1016/s0140-6736(61)92485-0,1961,"SELLICK, B A",Journal Article,eng,back:marsch2011:PM21846380
+CIPM14613092,1,0,14613092,,10.1016/s0278-2391(03)00737-7,2003,"Collins, Chad P",Journal Article; Review,eng,fwd:laurin2000:PM11099426
+CIPM15333419,1,0,15333419,,10.1213/01.ane.0000130261.90896.6c,2004,"Sebel, Peter S","Journal Article; Multicenter Study; Research Support, Non-U.S. Gov't",eng,back:driver2023:PM36089069; back:fuller2022:PM35866657
+CIPM15527629,1,0,15527629,,10.1381/0960892042386869,2004,"Collins, Jeremy S",Clinical Trial; Journal Article; Randomized Controlled Trial,eng,back:review:sccm2023
+CIPM15590254,1,0,15590254,,10.1016/j.jclinane.2004.01.007,2004,"Mort, Thomas C",Journal Article,eng,back:curasmur:PM35037125
+CIPM15688329,1,0,15688329,,10.1016/j.jopan.2004.11.006,2005,"Kendrick, Kathy",Case Reports; Journal Article,eng,fwd:laurin2000:PM11099426
+CIPM1575351,1,0,1575351,,10.1097/00000542-199205000-00022,1992,"Martyn, J A","Journal Article; Research Support, Non-U.S. Gov't; Research Support, U.S. Gov't, P.H.S.; Review",eng,back:simmer2026:PM41380422
+CIPM15758592,1,0,15758592,,10.1097/01.ccx.0000155357.24360.89,2005,"Latronico, Nicola",Journal Article; Review,eng,back:marsch2011:PM21846380
+CIPM15795729,1,0,15795729,,10.1016/j.annemergmed.2004.11.021,2005,"Worster, Andrew",Journal Article,eng,back:oconnell2026:PM42258841
+CIPM15845713,1,0,15845713,,10.1213/01.ane.0000149901.42804.92,2005,"Sandefo, Ignace",Journal Article,eng,fwd:larsen2005:PM16211732
+CIPM15911961,1,0,15911961,,,2005,"Chen, J-H",Case Reports; Journal Article,eng,fwd:laurin2000:PM11099426
+CIPM15911962,1,0,15911962,,10.1136/emj.2004.018523,2005,"Mahmood, F",Case Reports; Journal Article,eng,fwd:laurin2000:PM11099426
+CIPM15911963,1,0,15911963,,10.1136/emj.2004.018150,2005,"Mobasheri, R",Case Reports; Journal Article,eng,fwd:laurin2000:PM11099426
+CIPM15911964,1,0,15911964,,10.1136/emj.2004.014571,2005,"Bauer, S J",Case Reports; Journal Article,eng,fwd:laurin2000:PM11099426
+CIPM15911965,1,0,15911965,,10.1136/emj.2003.013847,2005,"Ikizceli, I",Case Reports; Journal Article,eng,fwd:laurin2000:PM11099426
+CIPM15911966,1,0,15911966,,10.1136/emj.2003.012468,2005,"Ransom, P",Case Reports; Journal Article,eng,fwd:laurin2000:PM11099426
+CIPM15915022,1,0,15915022,,10.1097/00000542-200506000-00009,2005,"Dixon, Benjamin J",Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,eng,back:review:sccm2023
+CIPM16096447,1,0,16096447,,10.1097/01.ccm.0000171208.07895.2a,2005,"Wang, Henry E","Journal Article; Research Support, U.S. Gov't, P.H.S.",eng,back:curasmur:PM35037125
+CIPM16187466,1,0,16187466,,10.1016/j.annemergmed.2005.01.009,2005,"Sagarin, Mark J",Journal Article; Multicenter Study,eng,back:fuller2022:PM35866657
+CIPM16192781,1,0,16192781,,10.1097/00000542-200510000-00027,2005,"Schreiber, Jan-Uwe","Journal Article; Meta-Analysis; Research Support, Non-U.S. Gov't",eng,back:review:tran2015; back:review:tran2017
+CIPM16229689,1,0,16229689,,10.1111/j.1365-2044.2005.04374.x,2005,"Lane, S",Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,eng,back:review:sccm2023
+CIPM1632545,1,0,1632545,,10.1213/00000539-199208000-00025,1992,"Schwartz, D E",Case Reports; Journal Article,eng,back:laurin2000:PM11099426
+CIPM16357116,1,0,16357116,,10.1093/bja/aei314,2006,"Shields, M","Clinical Trial, Phase II; Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",eng,back:review:lysakowski2007
+CIPM16394702,1,0,16394702,,10.1097/00000542-200601000-00022,2006,"Martyn, J A Jeevendra","Journal Article; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't; Review",eng,back:april2018:PM29747958; back:persa2019:EM2003928495; back:review:tran2015; back:review:tran2017; back:simmer2026:PM41380422
+CIPM16531595,1,0,16531595,,10.1197/j.aem.2005.11.001,2006,"Wang, Henry E","Journal Article; Multicenter Study; Research Support, Non-U.S. Gov't; Research Support, U.S. Gov't, P.H.S.",eng,back:curasmur:PM31846014
+CIPM16571955,1,0,16571955,,10.1097/00000542-200604000-00004,2006,"Martyn, Jeevendra","Comment; Editorial; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't",eng,fwd:sluga2005:PM16243994
+CIPM16571960,1,0,16571960,,10.1097/00000542-200604000-00009,2006,"Sorgenfrei, Iben F","Clinical Trial, Phase II; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",eng,back:review:lysakowski2007; back:sluga2005:PM16243994
+CIPM16717362,1,0,16717362,,10.1213/01.ane.0000215149.69993.1b,2006,"Eipe, Naveen",Case Reports; Letter,eng,fwd:sluga2005:PM16243994
+CIPM16717363,1,0,16717363,,10.1213/01.ane.0000215156.64666.f0,2006,"Kopman, Aaron F",Comment; Comparative Study; Letter,eng,fwd:larsen2005:PM16211732; fwd:sluga2005:PM16243994
+CIPM1673592,1,0,1673592,,10.1097/00000542-199105000-00006,1991,"Donati, F","Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",eng,back:laurin2000:PM11099426
+CIPM16807397,1,0,16807397,,10.1197/j.aem.2006.02.016,2006,"Combes, Xavier",Evaluation Study; Journal Article,eng,back:curasmur:PM31846014; back:curasmur:PM33595420
+CIPM16818168,1,0,16818168,,10.1016/j.amj.2006.04.006,2006,"Frakes, Michael A",Journal Article,eng,back:billups2019:PM30711084
+CIPM16828956,1,0,16828956,,10.1016/j.resuscitation.2006.01.010,2006,"Timmermann, Arnd",Journal Article,eng,back:curasmur:PM35037125
+CIPM16850003,1,0,16850003,,10.1097/01.ccm.0000233879.58720.87,2006,"Jaber, Samir",Comment; Journal Article; Multicenter Study,eng,back:marsch2011:PM21846380
+CIPM16905084,1,0,16905084,,10.1016/j.jclinane.2005.12.006,2006,"Lin, Jui-An",Case Reports; Journal Article,eng,fwd:sluga2005:PM16243994
+CIPM16950383,1,0,16950383,,10.1016/j.genhosppsych.2006.07.003,2006,"Hudcova, Jana",Case Reports; Journal Article,eng,back:simmer2026:PM41380422
+CIPM17093372,1,0,17093372,,10.1097/aco.0b013e3280122f5d,2006,,Bibliography; Journal Article,eng,fwd:larsen2005:PM16211732; fwd:sluga2005:PM16243994
+CIPM17268247,1,0,17268247,,10.1097/mog.0b013e3280287a0f,2007,"Metheny, Norma A",Journal Article; Review,eng,back:review:sccm2023
+CIPM17273116,1,0,17273116,,10.1097/01.pcc.0000257103.96579.b2,2007,"Piotrowski, Andrzej J",Case Reports; Journal Article,eng,back:simmer2026:PM41380422
+CIPM17470846,1,0,17470846,,10.1093/bja/aem086,2007,"Holak, E J","Case Reports; Journal Article; Research Support, Non-U.S. Gov't",eng,back:simmer2026:PM41380422
+CIPM17506873,1,0,17506873,,10.1186/cc5916,2007,"Ray, David Charles",Comparative Study; Journal Article,eng,back:review:sccm2023
+CIPM17543656,1,0,17543656,,10.1016/j.ajem.2006.09.016,2007,"Jaffrelot, Morgan",Journal Article; Randomized Controlled Trial,eng,back:curasmur:PM31846014
+CIPM17567267,1,0,17567267,,10.1111/j.1399-6576.2007.01292.x,2007,"Samuelson, K A M",Journal Article,eng,back:fuller2022:PM35866657
+CIPM17610800,1,0,17610800,,10.1017/s1481803500005340,2001,"Arnold, J L",Journal Article,eng,back:review:karcioglu2006
+CIPM17762227,1,0,17762227,,10.1097/mcc.0b013e3282efae05,2007,"Griffiths, Richard D",Journal Article,eng,back:driver2023:PM36089069
+CIPM17766743,1,0,17766743,,10.1007/bf03026872,2007,"Neilipovitz, David T",Journal Article; Review,eng,fwd:sluga2005:PM16243994
+CIPM17941714,1,0,17941714,,10.1371/journal.pmed.0040296,2007,"von Elm, Erik","Guideline; Journal Article; Research Support, Non-U.S. Gov't; Review",eng,back:april2018:PM29747958
+CIPM17943269,1,0,17943269,,10.1007/s00134-007-0912-8,2008,"Church, Hannah",Case Reports; Journal Article,eng,fwd:sluga2005:PM16243994
+CIPM18088863,1,0,18088863,,10.1016/j.coms.2006.11.002,2007,"Treasure, Trevor",Journal Article; Review,eng,fwd:laurin2000:PM11099426
+CIPM18164580,1,0,18164580,,10.1016/j.annfar.2007.10.025,2008,"Langeron, O",Consensus Statement; Journal Article; Practice Guideline,fre,back:curasmur:PM31846014; back:curasmur:PM33595420; back:curasmur:PM35037125
+CIPM18337600,1,0,18337600,,10.1056/nejmoa0707361,2008,"Avidan, Michael S","Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",eng,back:driver2023:PM36089069; back:fuller2022:PM35866657
+CIPM18371504,1,0,18371504,,10.1016/j.hrtlng.2007.03.005,2008,"Wiedemar, Lina",Journal Article,eng,back:fuller2022:PM35866657
+CIPM18410818,1,0,18410818,,10.1016/j.ajem.2007.05.024,2008,"Bonomo, Jordan B",Journal Article,eng,back:fuller2022:PM35866657; back:pankey2022:PM36340623; back:review:sccm2023
+CIPM18436948,1,0,18436948,,10.1136/bmj.39489.470347.ad,2008,"Guyatt, Gordon H",Journal Article,eng,back:review:sccm2023
+CIPM18500207,1,0,18500207,,10.1016/s0140-6736(96)91074-0,2008,"Latronico, N",Journal Article; Review,eng,back:marsch2011:PM21846380
+CIPM18648227,1,0,18648227,,10.1097/aln.0b013e31817f5bc7,2008,"Puhringer, Friedrich K","Clinical Trial, Phase II; Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",eng,back:simmer2026:PM41380422; fwd:larsen2005:PM16211732
+CIPM1867420,1,0,1867420,,10.1213/00000539-199109000-00009,1991,"Meistelman, C","Journal Article; Research Support, Non-U.S. Gov't",eng,back:laurin2000:PM11099426
+CIPM18929686,1,0,18929686,,10.1016/j.jbi.2008.08.010,2009,"Harris, Paul A","Journal Article; Research Support, N.I.H., Extramural",eng,back:fuller2022:PM35866657; back:simmer2026:PM41380422
+CIPM19151283,1,0,19151283,,10.1213/ane.0b013e318193c634,2009,"Ghoneim, Mohamed M",Journal Article; Meta-Analysis; Review,eng,back:driver2023:PM36089069; back:fuller2022:PM35866657
+CIPM19252443,1,0,19252443,,10.1097/yct.0b013e3181926ac0,2009,"Matsumoto, Naoki",Journal Article,eng,fwd:sluga2005:PM16243994
+CIPM19413905,1,0,19413905,,10.1186/cc7802,2009,"Hernandez, Glenn","Journal Article; Multicenter Study; Research Support, Non-U.S. Gov't",eng,back:marsch2011:PM21846380
+CIPM19458564,1,0,19458564,,10.1097/pec.0b013e3181a7923b,2009,"Kendrick, Dawn B",Journal Article,eng,back:groth2018:PM29413725; back:pankey2022:PM36340623
+CIPM19551454,1,0,19551454,,10.1007/s11695-009-9885-8,2010,"Cattano, Davide","Journal Article; Research Support, Non-U.S. Gov't",eng,back:review:sccm2023
+CIPM19565683,1,0,19565683,,10.1037//0033-2909.112.1.155,1992,"Cohen, J",Journal Article,eng,back:billups2019:PM30711084
+CIPM19625554,1,0,19625554,,10.1136/emj.2008.067801,2009,"Baird, C R W",Journal Article,eng,back:review:sccm2023
+CIPM19652948,1,0,19652948,,10.1007/s00134-009-1603-4,2009,"Cuthbertson, Brian H","Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",eng,back:review:sccm2023
+CIPM1967516,1,0,1967516,,10.1213/00000539-199001000-00015,1990,"Tullock, W C","Clinical Trial; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",eng,back:laurin2000:PM11099426
+CIPM19801179,1,0,19801179,,10.1016/j.annfar.2009.07.085,2009,"Nguyen, L",Case Reports; English Abstract; Journal Article,fre,back:curasmur:PM33595420
+CIPM19861364,1,0,19861364,,10.1213/ane.0b013e3181b8b6ca,2010,"Leslie, Kate","Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",eng,back:driver2023:PM36089069; back:fuller2022:PM35866657
+CIPM19921148,1,0,19921148,,10.1007/s00134-009-1717-8,2010,"Jaber, Samir","Clinical Trial; Journal Article; Multicenter Study; Research Support, Non-U.S. Gov't",eng,back:marsch2011:PM21846380; back:review:mendes2026
+CIPM20304984,1,0,20304984,,10.1213/ane.0b013e3181d41512,2010,"Osta, Walid A","Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",eng,back:simmer2026:PM41380422
+CIPM20434289,1,0,20434289,,10.1016/j.jemermed.2010.02.024,2011,"Walls, Ron M",Journal Article; Multicenter Study,eng,back:april2018:PM29747958; back:billups2019:PM30711084
+CIPM20639743,1,0,20639743,,10.1097/ccm.0b013e3181ef4460,2010,"Wunsch, Hannah",Journal Article,eng,back:fuller2022:PM35866657
+CIPM20821912,1,0,20821912,,10.1097/01720610-201008000-00008,2010,"Light, Scott",Journal Article,eng,fwd:sluga2005:PM16243994
+CIPM21148651,1,0,21148651,,10.1093/bja/aeq312,2010,"Ingrande, J",Journal Article; Review,eng,back:groth2018:PM29413725
+CIPM21150574,1,0,21150574,,10.1097/aln.0b013e318201c415,2011,"Martin, Lizabeth D",Journal Article,eng,back:demasi2025:PM39387758
+CIPM21208779,1,0,21208779,,10.1016/j.jclinepi.2010.07.015,2011,"Balshem, Howard",Journal Article,eng,back:review:mendes2026
+CIPM21274550,1,0,21274550,,10.1007/s00408-011-9278-3,2011,"Griesdale, Donald E G","Journal Article; Research Support, Non-U.S. Gov't; Review",eng,fwd:sluga2005:PM16243994
+CIPM21287147,1,0,21287147,,10.1007/s00134-010-2125-9,2011,"Koenig, Seth J",Journal Article,eng,back:review:sccm2023
+CIPM21334502,1,0,21334502,,10.1016/s0034-7094(11)70001-0,2011,"Vivancos, Gustavo Gameiro",Journal Article,eng,fwd:larsen2005:PM16211732
+CIPM21484607,1,0,21484607,,10.1007/s12630-011-9500-z,2011,"Demaret, Christine",Case Reports; Letter,fre,back:review:sccm2023
+CIPM21848460,1,0,21848460,,10.1056/nejmoa1100403,2011,"Avidan, Michael S","Comparative Study; Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",eng,back:driver2023:PM36089069; back:fuller2022:PM35866657
+CIPM21947754,1,0,21947754,,10.1007/s00540-011-1236-y,2011,"Kadoi, Yuji","Journal Article; Research Support, Non-U.S. Gov't",eng,fwd:sluga2005:PM16243994
+CIPM22008586,1,0,22008586,,10.1097/mej.0b013e32834d3e4f,2012,"Freund, Yonathan",Journal Article,eng,back:curasmur:PM33595420
+CIPM22016443,1,0,22016443,,10.1164/rccm.201102-0273ci,2012,"Patel, Shruti B",Journal Article; Review,eng,back:billups2019:PM30711084
+CIPM22087406,1,0,22087406,,10.18295/2075-0528.1327,2011,"Narang, Sangeet",Journal Article,eng,fwd:larsen2005:PM16211732
+CIPM22100473,1,0,22100473,,10.1016/j.ajem.2011.09.008,2012,"Easter, Benjamin D","Journal Article; Research Support, Non-U.S. Gov't",eng,back:fuller2022:PM35866657
+CIPM22208901,1,0,22208901,,10.1186/1472-6904-11-22,2011,"Cherfan, Antoine J",Journal Article; Randomized Controlled Trial,eng,back:review:sccm2023
+CIPM22301204,1,0,22301204,,10.1016/j.jclinane.2011.06.015,2012,"Lebowitz, Philip W","Comparative Study; Controlled Clinical Trial; Journal Article; Research Support, Non-U.S. Gov't",eng,back:review:sccm2023
+CIPM22315326,1,0,22315326,,10.1093/bja/aer504,2012,"Simpson, G D","Journal Article; Multicenter Study; Research Support, Non-U.S. Gov't",eng,back:demasi2025:PM39387758
+CIPM22340221,1,0,22340221,,,2011,"Zhang, Chen",Journal Article; Multicenter Study; Randomized Controlled Trial,eng,back:fuller2022:PM35866657
+CIPM22542734,1,0,22542734,,10.1016/j.annemergmed.2012.04.005,2012,"Hasegawa, Kohei","Journal Article; Multicenter Study; Research Support, Non-U.S. Gov't",eng,back:april2018:PM29747958; back:curasmur:PM31846014; back:li2021:PM33441534
+CIPM22770915,1,0,22770915,,10.1016/j.ajem.2012.05.015,2013,"Weingart, Gregory S",Journal Article,eng,back:fuller2022:PM35866657; back:simmer2026:PM41380422
+CIPM22859526,1,0,22859526,,10.1164/rccm.201203-0522oc,2012,"Shehabi, Yahya","Journal Article; Multicenter Study; Research Support, Non-U.S. Gov't",eng,back:fuller2022:PM35866657
+CIPM22971586,1,0,22971586,,10.1097/ccm.0b013e31825fec26,2012,"Chan, Chee Man",Journal Article; Meta-Analysis; Systematic Review,eng,back:groth2018:PM29413725
+CIPM23021148,1,0,23021148,,10.1016/j.iccn.2012.05.003,2013,"Merilainen, Merja",Journal Article,eng,back:driver2023:PM36089069
+CIPM23263014,1,0,23263014,,10.1097/aln.0b013e31827ddd2c,2013,"Avidan, Michael S","Journal Article; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't",eng,back:driver2023:PM36089069; back:fuller2022:PM35866657
+CIPM23268518,1,0,23268518,,10.1001/jama.2012.87802,2012,"Piaggio, Gilda","Guideline; Journal Article; Research Support, Non-U.S. Gov't",eng,back:curasmur:PM31846014
+CIPM23269131,1,0,23269131,,10.1097/ccm.0b013e3182783b72,2013,"Barr, Juliana","Consensus Statement; Journal Article; Practice Guideline; Research Support, Non-U.S. Gov't; Review",eng,back:groth2018:PM29413725
+CIPM23369507,1,0,23369507,,10.1016/j.genhosppsych.2012.12.005,2013,"Davydow, Dimitry S","Journal Article; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't",eng,back:fuller2022:PM35866657
+CIPM2339807,1,0,2339807,,10.1097/00000542-199005000-00026,1990,"Feldman, J M",Case Reports; Journal Article,eng,back:laurin2000:PM11099426
+CIPM23511359,1,0,23511359,,,2013,"Rohsbach, C","Journal Article; Research Support, Non-U.S. Gov't",eng,back:review:sccm2023
+CIPM23574475,1,0,23574475,,10.1111/acem.12055,2013,"Sakles, John C",Evaluation Study; Journal Article,eng,back:curasmur:PM31846014; back:curasmur:PM33595420; back:li2021:PM33441534; back:review:mendes2026; back:simmer2026:PM41380422
+CIPM23651729,1,0,23651729,,,2013,"Svenningsen, Helle","Journal Article; Research Support, Non-U.S. Gov't; Review",eng,back:fuller2022:PM35866657
+CIPM23757470,1,0,23757470,,10.1213/ane.0b013e3182917f11,2014,"Salem, M Ramez",Journal Article; Review,eng,back:review:sccm2023
+CIPM24476433,1,0,24476433,,10.1056/nejmra1208705,2014,"Reade, Michael C",Journal Article; Review,eng,back:fuller2022:PM35866657
+CIPM24552528,1,0,24552528,,10.1111/acem.12292,2014,"Patanwala, Asad E",Comparative Study; Journal Article,eng,back:groth2018:PM29413725
+CIPM24640801,1,0,24640801,,,2014,"Farhat, Kulsoom",Comparative Study; Journal Article; Randomized Controlled Trial,eng,back:persa2019:EM2003928495; fwd:marsch2011:PM21846380
+CIPM24650718,1,0,24650718,,10.1016/j.ajem.2014.01.002,2014,"Chong, Ian D",Journal Article,eng,back:pankey2022:PM36340623; back:review:sccm2023; back:simmer2026:PM41380422
+CIPM24665246,1,0,24665246,,10.4103/1658-354x.125948,2014,"Goyal, Rohit",Journal Article,eng,fwd:marsch2011:PM21846380
+CIPM24803316,1,0,24803316,,10.1097/fjc.0000000000000063,2014,"Zhang, Chengmi","Journal Article; Research Support, Non-U.S. Gov't",eng,fwd:marsch2011:PM21846380
+CIPM24904233,1,0,24904233,,10.1186/1471-2253-14-38,2014,"Khandelwal, Nita",Comparative Study; Journal Article,eng,back:curasmur:PM33595420
+CIPM24906900,1,0,24906900,,10.1016/j.jemermed.2014.04.021,2014,"Gaither, Joshua B",Journal Article,eng,back:curasmur:PM33595420
+CIPM25204696,1,0,25204696,,10.1093/bja/aeu314,2014,"Cook, T M",Journal Article,eng,back:driver2023:PM36089069; back:fuller2022:PM35866657
+CIPM25247049,1,0,25247049,,10.5811/westjem.2014.7.22292,2014,"Bhat, Rahul",Journal Article; Observational Study,eng,back:fuller2022:PM35866657
+CIPM25383719,1,0,25383719,,10.1213/ane.0000000000000498,2015,"Whitlock, Elizabeth L","Clinical Trial; Journal Article; Multicenter Study; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't",eng,back:driver2023:PM36089069
+CIPM25388828,1,0,25388828,,10.1111/anae.12923,2015,"Patel, A",Journal Article,eng,back:review:sccm2023
+CIPM25402500,1,0,25402500,,10.1371/journal.pone.0112779,2014,"Kim, Won Young",Journal Article,eng,back:curasmur:PM35037125
+CIPM25447559,1,0,25447559,,10.1016/j.annemergmed.2014.09.025,2015,"Weingart, Scott D","Journal Article; Multicenter Study; Observational Study; Research Support, Non-U.S. Gov't",eng,back:review:sccm2023
+CIPM25479117,1,0,25479117,,10.1097/ccm.0000000000000743,2015,"Miguel-Montanes, Romain",Journal Article,eng,back:review:sccm2023
+CIPM25548602,1,0,25548602,,10.5847/wjem.j.issn.1920-8642.2014.04.007,2014,"Gebremedhn, Endale Gebreegziabher",Journal Article,eng,fwd:marsch2011:PM21846380
+CIPM25568981,1,0,25568981,,10.1002/14651858.cd010225.pub2,2015,"Bruder, Eric A",Journal Article; Meta-Analysis; Systematic Review,eng,back:review:sccm2023
+CIPM25735710,1,0,25735710,,10.1093/bja/aev034,2015,"Mashour, G A",Journal Article; Review,eng,back:fuller2022:PM35866657
+CIPM25742126,1,0,25742126,,10.1378/chest.14-2476,2015,"Fuller, Brian M","Journal Article; Multicenter Study; Observational Study; Research Support, Non-U.S. Gov't",eng,back:fuller2022:PM35866657
+CIPM25844128,1,0,25844128,,10.4097/kjae.2015.68.2.116,2015,"Lee, Ju-Hwan",Journal Article,eng,back:review:sccm2023
+CIPM25869405,1,0,25869405,,10.1007/s00134-015-3796-z,2015,"Vourc'h, Mickael","Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",eng,back:review:sccm2023
+CIPM26038005,1,0,26038005,,10.1007/s00068-014-0479-3,2015,"Zettervall, S L",Comparative Study; Journal Article,eng,back:review:sccm2023
+CIPM26057566,1,0,26057566,,10.1097/eja.0b013e3283631627,2013,"Schreiber, Jan-Uwe",Editorial,eng,fwd:sluga2005:PM16243994
+CIPM26104846,1,0,26104846,,10.1016/j.jemermed.2015.04.033,2015,"Panchal, Ashish R",Journal Article,eng,back:review:sccm2023
+CIPM26325513,1,0,26325513,,10.1097/ana.0000000000000224,2016,"Vijayakumar, Vinodhadevi",Comparative Study; Journal Article; Randomized Controlled Trial,eng,back:li2021:PM33441534
+CIPM26398623,1,0,26398623,,10.1097/fpc.0000000000000170,2015,"Alvarellos, Maria L","Journal Article; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't; Review",eng,back:li2021:PM33441534
+CIPM26458413,1,0,26458413,,10.3892/mmr.2015.4392,2015,"Wang, Hong","Journal Article; Research Support, Non-U.S. Gov't",eng,fwd:laurin2000:PM11099426; fwd:marsch2011:PM21846380
+CIPM26646837,1,0,26646837,,10.1007/s00540-015-2105-x,2016,"Takazawa, Tomonori","Journal Article; Research Support, Non-U.S. Gov't; Review",eng,back:april2018:PM29747958
+CIPM26711127,1,0,26711127,,10.1016/j.resuscitation.2015.11.005,2016,"Buis, Maria L",Journal Article; Systematic Review,eng,back:bakhsh2026:PM42807333; back:curasmur:PM35037125
+CIPM26866753,1,0,26866753,,10.1213/ane.0000000000001184,2016,"Khandelwal, Nita",Journal Article; Multicenter Study,eng,back:review:sccm2023
+CIPM26899676,1,0,26899676,,10.1111/aas.12703,2016,"Vega, E A",Comment; Journal Article,eng,fwd:marsch2011:PM21846380
+CIPM27056624,1,0,27056624,,10.1192/bjp.bp.115.170167,2016,"Heir, Trond","Journal Article; Research Support, Non-U.S. Gov't",eng,back:fuller2022:PM35866657
+CIPM27151559,1,0,27151559,,10.1007/s00134-016-4369-5,2016,"Besnier, Emmanuel",Letter,eng,back:review:sccm2023
+CIPM27221259,1,0,27221259,,10.1093/bja/aew061,2016,"Natt, B S",Journal Article; Review,eng,fwd:marsch2011:PM21846380
+CIPM27274092,1,0,27274092,,10.4187/respcare.04413,2016,"Simon, Marcel",Comparative Study; Journal Article; Randomized Controlled Trial,eng,back:review:sccm2023
+CIPM27324403,1,0,27324403,,10.1007/s40265-016-0604-1,2016,"Keating, Gillian M",Journal Article; Review,eng,back:review:tran2017
+CIPM27365494,1,0,27365494,,10.1136/bmj.i2089,2016,"Alonso-Coello, Pablo",Journal Article,eng,back:review:sccm2023
+CIPM27398299,1,0,27398299,,10.1007/s40801-016-0076-3,2016,"Tasaka, Chelsea L",Journal Article,eng,back:fuller2022:PM35866657
+CIPM27457029,1,0,27457029,,10.1111/jocn.13318,2016,"Svenningsen, Helle",Journal Article,eng,back:driver2023:PM36089069
+CIPM27546740,1,0,27546740,,10.1016/j.jcrc.2016.06.011,2016,"Doyle, Alexander J",Journal Article; Observational Study,eng,back:review:sccm2023
+CIPM27730283,1,0,27730283,,10.1007/s00134-016-4588-9,2016,"Jaber, Samir",Journal Article; Randomized Controlled Trial,eng,back:review:sccm2023
+CIPM27738960,1,0,27738960,,10.1007/s11739-016-1549-9,2017,"Hypes, Cameron",Journal Article; Observational Study,eng,back:curasmur:PM33595420; back:simmer2026:PM41380422
+CIPM27752593,1,0,27752593,,10.15441/ceem.15.048,2015,"Wai, Abraham K C",Journal Article,eng,back:review:sccm2023
+CIPM27762595,1,0,27762595,,10.1164/rccm.201610-2075st,2017,"Girard, Timothy D",Journal Article; Practice Guideline,eng,back:li2021:PM33441534
+CIPM27823870,1,0,27823870,,10.1016/j.annemergmed.2016.09.001,2017,"Welch, Julie L",Comment; Editorial,eng,fwd:marsch2011:PM21846380
+CIPM27843744,1,0,27843744,,10.1186/s40064-016-3561-y,2016,"Zhou, Wenqin",Journal Article,eng,back:wang2024:EM2034370195
+CIPM27861260,1,0,27861260,,10.1097/eja.0000000000000561,2017,"Le Dorze, Matthieu",Letter,eng,back:li2021:PM33441534
+CIPM27871592,1,0,27871592,,10.1016/j.jclinane.2016.09.025,2016,"Beck, William",Journal Article,eng,fwd:sluga2005:PM16243994
+CIPM27974285,1,0,27974285,,10.1016/j.jcrc.2016.11.009,2017,"Van Berkel, Megan A",Journal Article,eng,back:review:sccm2023
+CIPM27993308,1,0,27993308,,10.1016/j.annemergmed.2016.08.009,2017,"Upchurch, Cameron P","Comparative Study; Journal Article; Research Support, N.I.H., Extramural",eng,back:driver2023:PM36089069; back:review:sccm2023
+CIPM28118659,1,0,28118659,,10.1001/jama.2016.20603,2017,"Lascarrou, Jean Baptiste",Comparative Study; Journal Article; Multicenter Study; Randomized Controlled Trial,eng,back:li2021:PM33441534
+CIPM28124199,1,0,28124199,,10.1186/s12245-017-0129-8,2017,"Okubo, Masashi",Journal Article,eng,back:bakhsh2026:PM42807333; back:billups2019:PM30711084; back:curasmur:PM31846014; back:curasmur:PM33595420; back:li2021:PM33441534
+CIPM28157140,1,0,28157140,,10.1097/ccm.0000000000002268,2017,"Fuller, Brian M",Controlled Clinical Trial; Journal Article,eng,back:fuller2022:PM35866657
+CIPM28202295,1,0,28202295,,10.1016/j.ajem.2017.02.011,2017,"Turner, Joseph S",Journal Article; Observational Study,eng,back:review:sccm2023
+CIPM28259481,1,0,28259481,,10.1016/j.annemergmed.2017.01.013,2017,"Fuller, Brian M",Journal Article; Observational Study,eng,back:fuller2022:PM35866657
+CIPM28460858,1,0,28460858,,10.1016/j.annemergmed.2017.03.020,2017,"Burns, Brian J",Journal Article,eng,back:curasmur:PM33595420
+CIPM28477509,1,0,28477509,,10.1016/j.jcrc.2017.04.043,2017,"Holyoak, Rhys S",Journal Article; Meta-Analysis; Systematic Review,eng,back:curasmur:PM35037125
+CIPM28487139,1,0,28487139,,10.1016/j.chest.2017.03.061,2017,"Semler, Matthew W","Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, N.I.H., Extramural",eng,back:demasi2025:PM39387758; back:review:sccm2023
+CIPM28601272,1,0,28601272,,10.1016/j.annemergmed.2017.04.021,2018,"Holden, Devin",Journal Article,eng,back:review:sccm2023
+CIPM28601274,1,0,28601274,,10.1016/j.annemergmed.2017.04.039,2018,"Swaminathan, Anand K",Journal Article; Review,eng,fwd:sluga2005:PM16243994
+CIPM28645462,1,0,28645462,,10.1016/j.chest.2017.05.041,2017,"Stephens, Robert J","Journal Article; Observational Study; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't",eng,back:driver2023:PM36089069; back:fuller2022:PM35866657
+CIPM28740393,1,0,28740393,,10.2147/tcrm.s136221,2017,"Xue, Fu-Shan",Journal Article; Review,eng,fwd:marsch2011:PM21846380
+CIPM2874752,1,0,2874752,,10.1097/00000542-198608000-00006,1986,"Minton, M D","Journal Article; Research Support, Non-U.S. Gov't",eng,back:review:tran2015; back:review:tran2017
+CIPM28806470,1,0,28806470,,10.1002/14651858.cd012763,2017,"Hristovska, Ana-Marija",Journal Article; Meta-Analysis; Systematic Review,eng,back:review:decarvalho2021
+CIPM28852473,1,0,28852473,,10.1186/s13741-017-0067-2,2017,"Michael Dunham, C",Journal Article,eng,back:review:sccm2023
+CIPM28874951,1,0,28874951,,10.5811/westjem.2017.6.33033,2017,"Durfey, Nicole",Journal Article; Observational Study,eng,back:simmer2026:PM41380422
+CIPM28919068,1,0,28919068,,10.1016/j.accpm.2017.09.001,2017,"Quintard, H",Guideline; Journal Article,eng,fwd:marsch2011:PM21846380
+CIPM28979484,1,0,28979484,,10.1177/1751143715619187,2016,"Finlay, Theresa",Case Reports; Journal Article,eng,back:fuller2022:PM35866657
+CIPM29039138,1,0,29039138,,10.1007/s40263-017-0463-7,2017,"Brohan, Janette",Journal Article; Review,eng,fwd:groth2018:PM29413725
+CIPM29161401,1,0,29161401,,10.1093/bja/aex385,2017,"McNarry, A F",Journal Article; Review,eng,back:oconnell2026:PM42258841
+CIPM29188468,1,0,29188468,,10.1007/s10865-017-9904-5,2018,"Meli, Laura","Journal Article; Observational Study; Research Support, N.I.H., Extramural",eng,back:fuller2022:PM35866657
+CIPM29227367,1,0,29227367,,10.1097/ccm.0000000000002885,2018,"Stephens, Robert J","Journal Article; Meta-Analysis; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't; Systematic Review",eng,back:driver2023:PM36089069
+CIPM29230709,1,0,29230709,,10.1007/s12630-017-1031-9,2018,"Perlas, Anahi",Journal Article; Review,eng,back:review:sccm2023
+CIPM29405806,1,0,29405806,,10.1080/10903127.2018.1426665,2018,"Waack, Jacinta","Journal Article; Research Support, Non-U.S. Gov't",eng,back:review:sccm2023
+CIPM29406182,1,0,29406182,,10.1016/j.bja.2017.10.021,2018,"Higgs, A",Journal Article; Practice Guideline; Review,eng,back:curasmur:PM31846014; back:li2021:PM33441534; back:review:decarvalho2021; fwd:marsch2011:PM21846380
+CIPM29452806,1,0,29452806,,10.1016/j.bja.2017.11.079,2018,"Komatsu, R",Journal Article,eng,back:review:sccm2023
+CIPM29458799,1,0,29458799,,10.1016/j.annemergmed.2017.07.478,2018,"Shoenberger, Jan M",Journal Article; Review,eng,fwd:sluga2005:PM16243994
+CIPM29465274,1,0,29465274,,10.1080/10903127.2017.1419324,2018,"Reichert, Ryan J",Journal Article; Multicenter Study,eng,back:curasmur:PM33595420
+CIPM29465279,1,0,29465279,,10.1080/10903127.2018.1433734,2018,"Olvera, David J",Journal Article; Observational Study,eng,back:curasmur:PM33595420
+CIPM29498938,1,0,29498938,,10.1097/ccm.0000000000003071,2018,"Shehabi, Yahya",Journal Article; Multicenter Study,eng,back:driver2023:PM36089069
+CIPM29685887,1,0,29685887,,10.1161/cir.0000000000000524,2018,"Marino, Bradley S",Journal Article; Review,eng,fwd:marsch2011:PM21846380
+CIPM29687359,1,0,29687359,,10.1007/s12630-018-1124-0,2018,"Tan, Edmund",Journal Article; Meta-Analysis; Systematic Review,eng,fwd:marsch2011:PM21846380
+CIPM29787386,1,0,29787386,,10.1097/aln.0000000000002269,2018,"Taboada, Manuel","Comparative Study; Journal Article; Observational Study; Research Support, Non-U.S. Gov't",eng,back:review:mendes2026; fwd:marsch2011:PM21846380
+CIPM29789141,1,0,29789141,,10.1016/j.genhosppsych.2018.03.003,2018,"Zhu, Deanna R","Journal Article; Research Support, N.I.H., Extramural",eng,back:fuller2022:PM35866657
+CIPM29923933,1,0,29923933,,10.1097/ccm.0000000000003290,2018,"Lynde, Grant C",Journal Article,eng,fwd:groth2018:PM29413725
+CIPM29972892,1,0,29972892,,10.1111/acem.13513,2018,"Cornelius, Talea","Journal Article; Observational Study; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't; Validation Study",eng,back:fuller2022:PM35866657
+CIPM30059373,1,0,30059373,,10.1097/tme.0000000000000204,2018,"Smith, Tony L",Journal Article; Review,eng,back:li2021:PM33441534
+CIPM30069246,1,0,30069246,,10.26574/maedica.2018.13.2.159,2018,"Moldoveanu, George Gabriel",Journal Article,eng,fwd:marsch2011:PM21846380
+CIPM30099599,1,0,30099599,,10.1007/s00540-018-2543-3,2018,"Masui, Kenichi","Comparative Study; Journal Article; Research Support, Non-U.S. Gov't",eng,back:bakhsh2026:PM42807333; back:wang2024:EM2034370195
+CIPM30236332,1,0,30236332,,10.1016/j.annemergmed.2018.06.031,2018,"Khan, Sharaf",Comment; Letter,eng,fwd:april2018:PM29747958
+CIPM30260732,1,0,30260732,,10.1177/0885066618802269,2020,"Nelson, Kristen M",Journal Article; Observational Study,eng,fwd:groth2018:PM29413725
+CIPM30553634,1,0,30553634,,10.1016/j.ajem.2018.12.001,2019,"Rotando, Andrew",Journal Article; Observational Study,eng,back:review:sccm2023
+CIPM30557240,1,0,30557240,,10.1097/ccm.0000000000003531,2019,"Maslove, David M",Journal Article,eng,back:fuller2022:PM35866657
+CIPM30593143,1,0,30593143,,10.1097/md.0000000000013714,2018,"Zhang, Chao",Case Reports; Journal Article,eng,back:wang2024:EM2034370195
+CIPM30666367,1,0,30666367,,10.1007/s00134-019-05529-w,2019,"Guitton, Christophe",Journal Article; Randomized Controlled Trial,eng,back:review:sccm2023
+CIPM30711232,1,0,30711232,,10.1016/j.anclin.2018.09.002,2019,"Estime, Stephen R",Comparative Study; Journal Article; Review,eng,fwd:groth2018:PM29413725
+CIPM30779528,1,0,30779528,,10.1056/nejmoa1812405,2019,"Casey, Jonathan D","Comparative Study; Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, N.I.H., Extramural",eng,back:curasmur:PM35037125
+CIPM30826211,1,0,30826211,,10.1016/j.ajem.2019.02.038,2019,"Murphy, David L",Journal Article,eng,back:review:sccm2023
+CIPM30862397,1,0,30862397,,10.1016/j.redar.2019.01.004,2019,"Taboada, M",Journal Article; Observational Study,eng; spa,back:li2021:PM33441534
+CIPM30898520,1,0,30898520,,10.1016/s2213-2600(19)30048-7,2019,"Frat, Jean-Pierre","Comparative Study; Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",eng,back:review:sccm2023
+CIPM30911803,1,0,30911803,,10.1007/s00134-019-05601-5,2019,"Moss, Jeena",Journal Article,eng,back:fuller2022:PM35866657
+CIPM30928937,1,0,30928937,,10.1136/bmjopen-2018-024927,2019,"Suzuki, Kei","Comparative Study; Journal Article; Observational Study; Research Support, Non-U.S. Gov't",eng,back:li2021:PM33441534
+CIPM31078660,1,0,31078660,,10.1016/j.jbi.2019.103208,2019,"Harris, Paul A","Journal Article; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't",eng,back:fuller2022:PM35866657; back:simmer2026:PM41380422
+CIPM31084970,1,0,31084970,,10.1016/s0140-6736(19)30838-4,2019,"Plane, Anne-Flore",Case Reports; Journal Article,eng,back:simmer2026:PM41380422
+CIPM31093024,1,0,31093024,,10.5863/1551-6776-24.3.238,2019,"Pfaff, Kayla",Case Reports; Journal Article,eng,fwd:sluga2005:PM16243994
+CIPM31116893,1,0,31116893,,10.1111/acem.13805,2019,"Stoecklein, H Hill",Comparative Study; Journal Article; Multicenter Study,eng,back:review:sccm2023
+CIPM31216410,1,0,31216410,,10.1056/nejmc1905226,2019,"Casey, Jonathan D",Comment; Letter,eng,back:curasmur:PM35037125
+CIPM31244944,1,0,31244944,,10.7150/thno.34947,2019,"Zhang, Xiangjun","Journal Article; Research Support, Non-U.S. Gov't",eng,fwd:marsch2011:PM21846380
+CIPM31248492,1,0,31248492,,10.1016/j.annemergmed.2019.05.021,2019,"Davis, William T",Journal Article,eng,fwd:april2018:PM29747958
+CIPM31255428,1,0,31255428,,10.1016/j.ajem.2019.06.028,2020,"Yamanaka, Syunsuke",Journal Article; Observational Study,eng,back:simmer2026:PM41380422
+CIPM31270748,1,0,31270748,,10.1007/s13181-019-00716-z,2019,"Cole, Jon B",Journal Article,eng,back:review:sccm2023
+CIPM31393323,1,0,31393323,,10.1097/ccm.0000000000003928,2019,"Fuller, Brian M","Journal Article; Multicenter Study; Research Support, N.I.H., Extramural",eng,back:driver2023:PM36089069; back:fuller2022:PM35866657
+CIPM31418965,1,0,31418965,,10.1111/acem.13846,2020,"Bakhsh, Abdullah",Journal Article,eng,fwd:april2018:PM29747958
+CIPM31462531,1,0,31462531,,10.1136/bmj.l4898,2019,"Sterne, Jonathan A C",Comment; Journal Article,eng,back:review:decarvalho2021; back:review:mendes2026
+CIPM31490206,1,0,31490206,,10.1097/mcc.0000000000000659,2019,"Sklar, Michael C",Journal Article; Review,eng,fwd:marsch2011:PM21846380
+CIPM31539287,1,0,31539287,,10.1080/10903127.2019.1670299,2020,"Powell, Elizabeth K",Journal Article,eng,back:curasmur:PM33595420
+CIPM31585796,1,0,31585796,,10.1016/s2213-2600(19)30246-2,2019,"Janz, David R",Journal Article; Multicenter Study; Pragmatic Clinical Trial; Randomized Controlled Trial,eng,back:review:sccm2023
+CIPM31630076,1,0,31630076,,10.1016/j.jcrc.2019.09.015,2019,"Ho, Anthony M-H",Journal Article,eng,back:review:sccm2023
+CIPM31650652,1,0,31650652,,10.1111/acem.13877,2020,"Moss, Jeena",Journal Article,eng,back:fuller2022:PM35866657
+CIPM31667827,1,0,31667827,,10.1111/anae.14867,2020,"Zdravkovic, M",Journal Article,eng,back:review:sccm2023
+CIPM3170984,1,0,3170984,,10.1016/0091-6749(88)90006-1,1988,"Charpin, D",Journal Article,eng,back:laurin2000:PM11099426
+CIPM31882262,1,0,31882262,,10.1016/j.bja.2019.12.001,2020,"Mosier, Jarrod M",Editorial,eng,back:simmer2026:PM41380422
+CIPM31895986,1,0,31895986,,10.1164/rccm.201908-1636ci,2020,"Mosier, Jarrod M",Journal Article; Review,eng,back:review:sccm2023
+CIPM31923608,1,0,31923608,,10.1016/j.accpm.2020.01.003,2020,"Debaene, Bertrand",Comment; Editorial,eng,fwd:curasmur:PM31846014
+CIPM3202305,1,0,3202305,,10.1111/j.1365-2044.1988.tb05613.x,1988,"Horton, W A",Case Reports; Letter,eng,back:laurin2000:PM11099426
+CIPM32141923,1,0,32141923,,10.1097/ccm.0000000000004246,2020,"Leisman, Daniel E","Journal Article; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't",eng,back:fuller2022:PM35866657
+CIPM32222313,1,0,32222313,,10.1016/j.ajem.2020.03.029,2021,"Long, Brit",Journal Article; Review,eng,fwd:marsch2011:PM21846380
+CIPM32276812,1,0,32276812,,10.1016/j.ajem.2020.03.058,2021,"Okada, Yohei",Journal Article; Meta-Analysis; Systematic Review,eng,back:review:sccm2023
+CIPM32362430,1,0,32362430,,10.1016/j.annemergmed.2020.03.011,2020,"Driver, Brian E",Comparative Study; Journal Article,eng,fwd:april2018:PM29747958
+CIPM32423609,1,0,32423609,,10.1016/j.bja.2020.04.073,2020,"Sigurdsson, Theodor S",Comment; Letter,eng,back:simmer2026:PM41380422; fwd:april2018:PM29747958; fwd:curasmur:PM31846014
+CIPM32489647,1,0,32489647,,10.12688/f1000research.21914.1,2020,"Abdelmalak, Basem B",Journal Article; Review,eng,back:oconnell2026:PM42258841
+CIPM32602974,1,0,32602974,,10.1111/acem.14070,2020,"Mohr, Nicholas M","Journal Article; Research Support, U.S. Gov't, P.H.S.",eng,back:review:sccm2023; fwd:april2018:PM29747958; fwd:groth2018:PM29413725
+CIPM32614424,1,0,32614424,,10.1001/jamanetworkopen.2020.9278,2020,"Turner, Joseph S",Journal Article; Meta-Analysis; Systematic Review,eng,back:review:mendes2026
+CIPM3262318,1,0,3262318,,10.1111/j.1365-2044.1988.tb04146.x,1988,"McKeating, K",Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,eng,back:larsen2005:PM16211732; back:review:lysakowski2007
+CIPM32769622,1,0,32769622,,10.1097/ccm.0000000000004497,2020,"Amalric, Matthieu","Journal Article; Observational Study; Research Support, Non-U.S. Gov't",eng,back:bakhsh2026:PM42807333
+CIPM32842705,1,0,32842705,,10.3390/jcm9092719,2020,"Macke, Christian",Journal Article,eng,fwd:curasmur:PM31846014
+CIPM32912050,1,0,32912050,,10.1177/0885066620957596,2021,"Albert, Stewart G",Journal Article; Meta-Analysis,eng,back:review:sccm2023
+CIPM32918869,1,0,32918869,,10.1016/j.jcjo.2020.08.006,2021,"Yu, Caberry W",Journal Article; Meta-Analysis; Systematic Review,eng,fwd:curasmur:PM31846014
+CIPM33053034,1,0,33053034,,10.5935/0103-507x.20200073,2020,"Mendes, Pedro Vitale",Journal Article,por; eng,back:review:mendes2026; fwd:marsch2011:PM21846380
+CIPM33061533,1,0,33061533,,10.2147/pgpm.s263741,2020,"Zhu, Guang-Dan",Journal Article,eng,fwd:april2018:PM29747958
+CIPM33083558,1,0,33083558,,10.1136/tsaco-2020-000539,2020,"Brown, Carlos V R",Journal Article,eng,fwd:curasmur:PM31846014
+CIPM33218658,1,0,33218658,,10.1016/j.emc.2020.09.012,2021,"Shriki, Jesse",Journal Article; Review,eng,fwd:curasmur:PM31846014; fwd:groth2018:PM29413725
+CIPM33251512,1,0,33251512,,10.1002/anr3.12060,2020,"Hoshijima, H",Case Reports; Journal Article,eng,fwd:curasmur:PM31846014
+CIPM33289834,1,0,33289834,,10.1093/milmed/usaa537,2022,"Schauer, Steven G","Journal Article; Research Support, U.S. Gov't, Non-P.H.S.",eng,fwd:april2018:PM29747958
+CIPM33328261,1,0,33328261,,10.1136/bmjopen-2020-041987,2020,"Fuller, Brian M","Clinical Trial Protocol; Journal Article; Research Support, N.I.H., Extramural",eng,back:fuller2022:PM35866657
+CIPM33455623,1,0,33455623,,10.1016/j.amj.2020.11.007,2021,"Krebs, William","Journal Article; Research Support, Non-U.S. Gov't",eng,fwd:billups2019:PM30711084; fwd:groth2018:PM29413725
+CIPM33499492,1,0,33499492,,10.1093/milmed/usaa356,2021,"Emerling, Alec D",Journal Article,eng,fwd:groth2018:PM29413725
+CIPM33560039,1,0,33560039,,10.1097/aia.0000000000000316,2021,"Louro, Jack",Journal Article,eng,fwd:april2018:PM29747958
+CIPM33618808,1,0,33618808,,10.1016/j.annemergmed.2020.10.010,2021,"Zimmerman, Barret",Journal Article,eng,fwd:april2018:PM29747958
+CIPM33623957,1,0,33623957,,10.47102/annals-acadmedsg.2020331,2021,"Chan, Gene Wai Han",Journal Article; Observational Study,eng,fwd:april2018:PM29747958
+CIPM33675524,1,0,33675524,,10.1007/s12325-021-01668-z,2021,"Einav, Sharon",Journal Article; Review,eng,fwd:curasmur:PM31846014
+CIPM33780089,1,0,33780089,,10.1111/acem.14259,2021,"Steel, Tessa L","Letter; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't",eng,back:fuller2022:PM35866657
+CIPM33781993,1,0,33781993,,10.1136/bmj.n160,2021,"Page, Matthew J","Guideline; Journal Article; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't",eng,back:review:mendes2026
+CIPM33834087,1,0,33834087,,10.31480/2330-4871/100,2019,"Bohringer, Christian",Journal Article,eng,fwd:april2018:PM29747958
+CIPM33851287,1,0,33851287,,10.1007/s11096-021-01262-x,2021,"Enright, Kevin",Journal Article,eng,fwd:april2018:PM29747958
+CIPM33955274,1,0,33955274,,10.1177/10499091211015957,2022,"Corona, Antonio Gabriel De Leon",Case Reports; Journal Article,eng,fwd:april2018:PM29747958
+CIPM34042286,1,0,34042286,,10.1002/kjm2.12397,2021,"Huo, Ling-Ling",Journal Article,eng,fwd:persa2019:EM2003928495
+CIPM34046636,1,0,34046636,,10.1097/cce.0000000000000435,2021,"Wan, Chun",Journal Article,eng,fwd:groth2018:PM29413725
+CIPM34060021,1,0,34060021,,10.1007/s40262-021-01038-6,2021,"Valk, Beatrijs I","Journal Article; Research Support, Non-U.S. Gov't; Review",eng,fwd:groth2018:PM29413725
+CIPM34062317,1,0,34062317,,10.1016/j.ajem.2021.05.038,2021,"Kaisler, Maria C",Journal Article,eng,fwd:april2018:PM29747958
+CIPM34153007,1,0,34153007,,10.1213/ane.0000000000005644,2021,"Karamchandani, Kunal",Journal Article; Review,eng,fwd:april2018:PM29747958; fwd:curasmur:PM31846014
+CIPM34173228,1,0,34173228,,10.1111/aas.13947,2021,"Zeuchner, Jakob",Journal Article; Observational Study,eng,fwd:groth2018:PM29413725; fwd:larsen2005:PM16211732
+CIPM34253443,1,0,34253443,,10.1053/j.jvca.2021.06.015,2021,"Nabzdyk, Christoph G S",Comment; Editorial,eng,fwd:groth2018:PM29413725
+CIPM34325556,1,0,34325556,,10.1177/00236772211029810,2021,"Ryden, Anneli",Comparative Study; Journal Article,eng,fwd:sluga2005:PM16243994
+CIPM34366158,1,0,34366158,,10.1016/j.cnur.2021.04.005,2021,"Tola, Denise H",Journal Article; Review,eng,fwd:groth2018:PM29413725
+CIPM34374723,1,0,34374723,,10.1001/jama.2021.8532,2021,"Laffey, John",Comment; Letter,eng,back:review:mendes2026
+CIPM34762729,1,0,34762729,,10.1097/aln.0000000000004002,2022,"Apfelbaum, Jeffrey L","Journal Article; Research Support, Non-U.S. Gov't; Review",eng,back:oconnell2026:PM42258841
+CIPM34792692,1,0,34792692,,10.1007/s10654-021-00820-x,2021,"Leening, Maarten J G",Journal Article; Scoping Review,eng,fwd:curasmur:PM31846014
+CIPM34802597,1,0,34802597,,10.1016/j.annemergmed.2021.09.426,2021,"Pierce, Ayal Z",Letter,eng,fwd:april2018:PM29747958
+CIPM34901517,1,0,34901517,,10.18053/jctres.07.202106.002,2021,"Kandinata, Natalie",Journal Article,eng,fwd:marsch2011:PM21846380
+CIPM34904190,1,0,34904190,,10.1007/s00134-021-06577-x,2022,"Matchett, Gerald",Journal Article; Randomized Controlled Trial,eng,back:driver2023:PM36089069; back:review:sccm2023; fwd:groth2018:PM29413725
+CIPM34994887,1,0,34994887,,10.1245/s10434-021-11196-3,2022,"Papageorge, Marianna V",Journal Article,eng,back:fuller2022:PM35866657
+CIPM35070884,1,0,35070884,,10.21037/gs-21-618,2021,"Zhong, Bihua",Journal Article,eng,fwd:april2018:PM29747958; fwd:curasmur:PM31846014
+CIPM35078052,1,0,35078052,,10.1016/j.ajem.2022.01.022,2022,"Supples, Michael W",Journal Article,eng,fwd:curasmur:PM33595420
+CIPM35110838,1,0,35110838,,10.5005/jp-journals-10071-24100,2022,"George, Bindu",Editorial,eng,back:bakhsh2026:PM42807333
+CIPM35110853,1,0,35110853,,10.5005/jp-journals-10071-24086,2022,"Sharda, Saurabh C",Journal Article; Review,eng,fwd:groth2018:PM29413725
+CIPM35160336,1,0,35160336,,10.3390/jcm11030887,2022,"Reinert, Lukas",Journal Article,eng,fwd:curasmur:PM31846014
+CIPM35255391,1,0,35255391,,10.1016/j.drugpo.2022.103613,2022,"Peiper, Nicholas C","Journal Article; Research Support, Non-U.S. Gov't",eng,back:fuller2022:PM35866657
+CIPM35301890,1,0,35301890,,10.1177/13524585221080542,2022,"Gasperi, Christiane","Journal Article; Research Support, Non-U.S. Gov't",eng,back:fuller2022:PM35866657
+CIPM35382826,1,0,35382826,,10.1186/s12890-022-01926-y,2022,"Kwok, Wang Chun",Journal Article; Multicenter Study,eng,back:fuller2022:PM35866657
+CIPM35396369,1,0,35396369,,10.1038/s41598-022-09793-7,2022,"Mahnke, Amanda H","Journal Article; Research Support, N.I.H., Extramural",eng,back:fuller2022:PM35866657
+CIPM35404327,1,0,35404327,,10.1097/ccm.0000000000005558,2022,"Fuller, Brian M","Journal Article; Multicenter Study; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't",eng,back:fuller2022:PM35866657
+CIPM35536580,1,0,35536580,,10.1001/jamanetworkopen.2022.10331,2022,"Fazeli, Soudabeh","Journal Article; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't",eng,back:fuller2022:PM35866657
+CIPM35580283,1,0,35580283,,10.1089/mdr.2021.0253,2022,"Averbuch, Diana",Journal Article,eng,back:fuller2022:PM35866657
+CIPM35603280,1,0,35603280,,10.1038/s43856-021-00067-3,2022,"Saegerman, Claude",Journal Article,eng,back:fuller2022:PM35866657
+CIPM35847008,1,0,35847008,,10.3389/fphar.2022.923353,2022,"Deng, Chaoyi",Journal Article; Review,eng,fwd:sluga2005:PM16243994
+CIPM35917045,1,0,35917045,,10.1007/s10877-022-00905-2,2023,"Lobo, Francisco A",Letter,eng,fwd:fuller2022:PM35866657
+CIPM35986748,1,0,35986748,,10.1007/s00134-022-06849-0,2022,"De Jong, Audrey",Journal Article; Review,eng,fwd:curasmur:PM31846014
+CIPM36045781,1,0,36045781,,10.1016/j.amsu.2022.104284,2022,"Admass, Biruk Adie",Journal Article; Review,eng,fwd:marsch2011:PM21846380
+CIPM36050439,1,0,36050439,,10.1038/s41598-022-19337-8,2022,"Lee, Gun Tak","Journal Article; Research Support, Non-U.S. Gov't",eng,back:makandar2026:EM2046443810; fwd:april2018:PM29747958
+CIPM36089885,1,0,36089885,,10.1111/anae.15812,2022,"Spoelder, E J",Journal Article; Review,eng,fwd:curasmur:PM35037125
+CIPM362143,1,0,362143,,,1978,"Sumikawa, K",Case Reports; Journal Article,eng,back:laurin2000:PM11099426
+CIPM36227712,1,0,36227712,,10.1513/annalsats.202208-661vp,2023,"Nauka, Peter C","Journal Article; Research Support, N.I.H., Extramural",eng,fwd:curasmur:PM31846014
+CIPM36261758,1,0,36261758,,10.1007/s11739-022-03120-8,2023,"Galinski, Michel",Journal Article; Multicenter Study; Observational Study,eng,fwd:curasmur:PM33595420
+CIPM36340734,1,0,36340734,,10.3389/fped.2022.970646,2022,"Zhou, Miao",Journal Article,eng,fwd:curasmur:PM31846014
+CIPM36411447,1,0,36411447,,10.1186/s13049-022-01049-7,2022,"Ljungqvist, Harry",Journal Article; Observational Study,eng,back:simmer2026:PM41380422
+CIPM36544203,1,0,36544203,,10.1186/s13054-022-04243-2,2022,"Reade, Michael C",Journal Article; Review,eng,fwd:curasmur:PM31846014
+CIPM36602555,1,0,36602555,,10.1007/s00101-022-01245-1,2023,"Katzenschlager, S",Journal Article,ger,fwd:groth2018:PM29413725
+CIPM36621572,1,0,36621572,,10.1016/j.redare.2022.02.005,2023,"Diaz-Cambronero, O",Journal Article; Practice Guideline,eng,fwd:curasmur:PM31846014
+CIPM36629464,1,0,36629464,,10.1097/aln.0000000000004437,2023,"Lanier, William L","Journal Article; Research Support, Non-U.S. Gov't",eng,back:review:sccm2023
+CIPM36780396,1,0,36780396,,10.1080/10903127.2023.2177366,2024,"Walker, Philip W",Journal Article,eng,fwd:curasmur:PM33595420
+CIPM36935389,1,0,36935389,,10.4097/kja.22654,2023,"Sun, Yan",Journal Article,eng,fwd:curasmur:PM31846014
+CIPM37024167,1,0,37024167,,10.1016/j.emc.2022.12.005,2023,"Snavely, Cheyenne",Journal Article; Review,eng,fwd:april2018:PM29747958
+CIPM37074254,1,0,37074254,,10.1016/j.annemergmed.2023.03.021,2023,"Trent, Stacy A",Journal Article; Multicenter Study,eng,back:demasi2025:PM39387758
+CIPM37076524,1,0,37076524,,10.1038/s41598-023-33679-x,2023,"Srivilaithon, Winchana","Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",eng,fwd:groth2018:PM29413725
+CIPM37100637,1,0,37100637,,10.1053/j.jvca.2023.03.027,2023,"Choi, Christopher",Comment; Journal Article,eng,fwd:driver2023:PM36089069
+CIPM37154938,1,0,37154938,,10.1007/s00101-023-01279-z,2023,"Spies, Fabian",English Abstract; Journal Article,ger,fwd:curasmur:PM35037125
+CIPM37248552,1,0,37248552,,10.1186/s12873-023-00833-7,2023,"Kim, Jinjoo",Journal Article,eng,fwd:groth2018:PM29413725
+CIPM37266737,1,0,37266737,,10.1007/s00101-023-01280-6,2023,"Spies, Fabian",English Abstract; Journal Article; Review,ger,fwd:curasmur:PM35037125
+CIPM37277507,1,0,37277507,,10.1007/s00268-023-07020-6,2023,"Scott, Michael J",Journal Article; Review,eng,fwd:marsch2011:PM21846380
+CIPM37279509,1,0,37279509,,10.1093/milmed/usad186,2024,"Gutierrez, Gianna A",Journal Article,eng,fwd:april2018:PM29747958
+CIPM37326325,1,0,37326325,,10.1056/nejmoa2301601,2023,"Prekker, Matthew E","Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, N.I.H., Extramural",eng,back:demasi2025:PM39387758
+CIPM37344322,1,0,37344322,,10.1016/j.ajem.2023.06.019,2023,"Rhee, Bangshill",Comment; Letter,eng,fwd:groth2018:PM29413725
+CIPM37389494,1,0,37389494,,10.1016/j.annemergmed.2023.05.014,2023,"Driver, Brian E",Journal Article,eng,fwd:april2018:PM29747958; fwd:driver2023:PM36089069
+CIPM37393074,1,0,37393074,,10.1016/j.jen.2023.04.003,2023,"North, Nicholas",Case Reports; Journal Article,eng,fwd:groth2018:PM29413725
+CIPM3742323,1,0,3742323,,10.1007/bf03010977,1986,"Wang, J M",Case Reports; Journal Article,eng,back:laurin2000:PM11099426
+CIPM37506583,1,0,37506583,,10.1016/j.ajem.2023.07.024,2023,"April, Michael D",Journal Article; Multicenter Study; Observational Study,eng,fwd:april2018:PM29747958
+CIPM37510758,1,0,37510758,,10.3390/jcm12144643,2023,"Maia, Mary Lucy Ferraz",Journal Article; Review,eng,fwd:groth2018:PM29413725
+CIPM37615179,1,0,37615179,,10.1177/17407745231195094,2024,"Ford, Verity J",Journal Article,eng,fwd:curasmur:PM31846014
+CIPM37720309,1,0,37720309,,10.1002/aet2.10905,2023,"Bracey, Alexander",Journal Article,eng,fwd:fuller2022:PM35866657
+CIPM37725023,1,0,37725023,,10.1016/j.annemergmed.2023.08.484,2024,"von Hellmann, Rafael",Journal Article; Meta-Analysis; Systematic Review,eng,back:review:mendes2026
+CIPM37741737,1,0,37741737,,10.1016/j.jemermed.2023.06.009,2023,"Knack, Sarah K S",Journal Article; Randomized Controlled Trial,eng,fwd:april2018:PM29747958; fwd:groth2018:PM29413725
+CIPM37817723,1,0,37817723,,10.47391/jpma.7973,2023,"Saleem, Areeba",Journal Article,eng,fwd:curasmur:PM35037125
+CIPM38045594,1,0,38045594,,10.51893/2022.2.oa5,2022,"Applefeld, Willard N",Journal Article,eng,fwd:curasmur:PM31846014
+CIPM38071121,1,0,38071121,,10.1016/j.vaa.2023.11.004,2024,"Trenholme, H Nicole","Journal Article; Randomized Controlled Trial, Veterinary",eng,fwd:curasmur:PM31846014
+CIPM38076611,1,0,38076611,,10.17161/kjm.vol16.21009,2023,"Rogachov, Anton",Case Reports; Journal Article,eng,back:simmer2026:PM41380422
+CIPM38104962,1,0,38104962,,10.1016/j.redare.2023.12.004,2024,"Taboada, M",Journal Article; Observational Study,eng,fwd:curasmur:PM31846014
+CIPM38148421,1,0,38148421,,10.1007/s00068-023-02418-2,2024,"Li, Jie",Comparative Study; Journal Article; Randomized Controlled Trial,eng,fwd:curasmur:PM31846014
+CIPM38167210,1,0,38167210,,10.1186/s13063-023-07873-1,2024,"Xia, Le-Qiang",Clinical Trial Protocol; Journal Article,eng,fwd:driver2023:PM36089069
+CIPM38340791,1,0,38340791,,10.1016/j.redare.2024.02.001,2024,"Gomez-Rios, M A",Journal Article; Practice Guideline,eng,fwd:curasmur:PM31846014; fwd:groth2018:PM29413725
+CIPM38512360,1,0,38512360,,10.1007/s10877-024-01146-1,2024,"Romagnoli, Stefano","Journal Article; Research Support, Non-U.S. Gov't; Review",eng,fwd:driver2023:PM36089069
+CIPM38533571,1,0,38533571,,10.1542/peds.2023-062665,2024,"Ayers, Claci","Journal Article; Research Support, Non-U.S. Gov't",eng,fwd:pankey2022:PM36340623
+CIPM38554762,1,0,38554762,,10.1016/j.ahj.2024.03.013,2024,"Thomas, Alexander",Comparative Study; Journal Article; Multicenter Study,eng,fwd:groth2018:PM29413725
+CIPM38571985,1,0,38571985,,10.1055/s-0041-1732345,2024,"Diaz, Franco",Journal Article; Review,eng,fwd:curasmur:PM31846014
+CIPM38812899,1,0,38812899,,10.1002/14651858,2023,"Pennington, Elspeth",Journal Article,eng,back:review:tran2017
+CIPM38869091,1,0,38869091,,10.1056/nejmoa2313680,2024,"Gibbs, Kevin W","Comparative Study; Journal Article; Multicenter Study; Pragmatic Clinical Trial; Randomized Controlled Trial; Research Support, N.I.H., Extramural; Research Support, U.S. Gov't, Non-P.H.S.",eng,back:demasi2025:PM39387758
+CIPM39050216,1,0,39050216,,10.5847/wjem.j.1920-8642.2024.050,2024,"Neamjun, Siwat",Journal Article,eng,back:bakhsh2026:PM42807333
+CIPM39154316,1,0,39154316,,10.1007/s00540-024-03383-9,2024,"Mostafa, Maha",Comparative Study; Journal Article; Randomized Controlled Trial,eng,fwd:groth2018:PM29413725
+CIPM39169853,1,0,39169853,,10.1177/08850666241275582,2025,"Rhodes, Allison",Journal Article; Review,eng,fwd:driver2023:PM36089069; fwd:fuller2022:PM35866657
+CIPM39188037,1,0,39188037,,10.12659/msm.945141,2024,"Radkowski, Pawel",Journal Article; Review,eng,back:oconnell2026:PM42258841; back:simmer2026:PM41380422
+CIPM39190093,1,0,39190093,,10.1007/s43678-024-00764-7,2024,"Marks, Patricia L G",Journal Article; Scoping Review,eng,fwd:curasmur:PM31846014
+CIPM39255682,1,0,39255682,,10.1016/j.ajem.2024.08.042,2024,"Long, Brit",Journal Article; Review,eng,fwd:april2018:PM29747958; fwd:driver2023:PM36089069; fwd:fuller2022:PM35866657
+CIPM3928249,1,0,3928249,,10.1097/00003246-198608000-00028,1985,"Knaus, W A","Comparative Study; Journal Article; Research Support, Non-U.S. Gov't; Research Support, U.S. Gov't, P.H.S.",eng,back:marsch2011:PM21846380
+CIPM39288499,1,0,39288499,,10.1016/j.ajem.2024.09.014,2024,"April, Michael D",Journal Article; Multicenter Study,eng,back:review:mendes2026; fwd:april2018:PM29747958
+CIPM39333918,1,0,39333918,,10.1186/s12873-024-01094-8,2024,"Hu, Qinxue",Journal Article; Meta-Analysis; Systematic Review,eng,back:makandar2026:EM2046443810; fwd:groth2018:PM29413725
+CIPM39354887,1,0,39354887,,10.1542/peds.2024-067901,2024,"Hendrickson, Elizabeth","Journal Article; Research Support, N.I.H., Extramural",eng,fwd:fuller2022:PM35866657
+CIPM39412465,1,0,39412465,,10.1016/j.annemergmed.2024.04.015,2025,"Rech, Megan A",Journal Article,eng,back:oconnell2026:PM42258841
+CIPM39425714,1,0,39425714,,10.1016/j.annemergmed.2024.08.513,2025,"DeWitt, Kyle M",Journal Article,eng,back:oconnell2026:PM42258841
+CIPM39465449,1,0,39465449,,10.1007/s40263-024-01128-6,2025,"Philip, Annlin Bejoy",Journal Article; Review,eng,fwd:groth2018:PM29413725
+CIPM39512554,1,0,39512554,,10.4103/ijciis.ijciis_36_24,2024,"Sameer, Mohammad",Journal Article; Review,eng,fwd:groth2018:PM29413725
+CIPM39607387,1,0,39607387,,10.1002/ardp.202400564,2025,"Sari, Nurunnisa",Journal Article; Scoping Review,eng,fwd:groth2018:PM29413725
+CIPM39632039,1,0,39632039,,10.1016/j.amj.2024.09.005,2024,"Roginski, Matthew A",Journal Article; Review,eng,fwd:fuller2022:PM35866657
+CIPM3964526,1,0,3964526,,10.1093/bja/58.5.576,1986,"Solares, G",Case Reports; Letter,eng,back:laurin2000:PM11099426
+CIPM39668383,1,0,39668383,,10.1111/acem.15072,2025,"Freund, Yonathan",Letter,eng,fwd:driver2023:PM36089069
+CIPM39686676,1,0,39686676,,10.1111/acem.15065,2025,"Bourke, Elyssia M",Letter,eng,fwd:driver2023:PM36089069
+CIPM39705854,1,0,39705854,,10.1016/j.ajem.2024.12.004,2025,"Robbins, Blake",Journal Article; Review,eng,fwd:fuller2022:PM35866657
+CIPM39773921,1,0,39773921,,10.1097/pec.0000000000003325,2025,"Wynia, Emily",Journal Article; Meta-Analysis; Systematic Review,eng,fwd:fuller2022:PM35866657; fwd:groth2018:PM29413725
+CIPM39819663,1,0,39819663,,10.15620/cdc/170564,2024,"Murphy, Sherry L",Journal Article,eng,back:oconnell2026:PM42258841
+CIPM39868410,1,0,39868410,,10.1016/j.bjao.2024.100366,2025,"Sheridan, Brad",Journal Article,eng,fwd:billups2019:PM30711084; fwd:curasmur:PM31846014
+CIPM39878887,1,0,39878887,,10.1007/s11886-024-02161-z,2025,"Alhuneafat, Laith",Journal Article; Review,eng,fwd:curasmur:PM31846014
+CIPM40119713,1,0,40119713,,10.1093/ajhp/zxaf072,2025,"Linn, Dustin D",Journal Article; Review,eng,fwd:driver2023:PM36089069; fwd:fuller2022:PM35866657
+CIPM40238943,1,0,40238943,,10.1164/rccm.202411-2165ci,2025,"DeMasi, Stephanie C","Journal Article; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't; Research Support, U.S. Gov't, Non-P.H.S.; Review",eng,fwd:curasmur:PM31846014; fwd:driver2023:PM36089069; fwd:fuller2022:PM35866657; fwd:marsch2011:PM21846380
+CIPM40239104,1,0,40239104,,10.1097/mej.0000000000001237,2025,"Daghmouri, Mohamed Aziz",Comparative Study; Journal Article; Meta-Analysis; Systematic Review,eng,back:review:mendes2026
+CIPM40247381,1,0,40247381,,10.1186/s13054-025-05392-w,2025,"Maia, Ian Ward A",Journal Article,eng,back:review:mendes2026
+CIPM40248469,1,0,40248469,,10.4103/tjem.tjem_232_24,2025,"Meelarp, Nattikarn",Journal Article,eng,fwd:curasmur:PM35037125
+CIPM40263109,1,0,40263109,,10.1093/ajhp/zxaf092,2025,"Tichy, Eric M",Journal Article,eng,back:oconnell2026:PM42258841
+CIPM40265698,1,0,40265698,,10.1213/xaa.0000000000001924,2025,"Hemmerling, Thomas M",Journal Article,eng,fwd:wang2024:EM2034370195
+CIPM40361801,1,0,40361801,,10.3390/healthcare13091022,2025,"Tran, Viet",Journal Article; Review,eng,fwd:april2018:PM29747958
+CIPM40617728,1,0,40617728,,10.1053/j.jvca.2025.06.021,2025,"Zhang, Zoe",Journal Article,eng,fwd:curasmur:PM31846014
+CIPM40632902,1,0,40632902,,10.1097/mej.0000000000001259,2025,"Von Hellmann, Rafael",Journal Article; Systematic Review,eng,back:review:mendes2026
+CIPM40636288,1,0,40636288,,10.2147/ijgm.s524089,2025,"Szewczyk, Maciej",Journal Article; Review,eng,fwd:marsch2011:PM21846380
+CIPM40657446,1,0,40657446,,10.6000/1929-6029.2014.03.03.1,2014,"Rao, Sowmya R",Journal Article,eng,back:april2018:PM29747958
+CIPM40685219,1,0,40685219,,10.1016/j.annemergmed.2025.04.003,2025,"Godwin, Steven A",Journal Article; Review,eng,fwd:curasmur:PM31846014
+CIPM40928066,1,0,40928066,,10.1097/mej.0000000000001276,2025,"Oliveira J E Silva, Lucas",Journal Article; Multicenter Study,eng,back:review:mendes2026
+CIPM41135359,1,0,41135359,,10.1016/j.ajem.2025.10.023,2026,"Lin, Lucia C",Journal Article,eng,fwd:april2018:PM29747958
+CIPM41161877,1,0,41161877,,10.1016/j.amj.2025.07.004,2025,"Goebel, Mat",Journal Article,eng,fwd:curasmur:PM33595420
+CIPM41166385,1,0,41166385,,10.1097/mej.0000000000001265,2025,"Maia, Ian Ward A",Journal Article,eng,back:review:mendes2026
+CIPM41182388,1,0,41182388,,10.1007/s00134-025-08181-9,2025,"De Jong, Audrey",Editorial,eng,fwd:curasmur:PM31846014
+CIPM41252789,1,0,41252789,,10.1016/j.ajem.2025.11.008,2026,"Baumgartner, Kevin","Journal Article; Research Support, N.I.H., Extramural; Scoping Review",eng,fwd:driver2023:PM36089069; fwd:fuller2022:PM35866657; fwd:groth2018:PM29413725; fwd:pankey2022:PM36340623
+CIPM41264092,1,0,41264092,,10.1007/s40262-025-01585-2,2026,"Bertin, Stephane","Journal Article; Multicenter Study; Observational Study; Research Support, Non-U.S. Gov't",eng,fwd:fuller2022:PM35866657
+CIPM41537509,1,0,41537509,,10.1097/aln.0000000000005739,2025,"Guay, Christian S",Journal Article; Review,eng,fwd:driver2023:PM36089069; fwd:fuller2022:PM35866657
+CIPM41591949,1,0,41591949,,10.1016/j.bjane.2025.844696,2026,"Cocenza Varrichio Crispim, Michele",Journal Article,eng,fwd:curasmur:PM31846014
+CIPM41684414,1,0,41684414,,10.1097/ea9.0000000000000095,2026,"Meerts, Senne",Journal Article,eng,fwd:fuller2022:PM35866657
+CIPM41816432,1,0,41816432,,10.21037/jtd-2025-1-2681,2026,"Maia, Israel S",Comment; Letter,eng,fwd:curasmur:PM31846014
+CIPM41933656,1,0,41933656,,10.1016/j.accpm.2026.101847,2026,"Boulos, Nancy M",Letter,eng,fwd:driver2023:PM36089069
+CIPM41951238,1,0,41951238,,10.1136/bmj-2025-086612,2026,"Gottlieb, Michael",Journal Article; Review,eng,fwd:curasmur:PM31846014; fwd:demasi2025:PM39387758
+CIPM42015902,1,0,42015902,,10.1111/1742-6723.70262,2026,"Zhang, Jianfeng",Letter,eng,fwd:driver2023:PM36089069
+CIPM42116967,1,0,42116967,,10.7759/cureus.106773,2026,"Power, Madeline",Journal Article,eng,fwd:pankey2022:PM36340623
+CIPM42258622,1,0,42258622,,10.1093/ajhp/zxag173,2026,"Baumgartner, Kevin",Journal Article,eng,fwd:driver2023:PM36089069; fwd:fuller2022:PM35866657
+CIPM42281292,1,0,42281292,,10.1093/ajrccm/aamag290,2026,"Krijtenburg, Piet",Comment; Editorial,eng,fwd:curasmur:PM31846014
+CIPM42299661,1,0,42299661,,10.1177/08850666261460825,2026,"Andriazzi, Vitor H",Journal Article; Review,eng,fwd:groth2018:PM29413725
+CIPM42305958,1,0,42305958,,10.3389/fmed.2026.1829702,2026,"Puerma-Jimenez, Javier",Journal Article,eng,fwd:april2018:PM29747958
+CIPM42319466,1,0,42319466,,10.1007/s00101-026-01707-w,2026,"Kronauer, Thomas",English Abstract; Historical Article; Journal Article; Review,ger,fwd:curasmur:PM31846014
+CIPM42331495,1,0,42331495,,10.1016/j.amj.2026.03.046,2026,"Morton, Sarah",Journal Article; Review,eng,fwd:curasmur:PM33595420; fwd:curasmur:PM35037125
+CIPM42351216,1,0,42351216,,10.1186/s13049-026-01654-w,2026,"Sheridan, Brad",Journal Article; Observational Study,eng,fwd:billups2019:PM30711084
+CIPM42390593,1,0,42390593,,10.1007/s00134-026-08532-0,2026,"Vieux, Theophile",Journal Article; Review,eng,fwd:curasmur:PM31846014; fwd:curasmur:PM33595420
+CIPM42486557,1,0,42486557,,10.1016/j.ccm.2026.04.003,2026,"Morales Castro, Diana",Journal Article; Review,eng,fwd:marsch2011:PM21846380
+CIPM42646614,1,0,42646614,,10.3390/medsci14040480,2026,"Nashtar, Mohamad Amer",Journal Article,eng,fwd:demasi2025:PM39387758
+CIPM42717337,1,0,42717337,,10.1186/s12912-026-05158-x,2026,"Yang, Linhe",Journal Article,eng,fwd:fuller2022:PM35866657
+CIPM42823004,1,0,42823004,,10.1016/j.emc.2026.02.004,2026,"Baumgartner, Kevin",Journal Article; Review,eng,fwd:april2018:PM29747958; fwd:driver2023:PM36089069; fwd:fuller2022:PM35866657
+CIPM4433036,1,0,4433036,,,1974,"Sitarz, L",Journal Article,eng,back:laurin2000:PM11099426
+CIPM4658260,1,0,4658260,,10.1001/archotol.1972.00770090696014,1972,"Baker, B B",Journal Article,eng,back:laurin2000:PM11099426
+CIPM4929450,1,0,4929450,,10.1007/bf03025450,1971,"Smith, R B",Journal Article; Review,eng,back:simmer2026:PM41380422
+CIPM5038373,1,0,5038373,,10.1097/00132586-197308000-00046,1972,"Kalow, W",Journal Article,eng,back:laurin2000:PM11099426
+CIPM5365522,1,0,5365522,,10.1093/bja/41.12.1048,1969,"Weintraub, H D",Journal Article,eng,back:wang2024:EM2034370195
+CIPM5423844,1,0,5423844,,10.1093/bja/42.6.535,1970,"Brice, D D",Journal Article,eng,back:driver2023:PM36089069; back:fuller2022:PM35866657
+CIPM5437867,1,0,5437867,,10.1097/00000542-197004000-00012,1970,"Tobey, R E",Journal Article,eng,back:laurin2000:PM11099426
+CIPM5478870,1,0,5478870,,10.1097/00000542-197011000-00024,1970,"Smith, R B",Journal Article,eng,back:laurin2000:PM11099426
+CIPM5534675,1,0,5534675,,10.1213/00000539-197007000-00027,1970,"Stept, W J",Journal Article,eng,back:review:sccm2023
+CIPM5946533,1,0,5946533,,10.1097/00000542-196607000-00025,1966,"Belin, R P",Case Reports; Journal Article,eng,back:laurin2000:PM11099426
+CIPM6026065,1,0,6026065,,10.1097/00000542-196703000-00039,1967,"Tolmie, J D",Case Reports; Journal Article,eng,back:laurin2000:PM11099426
+CIPM6027956,1,0,6027956,,10.1093/bja/39.6.480,1967,"List, W F",Journal Article,eng,back:wang2024:EM2034370195
+CIPM6104298,1,0,6104298,,10.1056/nejm198007313030509,1980,"Relman, A S",Conference Proceedings; Editorial,eng,back:review:karcioglu2006
+CIPM6507827,1,0,6507827,,10.1111/j.1365-2044.1984.tb08932.x,1984,"Cormack, R S",Journal Article,eng,back:april2018:PM29747958; back:curasmur:PM31846014
+CIPM666937,1,0,666937,,10.1093/bja/50.6.611,1978,"Royston, D",Case Reports; Journal Article,eng,back:laurin2000:PM11099426
+CIPM6744092,1,0,6744092,,10.1007/bf03015422,1984,"Henderson, W A",Case Reports; Journal Article,eng,back:laurin2000:PM11099426
+CIPM687036,1,0,687036,,,1978,"Brooke, M M","Case Reports; Journal Article; Research Support, U.S. Gov't, Non-P.H.S.",eng,back:laurin2000:PM11099426
+CIPM7171420,1,0,7171420,,10.1093/bja/54.12.1331,1982,"Linter, S P",Case Reports; Journal Article,eng,back:laurin2000:PM11099426
+CIPM7190795,1,0,7190795,,10.1213/00000539-198008000-00005,1980,"Lebowitz, P W",Journal Article,eng,back:review:perry2002
+CIPM7240316,1,0,7240316,,10.2106/00004623-198163060-00020,1981,"Nash, C L Jr",Case Reports; Journal Article,eng,back:laurin2000:PM11099426
+CIPM7523105,1,0,7523105,,,1994,"Mirakhur, R K",Journal Article,eng,back:laurin2000:PM11099426; back:review:lysakowski2007
+CIPM7605002,1,0,7605002,,10.1097/00000542-199507000-00027,1995,"Kovarik, W D",Case Reports; Journal Article,eng,back:laurin2000:PM11099426
+CIPM7662049,1,0,7662049,,10.1016/0735-6757(95)90156-6,1995,"Ma, O J",Journal Article,eng,back:laurin2000:PM11099426
+CIPM7850570,1,0,7850570,,10.1136/jamia.1994.95153434,1994,"Haynes, R B","Journal Article; Research Support, Non-U.S. Gov't; Research Support, U.S. Gov't, P.H.S.",eng,back:review:perry2002; back:review:perry2003; back:review:perry2008; back:review:tran2015; back:review:tran2017
+CIPM7856895,1,0,7856895,,10.1097/00000542-199502000-00007,1995,"Schwartz, D E","Journal Article; Research Support, U.S. Gov't, P.H.S.",eng,back:marsch2011:PM21846380
+CIPM7925199,1,0,7925199,,,1994,"Miller, R D",Journal Article,eng,back:laurin2000:PM11099426
+CIPM7925216,1,0,7925216,,,1994,"Marshall, R J",Journal Article,eng,back:laurin2000:PM11099426
+CIPM7950995,1,0,7950995,,,1994,"Combs, J M",Journal Article; Review,eng,back:review:perry2002; back:review:perry2003; back:review:perry2008; back:review:tran2017
+CIPM8053589,1,0,8053589,,10.1097/00000542-199408000-00017,1994,"Naguib, M",Clinical Trial; Journal Article; Randomized Controlled Trial,eng,back:review:perry2003; back:review:perry2008; back:review:tran2015
+CIPM8069990,1,0,8069990,,10.1007/bf03011544,1994,"Sullivan, M",Case Reports; Journal Article,eng,back:review:perry2003; back:review:perry2008; back:review:tran2015; back:review:tran2017
+CIPM8122487,1,0,8122487,,,1994,"Wicks, T C",Comparative Study; Journal Article,eng,back:li2021:PM33441534
+CIPM8143708,1,0,8143708,,,1994,"Sykes, K",Editorial; Historical Article,eng,back:laurin2000:PM11099426
+CIPM8143712,1,0,8143712,,,1994,"Hormann, C",Journal Article; Review,eng,back:laurin2000:PM11099426
+CIPM8155112,1,0,8155112,,10.1111/j.1365-2044.1993.tb07133.x,1993,"Nolan, J P",Comparative Study; Journal Article,eng,back:curasmur:PM33595420
+CIPM8664772,1,0,8664772,,10.1136/bmj.313.7048.36,1996,"Jones, B",Journal Article,eng,back:curasmur:PM31846014; back:review:perry2003; back:review:tran2015
+CIPM8721797,1,0,8721797,,10.1016/0197-2456(95)00134-4,1996,"Jadad, A R",Journal Article; Meta-Analysis,eng,back:review:karcioglu2006; back:review:perry2002
+CIPM8738685,1,0,8738685,,10.1111/j.1399-6576.1996.tb04463.x,1996,"Jacobsen, J","Journal Article; Research Support, Non-U.S. Gov't",eng,back:larsen2005:PM16211732
+CIPM8825545,1,0,8825545,,10.1007/bf03011261,1996,"Lerman, J",Journal Article; Review,eng,back:larsen2005:PM16211732
+CIPM8842660,1,0,8842660,,10.1046/j.1365-2346.1996.d01-379.x,1996,"Symington, M J",Clinical Trial; Journal Article; Randomized Controlled Trial,eng,back:laurin2000:PM11099426; back:review:karcioglu2006
+CIPM8844239,1,0,8844239,,10.1007/bf01709751,1996,"Vincent, J L",Conference Proceedings,eng,back:fuller2022:PM35866657
+CIPM8970487,1,0,8970487,,10.1016/s0895-4356(96)00236-3,1996,"Peduzzi, P","Journal Article; Research Support, U.S. Gov't, Non-P.H.S.",eng,back:driver2023:PM36089069
+CIPM9360580,1,0,9360580,,10.1016/s0196-0644(97)99995-9,1997,"Guyatt, G H",Editorial,eng,back:marsch2011:PM21846380
+CIPM9398951,1,0,9398951,,10.1007/bf03013334,1997,"Demers-Pelletier, J",Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,eng,back:review:karcioglu2006
+CIPM9416711,1,0,9416711,,10.1097/00000542-199712000-00005,1997,"Adnet, F",Comparative Study; Journal Article,eng,back:curasmur:PM31846014; back:curasmur:PM33595420
+CIPM9416722,1,0,9416722,,10.1097/00000542-199712000-00016,1997,"Woolf, R L","Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",eng,back:review:karcioglu2006; back:review:perry2003; back:review:perry2008; back:review:tran2015
+CIPM9517684,1,0,9517684,,10.1016/s0735-6757(98)90027-4,1998,"Ma, O J",Comparative Study; Journal Article,eng,back:review:mendes2026
+CIPM9579267,1,0,9579267,,10.1007/bf03012914,1998,"Adnet, F",Clinical Trial; Journal Article,eng,back:curasmur:PM35037125
+CIPM9602573,1,0,9602573,,10.1093/bja/80.2.133,1998,"Schwender, D",Case Reports; Journal Article,eng,back:fuller2022:PM35866657
+CIPM9640142,1,0,9640142,,10.1093/bja/80.4.417,1998,"Scott, R P",Comment; Editorial,eng,back:review:perry2003; back:review:perry2008; back:review:tran2015
+CIPM9824069,1,0,9824069,,10.1097/00003246-199811000-00016,1998,"Vincent, J L",Journal Article; Multicenter Study,eng,back:fuller2022:PM35866657
+CIPM9919445,1,0,9919445,,10.1097/00063110-199812000-00006,1998,"Adnet, F",Journal Article,eng,back:curasmur:PM31846014
+CIX0edc3366c7,0,0,,,,1996,Vincent,,,back:review:perry2003; back:review:perry2008
+CIX0f4441cc53,0,0,,,,1999,Bhardwaj N,,,back:review:lysakowski2007
+CIX0f62945908,0,0,,,,1994,Mirakhur RK,,,back:laurin2000:PM11099426
+CIX0f791d6cb6,0,0,,,,1989,Lebowitz,,,back:review:perry2008; back:review:tran2017
+CIX10eacaf3cd,0,0,,,,2000,Danzl,,,back:review:perry2003; back:review:perry2008
+CIX160dcd94f4,0,0,,,,2017,Zoremba,,,back:persa2019:EM2003928495
+CIX19e964099e,0,0,,,,2009,Craig,,,back:persa2019:EM2003928495
+CIX1bc8d51a4d,0,0,,,,2007,De Boer,,,back:persa2019:EM2003928495
+CIX1e86d7db53,0,0,,,,2026,Chen,,,back:makandar2026:EM2046443810
+CIX21ed2baeac,0,0,,,,2024,Dunn,,,back:makandar2026:EM2046443810
+CIX363e048718,0,0,,,,2025,Heffernan,,,back:makandar2026:EM2046443810
+CIX4b3afea8e2,0,0,,,,1997,Alvarez Rios,,,back:review:perry2003; back:review:perry2008
+CIX506a10d90a,0,0,,,,2022,Pazderka,,,back:makandar2026:EM2046443810
+CIX54b666cd52,0,0,,,,2025,Polo,,,back:makandar2026:EM2046443810
+CIX66a378ec42,0,0,,,,2014,Griffiths,,,back:persa2019:EM2003928495
+CIX69981aa00d,0,0,,,,2002,Ozlu,,,back:persa2019:EM2003928495
+CIX71c3eeaba3,0,0,,,,2009,Lee,,,back:persa2019:EM2003928495
+CIX7bcb5698c4,0,0,,,,2009,Chingmuh,,,back:persa2019:EM2003928495
+CIX7f817de810,0,0,,,,1996,Guler,,,back:review:perry2003
+CIX8ffa1981ed,0,0,,,,1998,Naquin,,,back:persa2019:EM2003928495
+CIX90d35ca16c,0,0,,,,1995,Patel,,,back:review:perry2003; back:review:perry2008; back:review:tran2017
+CIX9238f6e98c,0,0,,,,2004,Hernandez-Palazon,,,back:persa2019:EM2003928495
+CIX95684c3459,0,0,,,,2022,Kim,,,back:makandar2026:EM2046443810
+CIX9ad3228902,0,0,,,,2004,Türkmen A,,,back:review:tran2017
+CIX9e727a6040,0,0,,,,2005,Booij,,,back:persa2019:EM2003928495
+CIXa34333b261,0,0,,,,2018,Harper,,,back:persa2019:EM2003928495
+CIXa744866b63,0,0,,,,2025,Mendez,,,back:makandar2026:EM2046443810
+CIXa89e55d634,0,0,,,,2014,Wallace,,,back:persa2019:EM2003928495
+CIXa8f53191b5,0,0,,,,2014,Luxen,,,back:persa2019:EM2003928495
+CIXb11b4ef32e,0,0,,,,2012,Ehrenfeld,,,back:persa2019:EM2003928495
+CIXb147f27a88,0,0,,,,1989,Lebowitz,,,back:review:perry2003
+CIXb445f66514,0,0,,,,2023,Patel,,,back:makandar2026:EM2046443810
+CIXbb477b479b,0,0,,,,1998,Giudice G,,,back:review:lysakowski2007
+CIXbbc943f10d,0,0,,,,2026,Radkowski,,,back:makandar2026:EM2046443810
+CIXbe813f3f51,0,0,,,,2014,Sabo,,,back:persa2019:EM2003928495
+CIXc0ef0a1d82,0,0,,,,2018,Mencke,,,back:persa2019:EM2003928495
+CIXc2565c16ea,0,0,,,,2022,Pietsch,,,back:makandar2026:EM2046443810
+CIXc47142df17,0,0,,,,2009,Claudius,,,back:persa2019:EM2003928495
+CIXc4d38891c4,0,0,,,,2022,Putowski,,,back:makandar2026:EM2046443810
+CIXc530037dca,0,0,,,,2026,Adil,,,back:makandar2026:EM2046443810
+CIXce52e5c9ff,0,0,,,,2022,Alshaya,,,back:makandar2026:EM2046443810
+CIXcef41a9138,0,0,,,,2017,Tran,,,back:persa2019:EM2003928495
+CIXd181b93ef9,0,0,,,,2011,Frederiksen,,,back:persa2019:EM2003928495
+CIXd366f70661,0,0,,,,2023,Meulendyks,,,back:makandar2026:EM2046443810
+CIXd38cff8c74,0,0,,,,2013,Salem,,,back:persa2019:EM2003928495
+CIXd5bc905970,0,0,,,,2023,Kelsey,,,back:makandar2026:EM2046443810
+CIXd6ff31dedb,0,0,,,,1998,Giudice,,,back:review:perry2003; back:review:perry2008
+CIXd84a6744a7,0,0,,,,1999,Turan G,,,back:review:lysakowski2007
+CIXd9942cc68c,0,0,,,,2024,Brunner,,,back:makandar2026:EM2046443810
+CIXde52a9998b,0,0,,,,1996,Guler,,,back:review:perry2008
+CIXe9194e24ee,0,0,,,,2002,Sparr,,,back:persa2019:EM2003928495
+CIXec26bb8b7c,0,0,,,,2002,Koroglu,,,back:review:perry2008
+CIXffa391bb98,0,0,,,,2025,Garcia,,,back:makandar2026:EM2046443810

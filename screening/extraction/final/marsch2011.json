@@ -1,0 +1,2143 @@
+{
+ "study": "marsch2011",
+ "stratum": "rct",
+ "fields": {
+  "airway/laryngoscope": {
+   "value": "Macintosh size 3 blade.",
+   "doc": "D1",
+   "page": 2,
+   "quote": "Intubations were performed using a Macintosh size 3 blade",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "Macintosh size 3 blade.",
+   "reader_b": "Macintosh size 3 blade"
+  },
+  "airway/operator_experience": {
+   "value": "Board certified in anaesthesia and board certified (or in the last year of training) in critical care; described as experienced operators",
+   "doc": "D1",
+   "page": 2,
+   "quote": "a physician with dual training in anaesthesia (board certified) and critical care (board certified or in the last year of training).",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Board certified in anaesthesia; board certified or in last year of critical care training.",
+   "reader_b": ""
+  },
+  "airway/operator_profession": {
+   "value": "Study physicians (dual-trained in anaesthesia and critical care) performed or supervised the intubations",
+   "doc": "D1",
+   "page": 2,
+   "quote": "Intubations were performed or supervised by a study physician, defined as a physician with dual training in anaesthesia (board certified) and critical care (board certified or in the last year of training).",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Physicians with dual training in anaesthesia and critical care performed or supervised intubations.",
+   "reader_b": "Study physician with dual training in anaesthesia and critical care"
+  },
+  "airway/opioid": {
+   "value": "Fentanyl 1 μg/kg intravenously at the beginning of the three-minute pre-oxygenation period",
+   "doc": "D1",
+   "page": 2,
+   "quote": "A total of 1 μg/kg intravenous fentanyl was administered at the beginning of the three-minute pre-oxygenation period.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Fentanyl 1 μg/kg intravenously at beginning of three-minute preoxygenation.",
+   "reader_b": "Fentanyl 1 microgram/kg intravenously at the beginning of the three-minute pre-oxygenation period"
+  },
+  "airway/other_cointerventions": {
+   "value": "Pre-intubation checklist (Additional file 1); head-of-bed position, cricoid pressure and management of difficulties at the study physician's discretion; cardiovascular optimisation with fluids and catecholamine infusion encouraged, time permitting; light sedation for NIV continued until induction; laryngoscopy started after fasciculations ceased or after 45 sec",
+   "doc": "D1",
+   "page": 2,
+   "quote": "the position of the head of the bed (horizontal or elevated), the application of cricoid pressure [11], and the management of difficulties and complications, if any, was at the discretion of the study physicians.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Preparation checklist; fluids and catecholamine infusion for cardiovascular optimization if time permitted; head-of-bed position and cricoid pressure at physician discretion; light sedation for NIV continued until induction.",
+   "reader_b": "Checklist of preparations for intubation; head-of-bed position, cricoid pressure and management of complications at discretion of study physician; encouraged cardiovascular optimisation with fluids/catecholamines; induction agent by MAP/catecholamines"
+  },
+  "airway/preoxygenation": {
+   "value": "Three minutes; patients on non-invasive ventilation continued NIV with 100% oxygen (NIV before intubation: succinylcholine 93/200, rocuronium 85/201, Table 3); all others bag-mask device with high-flow oxygen",
+   "doc": "D1",
+   "page": 2,
+   "quote": "In patients undergoing noninvasive ventilation, the protocol encouraged continued non-invasive ventilation with 100% oxygen as the means of pre-oxygenation. All other patients were preoxygenated using a bag-mask device with high flow oxygen.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Three minutes; ongoing NIV continued with 100% oxygen; otherwise bag-mask with high-flow oxygen. Prior NIV: succinylcholine 93/200; rocuronium 85/201.",
+   "reader_b": "Three-minute pre-oxygenation period with 100% oxygen; continued non-invasive ventilation if already on NIV, otherwise bag-mask device with high flow oxygen"
+  },
+  "airway/sugammadex": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "arms/rocuronium_0.6/age_iqr_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "arms/rocuronium_0.6/age_iqr_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "arms/rocuronium_0.6/age_mean": {
+   "value": 63.0,
+   "doc": "D1",
+   "page": 6,
+   "quote": "Age (years)\n60 ± 16\n63 ± 14\n59 ± 16",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "63",
+   "reader_b": "63"
+  },
+  "arms/rocuronium_0.6/age_median": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "arms/rocuronium_0.6/age_sd": {
+   "value": 14.0,
+   "doc": "D1",
+   "page": 6,
+   "quote": "Age (years)\n60 ± 16\n63 ± 14\n59 ± 16",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "14",
+   "reader_b": "14"
+  },
+  "arms/rocuronium_0.6/agent": {
+   "value": "rocuronium",
+   "doc": "D1",
+   "page": 1,
+   "quote": "Patients were randomized to receive 1 mg/kg succinylcholine or 0.6 mg/kg rocuronium for neuromuscular blockade.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "rocuronium",
+   "reader_b": "rocuronium"
+  },
+  "arms/rocuronium_0.6/dose": {
+   "value": "0.6 mg/kg intravenously",
+   "doc": "D1",
+   "page": 2,
+   "quote": "0.6 mg/kg rocuronium (Esmeron ®, Organon, Pfäffikon, Switzerland) or 1.0 mg/kg succinylcholine (Lystenon®, Nycomed, Opfikon, Switzerland) intravenously as neuromuscular blocking drug.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "0.6 mg/kg intravenously",
+   "reader_b": "0.6 mg/kg"
+  },
+  "arms/rocuronium_0.6/dose_mg_per_kg": {
+   "value": 0.6,
+   "doc": "D1",
+   "page": 1,
+   "quote": "Patients were randomized to receive 1 mg/kg succinylcholine or 0.6 mg/kg rocuronium for neuromuscular blockade.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "0.6",
+   "reader_b": "0.6"
+  },
+  "arms/rocuronium_0.6/haemodynamics": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "arms/rocuronium_0.6/indication": {
+   "value": "Respiratory failure 130 (65%); neurology 50 (25%); shock 21 (10%).",
+   "doc": "D1",
+   "page": 6,
+   "quote": "Respiratory failure\n134 (67%)\n130 (65%)\n91 (62%)\nNeurology\nShock\n42 (21%)\n24 (12%)\n50 (25%)\n21 (10%)\n41 (28%)\n15 (10%)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "Respiratory failure 130 (65%); neurology 50 (25%); shock 21 (10%).",
+   "reader_b": "Respiratory failure 130 (65%), neurology 50 (25%), shock 21 (10%)"
+  },
+  "arms/rocuronium_0.6/induction_agent": {
+   "value": "Propofol 1 mg/kg in 94 (47%); etomidate 0.2 mg/kg in 107 (53%) (etomidate if MAP < 80 mmHg and/or catecholamine infusion, propofol otherwise; doses from methods, p.2)",
+   "doc": "D1",
+   "page": 6,
+   "quote": "Propofol 101 (50%) 94 (47%) 47 (32%) Etomidate 99 (50%) 107 (53%) 67 (46%)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "Propofol 1 mg/kg: 94 patients (47%); etomidate 0.2 mg/kg: 107 patients (53%).",
+   "reader_b": "Propofol 1 mg/kg in 94 (47%); etomidate 0.2 mg/kg in 107 (53%)"
+  },
+  "arms/rocuronium_0.6/male_n": {
+   "value": 112,
+   "doc": "D1",
+   "page": 6,
+   "quote": "Sex (m:f)\nHeight (cm)\n114:86\n170 ± 8\n112:89\n170 ± 9\n94:54\n171 ± 10",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "112",
+   "reader_b": "112"
+  },
+  "arms/rocuronium_0.6/n_analysed_itt": {
+   "value": 201,
+   "doc": "D1",
+   "page": 4,
+   "quote": "Figure 1 Patients’ flow diagram reported in CONSORT style. RSI, rapid sequence induction (intubation).",
+   "where": "figure",
+   "source": "readers",
+   "reader_a": "201",
+   "reader_b": "201"
+  },
+  "arms/rocuronium_0.6/n_analysed_pp": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "arms/rocuronium_0.6/n_randomised": {
+   "value": 210,
+   "doc": "D1",
+   "page": 4,
+   "quote": "Figure 1 Patients’ flow diagram reported in CONSORT style. RSI, rapid sequence induction (intubation).",
+   "where": "figure",
+   "source": "readers",
+   "reader_a": "210",
+   "reader_b": "210"
+  },
+  "arms/rocuronium_0.6/severity": {
+   "value": "APACHE II 22 ± 7 (mean ± SD; 24 hours preceding intubation)",
+   "doc": "D1",
+   "page": 6,
+   "quote": "Apache II Score 21 ± 7 22 ± 7 21 ± 6",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "APACHE II mean 22, SD 7, based on 24 hours preceding intubation.",
+   "reader_b": "APACHE II 22 ± 7"
+  },
+  "arms/rocuronium_0.6/vasopressor_n": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "arms/succinylcholine_1/age_iqr_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "arms/succinylcholine_1/age_iqr_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "arms/succinylcholine_1/age_mean": {
+   "value": 60.0,
+   "doc": "D1",
+   "page": 6,
+   "quote": "Age (years)\n60 ± 16\n63 ± 14\n59 ± 16",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "60",
+   "reader_b": "60"
+  },
+  "arms/succinylcholine_1/age_median": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "arms/succinylcholine_1/age_sd": {
+   "value": 16.0,
+   "doc": "D1",
+   "page": 6,
+   "quote": "Age (years)\n60 ± 16\n63 ± 14\n59 ± 16",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "16",
+   "reader_b": "16"
+  },
+  "arms/succinylcholine_1/agent": {
+   "value": "succinylcholine",
+   "doc": "D1",
+   "page": 1,
+   "quote": "Patients were randomized to receive 1 mg/kg succinylcholine or 0.6 mg/kg rocuronium for neuromuscular blockade.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "succinylcholine",
+   "reader_b": "succinylcholine"
+  },
+  "arms/succinylcholine_1/dose": {
+   "value": "1.0 mg/kg intravenously",
+   "doc": "D1",
+   "page": 2,
+   "quote": "1.0 mg/kg succinylcholine (Lystenon®, Nycomed, Opfikon, Switzerland) intravenously as neuromuscular blocking drug.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "1 mg/kg intravenously",
+   "reader_b": "1.0 mg/kg"
+  },
+  "arms/succinylcholine_1/dose_mg_per_kg": {
+   "value": 1.0,
+   "doc": "D1",
+   "page": 1,
+   "quote": "Patients were randomized to receive 1 mg/kg succinylcholine or 0.6 mg/kg rocuronium for neuromuscular blockade.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "1",
+   "reader_b": "1"
+  },
+  "arms/succinylcholine_1/haemodynamics": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "arms/succinylcholine_1/indication": {
+   "value": "Respiratory failure 134 (67%); neurology 42 (21%); shock 24 (12%).",
+   "doc": "D1",
+   "page": 6,
+   "quote": "Respiratory failure\n134 (67%)\n130 (65%)\n91 (62%)\nNeurology\nShock\n42 (21%)\n24 (12%)\n50 (25%)\n21 (10%)\n41 (28%)\n15 (10%)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "Respiratory failure 134 (67%); neurology 42 (21%); shock 24 (12%).",
+   "reader_b": "Respiratory failure 134 (67%), neurology 42 (21%), shock 24 (12%)"
+  },
+  "arms/succinylcholine_1/induction_agent": {
+   "value": "Propofol 1 mg/kg in 101 (50%); etomidate 0.2 mg/kg in 99 (50%) (etomidate if MAP < 80 mmHg and/or catecholamine infusion, propofol otherwise; doses from methods, p.2)",
+   "doc": "D1",
+   "page": 6,
+   "quote": "Propofol 101 (50%) 94 (47%) 47 (32%) Etomidate 99 (50%) 107 (53%) 67 (46%)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "Propofol 1 mg/kg: 101 patients (50%); etomidate 0.2 mg/kg: 99 patients (50%).",
+   "reader_b": "Propofol 1 mg/kg in 101 (50%); etomidate 0.2 mg/kg in 99 (50%)"
+  },
+  "arms/succinylcholine_1/male_n": {
+   "value": 114,
+   "doc": "D1",
+   "page": 6,
+   "quote": "Sex (m:f)\nHeight (cm)\n114:86\n170 ± 8\n112:89\n170 ± 9\n94:54\n171 ± 10",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "114",
+   "reader_b": "114"
+  },
+  "arms/succinylcholine_1/n_analysed_itt": {
+   "value": 200,
+   "doc": "D1",
+   "page": 4,
+   "quote": "Figure 1 Patients’ flow diagram reported in CONSORT style. RSI, rapid sequence induction (intubation).",
+   "where": "figure",
+   "source": "readers",
+   "reader_a": "200",
+   "reader_b": "200"
+  },
+  "arms/succinylcholine_1/n_analysed_pp": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "arms/succinylcholine_1/n_randomised": {
+   "value": 210,
+   "doc": "D1",
+   "page": 4,
+   "quote": "Figure 1 Patients’ flow diagram reported in CONSORT style. RSI, rapid sequence induction (intubation).",
+   "where": "figure",
+   "source": "readers",
+   "reader_a": "210",
+   "reader_b": "210"
+  },
+  "arms/succinylcholine_1/severity": {
+   "value": "APACHE II 21 ± 7 (mean ± SD; 24 hours preceding intubation)",
+   "doc": "D1",
+   "page": 6,
+   "quote": "Apache II Score 21 ± 7 22 ± 7 21 ± 6",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "APACHE II mean 21, SD 7, based on 24 hours preceding intubation.",
+   "reader_b": "APACHE II 21 ± 7"
+  },
+  "arms/succinylcholine_1/vasopressor_n": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "cluster/agent_use_by_condition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "cluster/icc": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "cluster/model": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "cluster/n_clusters": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "cluster/n_periods": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "cluster/time_adjusted": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "other_measures/icu_free_days": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "other_measures/intubating_conditions": {
+   "value": "Numerical score (3-9), mean ± SD: succinylcholine 8.3 ± 0.8 vs rocuronium 8.2 ± 0.9 (P = 0.7); sub-scores laryngoscopy 2.75 ± 0.45 vs 2.75 ± 0.46, vocal cords 2.61 ± 0.52 vs 2.67 ± 0.56, response to intubation 2.97 ± 0.20 vs 2.86 ± 0.36 (P = 0.001); excellent/good/poor shown only in Figure 4 (no significant difference)",
+   "doc": "D1",
+   "page": 5,
+   "quote": "The overall numerical score for intubation conditions (succinylcholine 8.3 ± 0.8; rocuronium 8.2 ± 0.9; P = 0.7) did not differ between the groups.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Overall numerical score (3–9), mean ± SD: succinylcholine_1 8.3 ± 0.8; rocuronium_0.6 8.2 ± 0.9; P=0.7. Qualitative excellent/good/poor conditions shown graphically.",
+   "reader_b": "Numerical score 8.3 ± 0.8 (succinylcholine) versus 8.2 ± 0.9 (rocuronium), P = 0.7; qualitative categories excellent/good/poor shown in Figure 4"
+  },
+  "other_measures/length_of_stay": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "other_measures/number_of_attempts": {
+   "value": "More than one attempt (failed first attempt): succinylcholine 32/200 vs rocuronium 36/201 (P = 0.4 in results; abstract gives P = 1.0); all 401: first attempt 333, second 57, third 9, fourth 2 (not by arm)",
+   "doc": "D1",
+   "page": 4,
+   "quote": "More than one intubation attempt was required in 32/ 200 patients under succinylcholine and in 36/201 patients under rocuronium (P = 0.4; Table 3).",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "More than one attempt: succinylcholine_1 32/200; rocuronium_0.6 36/201; P=0.4. Across both arms: first 333, second 57, third 9, fourth 2.",
+   "reader_b": "More than one intubation attempt in 32/200 (succinylcholine) and 36/201 (rocuronium); 333 of 401 (83%) completed on first attempt"
+  },
+  "other_measures/time_to_intubation": {
+   "value": "Duration of intubation sequence (induction-agent injection to first end-tidal CO2), mean ± SD: succinylcholine 81 ± 38 sec vs rocuronium 95 ± 48 sec (P = 0.002); not intubated within 90 sec: 50/200 vs 67/201 (P = 0.048)",
+   "doc": "D1",
+   "page": 4,
+   "quote": "the duration of the intubation sequence which was significantly shorter (P = 0.002) in the succinylcholine group (81 ± 38 sec) than in the rocuronium group (95 ± 48 sec).",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Induction-agent injection to first end-tidal CO2, mean ± SD: succinylcholine_1 81 ± 38 seconds; rocuronium_0.6 95 ± 48 seconds; P=0.002.",
+   "reader_b": "Duration of intubation sequence 81 ± 38 sec (succinylcholine) versus 95 ± 48 sec (rocuronium), P = 0.002"
+  },
+  "other_measures/ventilator_free_days": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "study/countries": {
+   "value": "Switzerland",
+   "doc": "D1",
+   "page": 1,
+   "quote": "Basel 4031, Switzerland",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "Switzerland",
+   "reader_b": "Switzerland"
+  },
+  "study/design": {
+   "value": "individual",
+   "doc": "D1",
+   "page": 2,
+   "quote": "Using sealed envelopes, patients were randomly allocated by the study physician",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "individual",
+   "reader_b": "individual"
+  },
+  "study/exclusion_criteria": {
+   "value": "Contraindications to succinylcholine (hyperkalaemia, neuromuscular disease, muscle denervation, tetraplegia, long-term immobilisation, extensive muscle trauma, burns, family history of malignant hyperthermia); allergy to rocuronium; pregnancy; known or anticipated difficult intubation warranting awake fibreoptic intubation; no qualified study physician available to intubate",
+   "doc": "D1",
+   "page": 2,
+   "quote": "contraindications against succinylcholine (that is, hyperkalemia, neuromuscular diseases, denervation of muscles, tetraplegia, long-term immobilization, extensive muscle trauma, burns, familial history of malignant hyperthermia), allergy to rocuronium, pregnancy, known or anticipated difficult intubation warranting awake fiberoptic intubation,",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Contraindications to succinylcholine; allergy to rocuronium; pregnancy; known or anticipated difficult intubation warranting awake fiberoptic intubation; absence of a qualified study physician.",
+   "reader_b": "Contraindications against succinylcholine, allergy to rocuronium, pregnancy, known or anticipated difficult intubation warranting awake fiberoptic intubation, absence of a qualified study physician"
+  },
+  "study/inclusion_criteria": {
+   "value": "Adults (age ≥ 18 years) in the medical and surgical ICUs requiring emergent endotracheal intubation with RSI, as decided by the staff physician in charge; each patient included only once",
+   "doc": "D1",
+   "page": 2,
+   "quote": "All adult (age ≥ 18 years) patients requiring emergent endotracheal intubation with a RSI were eligible. The indication for intubation was made by the staff physician in charge of the patient’s care.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Adults aged ≥18 years requiring emergent endotracheal intubation with RSI; inclusion only once.",
+   "reader_b": "All adult (age >= 18 years) patients requiring emergent endotracheal intubation with a rapid sequence induction; indication made by the staff physician in charge"
+  },
+  "study/recruitment_end": {
+   "value": "2010-06",
+   "doc": "D1",
+   "page": 3,
+   "quote": "The study started in August 2006 and ended with the inclusion of the 420 th patient in June 2010.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "2010-06",
+   "reader_b": "2010-06"
+  },
+  "study/recruitment_start": {
+   "value": "2006-08",
+   "doc": "D1",
+   "page": 3,
+   "quote": "The study started in August 2006 and ended with the inclusion of the 420 th patient in June 2010.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "2006-08",
+   "reader_b": "2006-08"
+  },
+  "study/registration_ids": {
+   "value": "NCT00355368",
+   "doc": "D1",
+   "page": 1,
+   "quote": "Trial Registration: ClinicalTrials.gov, number NCT00355368.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "NCT00355368",
+   "reader_b": "NCT00355368"
+  },
+  "study/setting": {
+   "value": [
+    "icu"
+   ],
+   "doc": "D1",
+   "page": 2,
+   "quote": "The trial took place in the medical and surgical ICUs of the University Hospital of Basel, a tertiary care center.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "icu",
+   "reader_b": "icu"
+  },
+  "study/sites": {
+   "value": 1,
+   "doc": "D1",
+   "page": 2,
+   "quote": "The trial took place in the medical and surgical ICUs of the University Hospital of Basel, a tertiary care center.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "1",
+   "reader_b": "1"
+  },
+  "outcomes/anaphylaxis/definition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/effect/adjusted_for": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/effect/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/effect/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/effect/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/effect/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/effect/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/status": {
+   "value": "not_reported",
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "not_reported",
+   "reader_b": "not_reported"
+  },
+  "outcomes/anaphylaxis/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/any_hypoxaemia/definition": {
+   "value": "Oxygen desaturation: a decrease in oxygen saturation of ≥5%, assessed by continuous pulse oximetry (primary outcome)",
+   "doc": "D1",
+   "page": 3,
+   "quote": "The primary outcome was the incidence of oxygen desaturations defined as a decrease in oxygen saturation ≥\n5%, assessed by continuous pulse oxymetry",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Decrease in oxygen saturation ≥5%, assessed by continuous pulse oximetry",
+   "reader_b": "oxygen desaturation: a decrease in oxygen saturation >= 5%, assessed by continuous pulse oxymetry"
+  },
+  "outcomes/any_hypoxaemia/definition_type": {
+   "value": "relative",
+   "doc": "D1",
+   "page": 1,
+   "quote": "a decrease in oxygen saturation ≥ 5%",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "relative",
+   "reader_b": "relative"
+  },
+  "outcomes/any_hypoxaemia/effect/adjusted_for": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/any_hypoxaemia/effect/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/any_hypoxaemia/effect/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/any_hypoxaemia/effect/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/any_hypoxaemia/effect/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/any_hypoxaemia/effect/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/any_hypoxaemia/itt/rocuronium_0.6/events": {
+   "value": 66,
+   "doc": "D1",
+   "page": 1,
+   "quote": "(succinylcholine 73/196; rocuronium 66/195; P = 0.67)",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "66",
+   "reader_b": "66"
+  },
+  "outcomes/any_hypoxaemia/itt/rocuronium_0.6/total": {
+   "value": 195,
+   "doc": "D1",
+   "page": 1,
+   "quote": "(succinylcholine 73/196; rocuronium 66/195; P = 0.67)",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "195",
+   "reader_b": "195"
+  },
+  "outcomes/any_hypoxaemia/itt/succinylcholine_1/events": {
+   "value": 73,
+   "doc": "D1",
+   "page": 1,
+   "quote": "(succinylcholine 73/196; rocuronium 66/195; P = 0.67)",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "73",
+   "reader_b": "73"
+  },
+  "outcomes/any_hypoxaemia/itt/succinylcholine_1/total": {
+   "value": 196,
+   "doc": "D1",
+   "page": 1,
+   "quote": "(succinylcholine 73/196; rocuronium 66/195; P = 0.67)",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "196",
+   "reader_b": "196"
+  },
+  "outcomes/any_hypoxaemia/status": {
+   "value": "reported",
+   "doc": "D1",
+   "page": 1,
+   "quote": "(succinylcholine 73/196; rocuronium 66/195; P = 0.67)",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "reported",
+   "reader_b": "reported"
+  },
+  "outcomes/any_hypoxaemia/time_window": {
+   "value": "At any time between the start of the induction sequence and two minutes after completion of the intubation",
+   "doc": "D1",
+   "page": 3,
+   "quote": "at any time\nbetween the start of the induction sequence and two\nminutes after the completion of the intubation",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Start of induction sequence to two minutes after completion of intubation",
+   "reader_b": "at any time between the start of the induction sequence and two minutes after the completion of the intubation"
+  },
+  "outcomes/aspiration/definition": {
+   "value": "Blood, gastric content or foreign body visible below the vocal cords during laryngoscopy",
+   "doc": "D1",
+   "page": 7,
+   "quote": "Blood, gastric content, or foreign body visible below the vocal cords during\nlaryngoscopy",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "Blood, gastric content or foreign body visible below the vocal cords during laryngoscopy",
+   "reader_b": "blood, gastric content, or foreign body visible below the vocal cords during laryngoscopy"
+  },
+  "outcomes/aspiration/effect/adjusted_for": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/aspiration/effect/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/aspiration/effect/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/aspiration/effect/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/aspiration/effect/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/aspiration/effect/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/aspiration/itt/rocuronium_0.6/events": {
+   "value": 3,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Aspiration†\n\n4 (2%)\n\n3 (1.5%)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "3",
+   "reader_b": "3"
+  },
+  "outcomes/aspiration/itt/rocuronium_0.6/total": {
+   "value": 201,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Rocuronium\n(n = 201)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "201",
+   "reader_b": "201"
+  },
+  "outcomes/aspiration/itt/succinylcholine_1/events": {
+   "value": 4,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Aspiration†\n\n4 (2%)\n\n3 (1.5%)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "4",
+   "reader_b": "4"
+  },
+  "outcomes/aspiration/itt/succinylcholine_1/total": {
+   "value": 200,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Succinylcholine\n(n = 200)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "200",
+   "reader_b": "200"
+  },
+  "outcomes/aspiration/status": {
+   "value": "reported",
+   "doc": "D1",
+   "page": 7,
+   "quote": "Aspiration†\n\n4 (2%)\n\n3 (1.5%)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "reported",
+   "reader_b": "reported"
+  },
+  "outcomes/aspiration/time_window": {
+   "value": "During laryngoscopy",
+   "doc": "D1",
+   "page": 7,
+   "quote": "Blood, gastric content, or foreign body visible below the vocal cords during\nlaryngoscopy",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "During laryngoscopy",
+   "reader_b": "during laryngoscopy"
+  },
+  "outcomes/awareness/definition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/effect/adjusted_for": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/effect/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/effect/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/effect/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/effect/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/effect/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/status": {
+   "value": "not_reported",
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "not_reported",
+   "reader_b": "not_reported"
+  },
+  "outcomes/awareness/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/definition": {
+   "value": "Ventricular fibrillation, reported as a cardiac-arrest rhythm in Table 4; bradycardia and other arrhythmias not reported (pulseless electrical activity and asystole, the other arrest rhythms, are not arrhythmias counted here)",
+   "doc": "D1",
+   "page": 7,
+   "quote": "Ventricular fibrillation\n\n2 (1%)\n\n1 (0.5%)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "Ventricular fibrillation",
+   "reader_b": "arrhythmias reported as arrest rhythms: ventricular fibrillation, pulseless electrical activity, asystole"
+  },
+  "outcomes/bradycardia_arrhythmia/effect/adjusted_for": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/effect/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/effect/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/effect/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/effect/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/effect/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/itt/rocuronium_0.6/events": {
+   "value": 1,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Ventricular fibrillation\n\n2 (1%)\n\n1 (0.5%)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "1",
+   "reader_b": "4"
+  },
+  "outcomes/bradycardia_arrhythmia/itt/rocuronium_0.6/total": {
+   "value": 201,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Rocuronium\n(n = 201)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "201",
+   "reader_b": "201"
+  },
+  "outcomes/bradycardia_arrhythmia/itt/succinylcholine_1/events": {
+   "value": 2,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Ventricular fibrillation\n\n2 (1%)\n\n1 (0.5%)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "2",
+   "reader_b": "6"
+  },
+  "outcomes/bradycardia_arrhythmia/itt/succinylcholine_1/total": {
+   "value": 200,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Succinylcholine\n(n = 200)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "200",
+   "reader_b": "200"
+  },
+  "outcomes/bradycardia_arrhythmia/status": {
+   "value": "reported",
+   "doc": "D1",
+   "page": 7,
+   "quote": "Ventricular fibrillation\n\n2 (1%)\n\n1 (0.5%)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "reported",
+   "reader_b": "reported"
+  },
+  "outcomes/bradycardia_arrhythmia/time_window": {
+   "value": "From the start of the induction sequence to five minutes after completion of the intubation (the window the methods give for haemodynamic consequences of intubation, which the results report in Table 4)",
+   "doc": "D1",
+   "page": 3,
+   "quote": "haemodynamic consequences of intubation between the start of the induction\nsequence and five minutes after the completion of the\nintubation.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Start of induction sequence to five minutes after completion of intubation",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/definition": {
+   "value": "Cardiac arrest as a complication of the emergent intubation (Table 4), by rhythm: ventricular fibrillation, pulseless electrical activity or asystole; no further definition given",
+   "doc": "D1",
+   "page": 7,
+   "quote": "Cardiac arrest\n\n84 (42%)\n6 (3%)\n\n90 (45%)\n4 (2%)\n\nVentricular fibrillation\n\n2 (1%)\n\n1 (0.5%)\n\nPulsless electrical activity\n\n4 (2%)\n\n3 (1.5%)\n\nAsystole",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "Cardiac arrest; ventricular fibrillation, pulseless electrical activity or asystole",
+   "reader_b": "cardiac arrest complicating emergent intubation (listed among complications of emergent intubations)"
+  },
+  "outcomes/cardiac_arrest/effect/adjusted_for": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/effect/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/effect/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/effect/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/effect/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/effect/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/itt/rocuronium_0.6/events": {
+   "value": 4,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Cardiac arrest\n\n84 (42%)\n6 (3%)\n\n90 (45%)\n4 (2%)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "4",
+   "reader_b": "4"
+  },
+  "outcomes/cardiac_arrest/itt/rocuronium_0.6/total": {
+   "value": 201,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Rocuronium\n(n = 201)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "201",
+   "reader_b": "201"
+  },
+  "outcomes/cardiac_arrest/itt/succinylcholine_1/events": {
+   "value": 6,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Cardiac arrest\n\n84 (42%)\n6 (3%)\n\n90 (45%)\n4 (2%)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "6",
+   "reader_b": "6"
+  },
+  "outcomes/cardiac_arrest/itt/succinylcholine_1/total": {
+   "value": 200,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Succinylcholine\n(n = 200)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "200",
+   "reader_b": "200"
+  },
+  "outcomes/cardiac_arrest/status": {
+   "value": "reported",
+   "doc": "D1",
+   "page": 7,
+   "quote": "Cardiac arrest\n\n84 (42%)\n6 (3%)\n\n90 (45%)\n4 (2%)",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "reported",
+   "reader_b": "reported"
+  },
+  "outcomes/cardiac_arrest/time_window": {
+   "value": "From the start of the induction sequence to five minutes after completion of the intubation (the window the methods give for haemodynamic consequences of intubation, which the results report in Table 4)",
+   "doc": "D1",
+   "page": 3,
+   "quote": "haemodynamic consequences of intubation between the start of the induction\nsequence and five minutes after the completion of the\nintubation.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Start of induction sequence to five minutes after completion of intubation",
+   "reader_b": ""
+  },
+  "outcomes/failed_intubation_rescue/definition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/failed_intubation_rescue/effect/adjusted_for": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/failed_intubation_rescue/effect/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/failed_intubation_rescue/effect/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/failed_intubation_rescue/effect/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/failed_intubation_rescue/effect/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/failed_intubation_rescue/effect/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/failed_intubation_rescue/status": {
+   "value": "not_reported",
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "not_reported",
+   "reader_b": "not_reported"
+  },
+  "outcomes/failed_intubation_rescue/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/first_attempt_success/definition": {
+   "value": "Intubation accomplished at the first attempt; a failed first intubation attempt is reported as more than one intubation attempt required (D1; the registration's definition, which also counts an attempt not completed within 90 sec, does not match D1's counts)",
+   "doc": "D1",
+   "page": 4,
+   "quote": "More than one intubation attempt was required in 32/\n200 patients under succinylcholine and in 36/201\npatients under rocuronium",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Intubation accomplished on the first attempt",
+   "reader_b": "failed first intubation attempt, defined as either uncompleted intubation attempt within 90 sec or starting a second intubation attempt"
+  },
+  "outcomes/first_attempt_success/effect/adjusted_for": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/first_attempt_success/effect/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/first_attempt_success/effect/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/first_attempt_success/effect/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/first_attempt_success/effect/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/first_attempt_success/effect/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/first_attempt_success/itt/rocuronium_0.6/events": {
+   "value": 165,
+   "doc": "D1",
+   "page": 4,
+   "quote": "More than one intubation attempt was required in 32/\n200 patients under succinylcholine and in 36/201\npatients under rocuronium",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "165",
+   "reader_b": "165"
+  },
+  "outcomes/first_attempt_success/itt/rocuronium_0.6/total": {
+   "value": 201,
+   "doc": "D1",
+   "page": 4,
+   "quote": "More than one intubation attempt was required in 32/\n200 patients under succinylcholine and in 36/201\npatients under rocuronium",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "201",
+   "reader_b": "201"
+  },
+  "outcomes/first_attempt_success/itt/succinylcholine_1/events": {
+   "value": 168,
+   "doc": "D1",
+   "page": 4,
+   "quote": "More than one intubation attempt was required in 32/\n200 patients under succinylcholine and in 36/201\npatients under rocuronium",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "168",
+   "reader_b": "168"
+  },
+  "outcomes/first_attempt_success/itt/succinylcholine_1/total": {
+   "value": 200,
+   "doc": "D1",
+   "page": 4,
+   "quote": "More than one intubation attempt was required in 32/\n200 patients under succinylcholine and in 36/201\npatients under rocuronium",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "200",
+   "reader_b": "200"
+  },
+  "outcomes/first_attempt_success/status": {
+   "value": "reported",
+   "doc": "D1",
+   "page": 4,
+   "quote": "More than one intubation attempt was required in 32/\n200 patients under succinylcholine and in 36/201\npatients under rocuronium",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "reported",
+   "reader_b": "reported"
+  },
+  "outcomes/first_attempt_success/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "adjudicator",
+   "reader_a": "During emergent intubation",
+   "reader_b": "within the first 90 sec following the start of induction"
+  },
+  "outcomes/hyperkalaemia/definition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/effect/adjusted_for": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/effect/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/effect/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/effect/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/effect/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/effect/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/status": {
+   "value": "not_reported",
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "not_reported",
+   "reader_b": "not_reported"
+  },
+  "outcomes/hyperkalaemia/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hypotension/definition": {
+   "value": "Need of a vasopressor after intubation: an intravenous bolus of a vasopressor or an increase in the infusion rate of a running catecholamine infusion (no blood-pressure threshold)",
+   "doc": "D1",
+   "page": 7,
+   "quote": "Need of vasopressor was defined as an intravenous bolus of a vasopressor\nor an increase in infusion rate of a running catecholamine infusion.",
+   "where": "table",
+   "source": "adjudicator",
+   "reader_a": "Need for vasopressor: intravenous bolus or increase in ongoing catecholamine infusion rate",
+   "reader_b": "need of a vasopressor after intubation: an intravenous bolus of a vasopressor or an increase in infusion rate of a running catecholamine infusion (haemodynamic consequences of intubation)"
+  },
+  "outcomes/hypotension/effect/adjusted_for": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hypotension/effect/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hypotension/effect/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hypotension/effect/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hypotension/effect/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hypotension/effect/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hypotension/itt/rocuronium_0.6/events": {
+   "value": 90,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Need of a vasopressor after intubation¶\nCardiac arrest\n\n84 (42%)\n6 (3%)\n\n90 (45%)\n4 (2%)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "90",
+   "reader_b": "90"
+  },
+  "outcomes/hypotension/itt/rocuronium_0.6/total": {
+   "value": 201,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Rocuronium\n(n = 201)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "201",
+   "reader_b": "201"
+  },
+  "outcomes/hypotension/itt/succinylcholine_1/events": {
+   "value": 84,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Need of a vasopressor after intubation¶\nCardiac arrest\n\n84 (42%)\n6 (3%)\n\n90 (45%)\n4 (2%)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "84",
+   "reader_b": "84"
+  },
+  "outcomes/hypotension/itt/succinylcholine_1/total": {
+   "value": 200,
+   "doc": "D1",
+   "page": 7,
+   "quote": "Succinylcholine\n(n = 200)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "200",
+   "reader_b": "200"
+  },
+  "outcomes/hypotension/status": {
+   "value": "reported",
+   "doc": "D1",
+   "page": 7,
+   "quote": "Need of a vasopressor after intubation¶\nCardiac arrest\n\n84 (42%)\n6 (3%)\n\n90 (45%)\n4 (2%)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "reported",
+   "reader_b": "reported"
+  },
+  "outcomes/hypotension/time_window": {
+   "value": "From the start of the induction sequence to five minutes after completion of the intubation (haemodynamic consequences of intubation)",
+   "doc": "D1",
+   "page": 3,
+   "quote": "haemodynamic consequences of intubation between the start of the induction\nsequence and five minutes after the completion of the\nintubation.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Start of induction sequence to five minutes after completion of intubation",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/definition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/effect/adjusted_for": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/effect/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/effect/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/effect/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/effect/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/effect/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/status": {
+   "value": "not_reported",
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "not_reported",
+   "reader_b": "not_reported"
+  },
+  "outcomes/malignant_hyperthermia/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/mortality/definition": {
+   "value": "28-day mortality",
+   "doc": "D1",
+   "page": 6,
+   "quote": "28-day mortality",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "28-day mortality",
+   "reader_b": "28-day mortality"
+  },
+  "outcomes/mortality/effect/adjusted_for": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/mortality/effect/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/mortality/effect/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/mortality/effect/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/mortality/effect/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/mortality/effect/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/mortality/itt/rocuronium_0.6/events": {
+   "value": 82,
+   "doc": "D1",
+   "page": 6,
+   "quote": "28-day mortality\n\n73 (37%)\n\n82 (41%)\n\n53 (36%)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "82",
+   "reader_b": "82"
+  },
+  "outcomes/mortality/itt/rocuronium_0.6/total": {
+   "value": 201,
+   "doc": "D1",
+   "page": 6,
+   "quote": "Rocuronium\n(N = 201)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "201",
+   "reader_b": "201"
+  },
+  "outcomes/mortality/itt/succinylcholine_1/events": {
+   "value": 73,
+   "doc": "D1",
+   "page": 6,
+   "quote": "28-day mortality\n\n73 (37%)\n\n82 (41%)\n\n53 (36%)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "73",
+   "reader_b": "73"
+  },
+  "outcomes/mortality/itt/succinylcholine_1/total": {
+   "value": 200,
+   "doc": "D1",
+   "page": 6,
+   "quote": "Succinylcholine\n(N = 200)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "200",
+   "reader_b": "200"
+  },
+  "outcomes/mortality/status": {
+   "value": "reported",
+   "doc": "D1",
+   "page": 6,
+   "quote": "28-day mortality\n\n73 (37%)\n\n82 (41%)\n\n53 (36%)",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "reported",
+   "reader_b": "reported"
+  },
+  "outcomes/mortality/time_window": {
+   "value": "28 days",
+   "doc": "D1",
+   "page": 6,
+   "quote": "28-day mortality",
+   "where": "table",
+   "source": "readers",
+   "reader_a": "28 days",
+   "reader_b": "28 days"
+  },
+  "outcomes/severe_hypoxaemia/definition": {
+   "value": "Severe oxygen desaturation: a decrease in oxygen saturation of ≥5% leading to a saturation value of ≤80% (SpO2 threshold 80%)",
+   "doc": "D1",
+   "page": 3,
+   "quote": "A severe\noxygen desaturation was defined as a decrease in oxygen\nsaturation of ≥ 5% leading to a saturation value of ≤\n80%.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Decrease in oxygen saturation ≥5% leading to SpO2 ≤80%",
+   "reader_b": "severe oxygen desaturation: a decrease in oxygen saturation of >= 5% leading to a saturation value of <= 80%"
+  },
+  "outcomes/severe_hypoxaemia/effect/adjusted_for": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/severe_hypoxaemia/effect/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/severe_hypoxaemia/effect/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/severe_hypoxaemia/effect/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/severe_hypoxaemia/effect/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/severe_hypoxaemia/effect/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/severe_hypoxaemia/itt/rocuronium_0.6/events": {
+   "value": 20,
+   "doc": "D1",
+   "page": 1,
+   "quote": "severe oxygen desaturations (succinylcholine 20/196; rocuronium\n20/195; P = 1.0)",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "20",
+   "reader_b": "20"
+  },
+  "outcomes/severe_hypoxaemia/itt/rocuronium_0.6/total": {
+   "value": 195,
+   "doc": "D1",
+   "page": 1,
+   "quote": "severe oxygen desaturations (succinylcholine 20/196; rocuronium\n20/195; P = 1.0)",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "195",
+   "reader_b": "195"
+  },
+  "outcomes/severe_hypoxaemia/itt/succinylcholine_1/events": {
+   "value": 20,
+   "doc": "D1",
+   "page": 1,
+   "quote": "severe oxygen desaturations (succinylcholine 20/196; rocuronium\n20/195; P = 1.0)",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "20",
+   "reader_b": "20"
+  },
+  "outcomes/severe_hypoxaemia/itt/succinylcholine_1/total": {
+   "value": 196,
+   "doc": "D1",
+   "page": 1,
+   "quote": "severe oxygen desaturations (succinylcholine 20/196; rocuronium\n20/195; P = 1.0)",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "196",
+   "reader_b": "196"
+  },
+  "outcomes/severe_hypoxaemia/status": {
+   "value": "reported",
+   "doc": "D1",
+   "page": 1,
+   "quote": "severe oxygen desaturations (succinylcholine 20/196; rocuronium\n20/195; P = 1.0)",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "reported",
+   "reader_b": "reported"
+  },
+  "outcomes/severe_hypoxaemia/time_window": {
+   "value": "At any time between the start of the induction sequence and two minutes after completion of the intubation (as for the primary desaturation outcome)",
+   "doc": "D1",
+   "page": 3,
+   "quote": "at any time\nbetween the start of the induction sequence and two\nminutes after the completion of the intubation",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Start of induction sequence to two minutes after completion of intubation",
+   "reader_b": "at any time between the start of the induction sequence and two minutes after the completion of the intubation"
+  }
+ },
+ "pending": [],
+ "notes": {
+  "sol characteristics": "D1 is used where it differs from D2: recruitment ended June 2010 (D2 completion July 2010); baseline male counts are 114/112 in D1 versus 119/117 in D2; analysed rocuronium total is 201 in D1 versus outcome denominators of 200 in D2. The closest available analysis totals are entered under n_analysed_itt: 200/201 after exclusions for duplicate inclusions and nonreceipt before RSI; no separate per-protocol analysis is reported. Primary oxygen-desaturation measurements were available in only 196/195 patients. Induction doses are reported in D1 page 2: etomidate 0.2 mg/kg for MAP <80 mmHg and/or catecholamine infusion, otherwise propofol 1 mg/kg; counts are from Table 3. Prior NIV counts are from D1 page 6. Sugammadex is discussed as an antagonist, but its availability or use in this trial is not reported.",
+  "deepseek characteristics": "n_analysed_itt are the numbers analysed in the main report (succinylcholine 200, rocuronium 201; 8 and 7 patients excluded from analysis for dual inclusions). The registry (D2) lists completed milestones as 200 and 201 but uses denominator 200 for both arms in its outcome tables. Male counts are from Table 3, which is based on the 200/201 analysed patients; the registry reports 119 male/91 female for succinylcholine and 117 male/93 female for rocuronium on the 210 randomised. Baseline haemodynamics and pre-intubation vasopressor use are not reported; the report gives need of a vasopressor AFTER intubation (84/200 (42%) versus 90/201 (45%)) and 28-day mortality (73 (37%) versus 82 (41%)), neither of which is a requested field.",
+  "sol outcomes": "{\"value\": \"Counts under itt are the closest available analysis, not all 420 randomised patients: D1 excludes four patients not receiving allocated drugs and 15 duplicate inclusions, leaving 200 succinylcholine and 201 rocuronium patients. First-attempt successes were calculated as 200−32=168 and 201−36=165. Hypoxaemia denominators exclude four succinylcholine and six rocuronium patients without measurable pulse oximetry because of severe shock. D1 takes precedence over D2: D2 reports outcome denominators of 200 in both arms, labels desaturation >5% rather than ≥5%, and defines failed first attempts to include failure to complete within 90 seconds; D1 separately reports repeated attempts and intubation not completed within 90 seconds. D2 also describes desaturation below 90% and/or a decrease ≥5%; no separate below-90% result is supplied. Mortality is also reported periprocedurally, with no deaths in either analysed arm. Hypotension is represented by the reported need for vasopressor, without a blood-pressure threshold. Arrhythmia counts are specifically ventricular fibrillation, a cardiac-arrest subtype; bradycardia and an overall arrhythmia composite are not reported. Pre-RSI arrests among patients not receiving allocated drugs were two with succinylcholine and one with rocuronium in D1; D2 lists two in each arm. These are not added to the reported peri-intubation arrest outcome. D2's generic zero adverse-event totals are not treated as outcome-specific zero counts.\", \"doc\": \"D1\", \"page\": 4, \"quote\": \"More than one intubation attempt was required in 32/\\n200 patients under succinylcholine and in 36/201\\npatients under rocuronium\", \"where\": \"text\"}",
+  "deepseek outcomes": "Arms: succinylcholine 1 mg/kg (succinylcholine_1), rocuronium 0.6 mg/kg (rocuronium_0.6); 210 randomised per arm (D2 registration; D1 Figure 1). ITT totals used are the analysed populations reported (200 succinylcholine, 201 rocuronium; 8 and 7 dual inclusions excluded to registry); the report gives no separate per-protocol results, so per_protocol is null everywhere. first_attempt_success: the trial reports failed first intubation attempts (succinylcholine 32/200, rocuronium 36/201; 168 and 165 successes computed as total minus failures); the abstract of D1 gives P = 1.0 for this comparison while the Results text gives P = 0.4, and overall 333/401 (83%) intubations succeeded at the first attempt. any_hypoxaemia/severe_hypoxaemia denominators are 196 and 195 because pulse oximetry could not measure SpO2 in 4 succinylcholine and 6 rocuronium patients (severe shock). The registration (D2) defines desaturations as 'saturation below 90% and/or any decrease in saturation of 5% or more'; the article's primary definition (decrease >= 5%) is used as the hypoxaemia outcome, and the same primary outcome is given under any_hypoxaemia; severe (<= 80%) is given under severe_hypoxaemia. mortality: 28-day mortality; no periprocedural death occurred (D1 page 3) and Table 4 lists Death 0 and 0; registry 28-day mortality 53/147 (36%). cardiac_arrest: Table 4 counts (6 and 4) are cardiac arrests complicating intubation; in addition, 2 succinylcholine-allocated and 1 rocuronium-allocated patients had cardiac arrest prior to RSI and did not receive the study drug (D1 Figure 1); the registration lists these as drop withdrawals (2 and 2, the second rocuronium patient for apnoea). bradycardia_arrhythmia: the trial reports no bradycardia; the arrhythmia counts given are the arrest rhythms listed under cardiac arrest (ventricular fibrillation 2 vs 1, pulseless electrical activity 4 vs 3, asystole 0 vs 0), summed here. hypotension: the trial reports no explicit hypotension rate; the closest reported outcome is 'need of a vasopressor after intubation' (haemodynamic consequences of intubation; the registration outcome 'Haemodynamic Sequelae of Intubation' is NOT_POSTED, results in D1 Table 4). effect: no adjusted effect estimates are reported for any outcome (all comparisons given as P values only)."
+ },
+ "dropped": {},
+ "arm_renames": {},
+ "prompt_version": "ex-v2",
+ "run": "screening/runs/ex-v2",
+ "readers": [
+  "sol",
+  "deepseek"
+ ]
+}

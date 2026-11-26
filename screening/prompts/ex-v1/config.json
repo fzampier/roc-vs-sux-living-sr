@@ -1,0 +1,15 @@
+{
+  "version": "ex-v1",
+  "readers": {
+    "sol": {"provider": "openai", "model": "gpt-6.1-sol", "params": {"response_format": {"type": "json_object"}},
+            "max_tokens_param": "max_completion_tokens", "max_tokens": 16000, "retry_max_tokens": 32000},
+    "deepseek": {"provider": "deepseek", "model": "deepseek-flash",
+                 "params": {"temperature": 0, "response_format": {"type": "json_object"}},
+                 "max_tokens": 16000, "retry_max_tokens": 32000}
+  },
+  "images": {"tool": "pdftoppm (poppler 26.10.0)", "dpi": 150, "format": "png"},
+  "claude": {"runs_in": "Claude Code session (no API)", "model": "claude-opus-5-5",
+             "stages": {"adjudicator": "reader_system.md + <stratum>_<part>.md + adjudicator_addendum.md"},
+             "instructions": "claude_code.md"},
+  "notes": "Extraction (plan docs/superpowers/plans/2026-10-11-extraction.md). Reader pair as at full text (ft-v2): GPT-6.1 Sol and DeepSeek V4.1 Flash. Readers get each document's text layer and a PNG of every PDF page (FGZ, 2026-10-11)."
+}

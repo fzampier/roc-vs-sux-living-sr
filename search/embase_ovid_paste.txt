@@ -1,0 +1,64 @@
+exp rocuronium/
+(rocuronium or zemuron or esmeron).ti,ab,kw.
+exp suxamethonium/
+(succinylcholine or suxamethonium or succinyl choline or anectine or quelicin or scoline).ti,ab,kw.
+exp neuromuscular blocking agent/
+(neuromuscular block* or paralytic* or muscle relaxant*).ti,ab,kw.
+or/1-6
+exp intubation/
+(intubat* or rapid sequence or rapid-sequence or RSI or crash induction or laryngoscop* or airway management).ti,ab,kw.
+8 or 9
+7 and 10
+exp artificial ventilation/
+(mechanically ventilated or mechanical ventilation).ti,ab,kw.
+(1 or 2) and (3 or 4)
+exp hyperkalemia/ or exp anaphylaxis/ or exp malignant hyperthermia/ or exp heart arrest/ or exp bradycardia/ or exp heart arrhythmia/ or exp adverse drug reaction/
+(hyperkal* or potassium or anaphyla* or awareness or malignant hyperthermia or cardiac arrest or heart arrest or bradycard* or arrhythm* or dysrhythm* or asystol* or awake* or allerg*).ti,ab,kw.
+(adverse event* or adverse effect* or side effect* or complication* or safety).ti,ab,kw.
+7 and (15 or 16 or 17)
+14 or 18
+exp emergency ward/ or exp emergency health service/ or exp emergency care/ or exp intensive care unit/ or exp intensive care/ or exp critical illness/
+(emergenc* or prehospital or pre-hospital or out-of-hospital or paramedic* or helicopter* or air medical or aeromedical or HEMS or ambulance* or resuscitat*).ti,ab,kw.
+(critically ill or critical illness or intensive care or ICU or acutely ill or trauma*).ti,ab,kw.
+20 or 21 or 22
+19 and (10 or 12 or 13) and 23
+case report/
+(exp animal/ or nonhuman/) not exp human/
+24 not (25 or 26)
+exp randomized controlled trial/
+controlled clinical trial/
+random$.ti,ab.
+randomization/
+intermethod comparison/
+placebo.ti,ab.
+(compare OR compared OR comparison).ti,ab.
+((evaluated OR evaluate OR evaluating OR assessed OR assess) AND (compare OR compared OR comparing OR comparison)).ab.
+(open adj label).ti,ab.
+((double OR single OR doubly OR singly) adj (blind OR blinded OR blindly)).ti,ab.
+double blind procedure/
+parallel group$1.ti,ab.
+(crossover OR cross over).ti,ab.
+((assign$ OR match OR matched OR allocation) adj5 (alternate OR group$1 OR intervention$1 OR patient$1 OR subject$1 OR participant$1)).ti,ab.
+(assigned OR allocated).ti,ab.
+(controlled adj7 (study OR design OR trial)).ti,ab.
+(volunteer OR volunteers).ti,ab.
+human experiment/
+trial.ti.
+or/28-46
+(random$ adj sampl$ adj7 ("cross section$" OR questionnaire$1 OR survey$ OR database$1)).ti,ab. NOT (comparative study/ OR controlled study/ OR randomi?ed controlled.ti,ab. OR randomly assigned.ti,ab.)
+cross-sectional study/ NOT (exp randomized controlled trial/ OR controlled clinical trial/ OR controlled study/ OR randomi?ed controlled.ti,ab. OR control group$1.ti,ab.)
+(((case adj control$) and random$) not randomi?ed controlled).ti,ab.
+systematic review.ti,ab. NOT (trial OR study).ti.
+(nonrandom$ NOT random$).ti,ab.
+"random field$".ti,ab.
+(random cluster adj3 sampl$).ti,ab.
+(review.ab. AND review.pt.) NOT trial.ti.
+"we searched".ab. AND (review.ti. OR review.pt.)
+"update review".ab.
+(databases adj4 searched).ab.
+(rat OR rats OR mouse OR mice OR swine OR porcine OR murine OR sheep OR lambs OR pigs OR piglets OR rabbit OR rabbits OR cat OR cats OR dog OR dogs OR cattle OR bovine OR monkey OR monkeys OR trout OR marmoset$1).ti. AND animal experiment/
+animal experiment/ NOT (human experiment/ OR human/)
+or/48-60
+47 NOT 61
+11 and 62
+27 or 63

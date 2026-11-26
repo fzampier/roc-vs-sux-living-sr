@@ -1,0 +1,120 @@
+order,record_id,is_reference,ref_id,stratum,set,year,pub_type
+1,EM72294335,0,,,,2015,Conference Abstract
+2,EMNCT04802122,0,,,,2021,Clinical Trial
+3,PM19429669,0,,,,2009,Journal Article; Randomized Controlled Trial
+4,EM2004186351,0,,,,2020,Article
+5,PM2531457,0,,,,1989,Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial
+6,EM2022034275,0,,,,2022,Article
+7,EM2032643623,0,,,,2024,Article
+8,EM25025379,0,,,,1995,Article
+9,EM32014131,0,,,,2001,Article
+10,EMNCT04426617,0,,,,2020,Clinical Trial
+11,PM35866657,1,fuller2022,NRS,development,2022,"Journal Article; Multicenter Study; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't"
+12,PM2932041,0,,,,1985,Clinical Trial; Comparative Study; Letter
+13,EM23240723,0,,,,1993,Article
+14,EMNCT03213392,0,,,,2017,Clinical Trial
+15,EMNCT02056288,0,,,,2014,Clinical Trial
+16,PM21804625,0,,,,2011,Comparative Study; Journal Article; Randomized Controlled Trial
+17,PM33441534,1,china2021,NRS,heldout_uncertain,2021,Comparative Study; Journal Article
+18,EM2038767145,0,,,,2025,Article
+19,PM38019685,1,ramsey2023,NRS,development,2024,Comparative Study; Journal Article; Observational Study
+20,PM23646240,0,,,,2013,Journal Article
+21,EM28518802,0,,,,1998,Article
+22,EM71084743,0,,,,2012,Conference Abstract
+23,EM2042556801,0,,,,2026,Article
+24,PM6670732,0,,,,1983,Clinical Trial; English Abstract; Journal Article; Randomized Controlled Trial
+25,EM2031029540,0,,,,2024,Article
+26,PM35037125,1,giljardine2022,RCT,development,2022,Journal Article
+27,PM21846380,1,marsch2011,RCT,development,2011,Journal Article; Randomized Controlled Trial
+28,EM2027599383,0,,,,2023,Article
+29,EM354514078,0,,,,2009,Article
+30,EMNCT05010499,0,,,,2021,Clinical Trial
+31,EM627853942,0,,,,2019,Article
+32,EM2018700060,0,,,,2022,Article
+33,EM27065952,0,,,,1997,Review
+34,PM31804404,0,,,,2020,"Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't"
+35,EM23040753,0,,,,1992,Article
+36,PM9926179,1,mixedsurg1999,RCT-sens,heldout,1999,"Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't"
+37,EM47534779,0,,,,2007,Article
+38,EM37455531,0,,,,2003,Review
+39,PM41380422,1,simmer2025,NRS,development,2026,Journal Article
+40,EM355784677,0,,,,2010,Letter
+41,EM2024131115,0,,,,2023,Article
+42,EM24372330,0,,,,1994,Article
+43,EM2046655359,0,,,,2026,Article
+44,PM12067876,0,,,,2002,"Clinical Trial; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't"
+45,EM44885099,0,,,,2006,Article
+46,EM634008566,0,,,,2020,Conference Abstract
+47,EM22840401,0,,,,1991,Article
+48,EMNCT02839668,0,,,,2016,Clinical Trial
+49,PM39387758,1,demasi2024,NRS,development,2025,"Journal Article; Multicenter Study; Research Support, N.I.H., Extramural"
+50,PM11099426,1,laurin2000,NRS,heldout_uncertain,2000,Comparative Study; Journal Article
+51,EM2029495186,0,,,,2024,Article
+52,EM2036834863,0,,,,2025,Article
+53,EM72281245,0,,,,2016,Conference Abstract
+54,PM9842809,1,emergproc1998,ineligible,heldout,1998,"Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't"
+55,EM2007669946,0,,,,2021,Article
+56,EM46548309,0,,,,2007,Article
+57,EM2034403260,0,,,,2024,Article
+58,EM2013513848,0,,,,2021,Article
+59,EM2038453858,0,,,,2025,Article
+60,PM26799349,1,patanwala2016,NRS,development,2016,Journal Article
+61,PM2564715,0,,,,1989,Clinical Trial; Comparative Study; Controlled Clinical Trial; Journal Article
+62,EM2036167540,0,,,,2025,Article
+63,PM21568699,1,hiestand2011,NRS,development,2011,Comparative Study; Journal Article
+64,EM650691555,0,,,,2026,Conference Abstract
+65,EM33078454,0,,,,2001,Editorial
+66,PM9443119,0,,,,1998,Journal Article
+67,PM16243994,1,sluga2005,RCT-sens,development,2005,Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial
+68,EM368009682,0,,,,2012,Article
+69,PM42414011,0,,,,2026,Clinical Trial Protocol; Journal Article
+70,PM24340990,0,,,,2013,Clinical Trial; Journal Article
+71,EM369733266,0,,,,2013,Article
+72,PM39144416,0,,,,2024,Journal Article
+73,PM35384375,0,,,,2022,"Journal Article; Research Support, Non-U.S. Gov't"
+74,PM23956709,0,,,,2013,Journal Article
+75,EMNCT03547687,0,,,,2018,Clinical Trial
+76,PM8494129,0,,,,1993,Clinical Trial; Journal Article; Randomized Controlled Trial
+77,PM33485698,1,edawareness2021,NRS,heldout_uncertain,2021,"Journal Article; Observational Study; Research Support, N.I.H., Extramural"
+78,EM2047368911,0,,,,2026,Article
+79,EM2018146735,0,,,,2023,Article
+80,EM2025064880,0,,,,2023,Article
+81,EM631582075,0,,,,2018,Conference Abstract
+82,EM351115015,0,,,,2008,Article
+83,EM643294124,0,,,,2024,Conference Abstract
+84,PM6640397,0,,,,1983,Journal Article
+85,EM36442913,0,,,,2003,Article
+86,PM19318297,0,,,,2009,Journal Article; Randomized Controlled Trial
+87,EM29469213,0,,,,1999,Letter
+88,EMNCT02400879,0,,,,2015,Clinical Trial
+89,EM25041891,0,,,,1995,Article
+90,EM624841050,0,,,,2018,Article
+91,EM22010492,0,,,,1991,Article
+92,EM2018292795,0,,,,2022,Article
+93,EM2039324992,0,,,,2025,Article
+94,PM16211732,1,larsen2005,RCT-sens,development,2005,Journal Article; Randomized Controlled Trial
+95,EM359677586,0,,,,2010,Article
+96,EM71989227,0,,,,2012,Conference Abstract
+97,EM600099901,0,,,,2014,Article
+98,EM72049447,0,,,,2015,Conference Abstract
+99,PM22137512,0,,,,2011,Comparative Study; Journal Article; Randomized Controlled Trial
+100,EM36040670,0,,,,2002,Article
+101,EM2034620761,0,,,,2024,Article
+102,PM31846014,1,curasmur2019,RCT,development,2019,"Comparative Study; Equivalence Trial; Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, Non-U.S. Gov't"
+103,EMNCT04630717,0,,,,2020,Clinical Trial
+104,EM50966093,0,,,,2010,Article
+105,EM607060167,0,,,,2016,Short Survey
+106,PM31276107,0,,,,2019,Journal Article
+107,EM40392419,0,,,,2003,Article
+108,EM2016608729,0,,,,2021,Article
+109,PM29747958,1,april2018,NRS,development,2018,"Comparative Study; Journal Article; Multicenter Study; Observational Study; Research Support, U.S. Gov't, Non-P.H.S."
+110,EM2048934414,0,,,,2026,Article
+111,PM32965903,0,,,,2023,Study Guide; Book Chapter
+112,EM362632236,0,,,,2011,Letter
+113,EM2036018601,0,,,,2025,Article
+114,PM21182564,1,patanwala2011,NRS,heldout_uncertain,2011,Comparative Study; Journal Article
+115,EM2041059049,0,,,,2025,Article
+116,EM38252692,0,,,,2004,Article
+117,EM32055841,0,,,,2001,Article
+118,EM2017517816,0,,,,2022,Review
+119,PM29413725,1,groth2018,NRS,development,2018,"Journal Article; Multicenter Study; Observational Study; Research Support, Non-U.S. Gov't"

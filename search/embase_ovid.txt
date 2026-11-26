@@ -1,0 +1,64 @@
+1 exp rocuronium/
+2 (rocuronium or zemuron or esmeron).ti,ab,kw.
+3 exp suxamethonium/
+4 (succinylcholine or suxamethonium or succinyl choline or anectine or quelicin or scoline).ti,ab,kw.
+5 exp neuromuscular blocking agent/
+6 (neuromuscular block* or paralytic* or muscle relaxant*).ti,ab,kw.
+7 or/1-6
+8 exp intubation/
+9 (intubat* or rapid sequence or rapid-sequence or RSI or crash induction or laryngoscop* or airway management).ti,ab,kw.
+10 8 or 9
+11 7 and 10
+12 exp artificial ventilation/
+13 (mechanically ventilated or mechanical ventilation).ti,ab,kw.
+14 (1 or 2) and (3 or 4)
+15 exp hyperkalemia/ or exp anaphylaxis/ or exp malignant hyperthermia/ or exp heart arrest/ or exp bradycardia/ or exp heart arrhythmia/ or exp adverse drug reaction/
+16 (hyperkal* or potassium or anaphyla* or awareness or malignant hyperthermia or cardiac arrest or heart arrest or bradycard* or arrhythm* or dysrhythm* or asystol* or awake* or allerg*).ti,ab,kw.
+17 (adverse event* or adverse effect* or side effect* or complication* or safety).ti,ab,kw.
+18 7 and (15 or 16 or 17)
+19 14 or 18
+20 exp emergency ward/ or exp emergency health service/ or exp emergency care/ or exp intensive care unit/ or exp intensive care/ or exp critical illness/
+21 (emergenc* or prehospital or pre-hospital or out-of-hospital or paramedic* or helicopter* or air medical or aeromedical or HEMS or ambulance* or resuscitat*).ti,ab,kw.
+22 (critically ill or critical illness or intensive care or ICU or acutely ill or trauma*).ti,ab,kw.
+23 20 or 21 or 22
+24 19 and (10 or 12 or 13) and 23
+25 case report/
+26 (exp animal/ or nonhuman/) not exp human/
+27 24 not (25 or 26)
+28 exp randomized controlled trial/
+29 controlled clinical trial/
+30 random$.ti,ab.
+31 randomization/
+32 intermethod comparison/
+33 placebo.ti,ab.
+34 (compare OR compared OR comparison).ti,ab.
+35 ((evaluated OR evaluate OR evaluating OR assessed OR assess) AND (compare OR compared OR comparing OR comparison)).ab.
+36 (open adj label).ti,ab.
+37 ((double OR single OR doubly OR singly) adj (blind OR blinded OR blindly)).ti,ab.
+38 double blind procedure/
+39 parallel group$1.ti,ab.
+40 (crossover OR cross over).ti,ab.
+41 ((assign$ OR match OR matched OR allocation) adj5 (alternate OR group$1 OR intervention$1 OR patient$1 OR subject$1 OR participant$1)).ti,ab.
+42 (assigned OR allocated).ti,ab.
+43 (controlled adj7 (study OR design OR trial)).ti,ab.
+44 (volunteer OR volunteers).ti,ab.
+45 human experiment/
+46 trial.ti.
+47 or/28-46
+48 (random$ adj sampl$ adj7 ("cross section$" OR questionnaire$1 OR survey$ OR database$1)).ti,ab. NOT (comparative study/ OR controlled study/ OR randomi?ed controlled.ti,ab. OR randomly assigned.ti,ab.)
+49 cross-sectional study/ NOT (exp randomized controlled trial/ OR controlled clinical trial/ OR controlled study/ OR randomi?ed controlled.ti,ab. OR control group$1.ti,ab.)
+50 (((case adj control$) and random$) not randomi?ed controlled).ti,ab.
+51 systematic review.ti,ab. NOT (trial OR study).ti.
+52 (nonrandom$ NOT random$).ti,ab.
+53 "random field$".ti,ab.
+54 (random cluster adj3 sampl$).ti,ab.
+55 (review.ab. AND review.pt.) NOT trial.ti.
+56 "we searched".ab. AND (review.ti. OR review.pt.)
+57 "update review".ab.
+58 (databases adj4 searched).ab.
+59 (rat OR rats OR mouse OR mice OR swine OR porcine OR murine OR sheep OR lambs OR pigs OR piglets OR rabbit OR rabbits OR cat OR cats OR dog OR dogs OR cattle OR bovine OR monkey OR monkeys OR trout OR marmoset$1).ti. AND animal experiment/
+60 animal experiment/ NOT (human experiment/ OR human/)
+61 or/48-60
+62 47 NOT 61
+63 11 and 62
+64 27 or 63

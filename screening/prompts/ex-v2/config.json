@@ -1,0 +1,15 @@
+{
+  "version": "ex-v2",
+  "readers": {
+    "sol": {"provider": "openai", "model": "gpt-6.1-sol", "params": {"response_format": {"type": "json_object"}},
+            "max_tokens_param": "max_completion_tokens", "max_tokens": 16000, "retry_max_tokens": 32000},
+    "deepseek": {"provider": "deepseek", "model": "deepseek-flash",
+                 "params": {"temperature": 0, "response_format": {"type": "json_object"}},
+                 "max_tokens": 32000, "retry_max_tokens": 64000}
+  },
+  "images": {"tool": "pdftoppm (poppler 26.10.0)", "dpi": 150, "format": "png"},
+  "claude": {"runs_in": "Claude Code session (no API)", "model": "claude-opus-5-5",
+             "stages": {"adjudicator": "reader_system.md + <stratum>_<part>.md + adjudicator_addendum.md"},
+             "instructions": "claude_code.md"},
+  "notes": "ex-v1 with DeepSeek's output budget raised to 32,000 tokens (64,000 on retry): in the ex-v1 smoke test (CURASMUR) DeepSeek's reasoning truncated both first attempts at 16,000 and its outcomes retry used 31,664 of 32,000 (FGZ, 2026-10-11). reader_system.md adds one sentence: the value is the option itself, never the type label. Readers get each document's text layer and a PNG of every PDF page (DeepSeek's API accepts images, not PDF files)."
+}

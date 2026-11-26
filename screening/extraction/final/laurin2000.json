@@ -1,0 +1,1603 @@
+{
+ "study": "laurin2000",
+ "stratum": "nrs",
+ "fields": {
+  "airway/laryngoscope": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "airway/operator_experience": {
+   "value": "EM residents (three-year residency programme) or attending physicians; individual experience not reported",
+   "doc": "D1",
+   "page": 2,
+   "quote": "An average of 600 intubations are performed in the ED each year, and nearly all are done by EM residents or attendings.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Residents or attendings at a centre with a three-year emergency medicine residency; specific experience not reported.",
+   "reader_b": ""
+  },
+  "airway/operator_profession": {
+   "value": "Emergency medicine physicians (EM residents or attendings) for nearly all ED intubations",
+   "doc": "D1",
+   "page": 2,
+   "quote": "An average of 600 intubations are performed in the ED each year, and nearly all are done by EM residents or attendings.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Nearly all ED intubations performed by emergency medicine residents or attending physicians.",
+   "reader_b": "Emergency medicine residents or attendings"
+  },
+  "airway/opioid": {
+   "value": "Fentanyl as the sedative agent in 1 of 521 RSI patients (group not reported); no other opioid reported",
+   "doc": "D1",
+   "page": 3,
+   "quote": "Midazolam was used in 12 patients (2% of RSI patients), ketamine in six patients, diazepam in five patients, droperidol in two patients, lorazepam in two patients, and fentanyl in one patient.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Fentanyl used as the sedative agent in one RSI patient; group not specified.",
+   "reader_b": "Fentanyl in one patient (whole RSI cohort)"
+  },
+  "airway/other_cointerventions": {
+   "value": "Cricoid pressure in all patients; in-line cervical stabilisation in patients at risk of cervical spine injury; vecuronium for continued paralysis after intubation; continuous cardiac rhythm, blood pressure and pulse oximetry monitoring",
+   "doc": "D1",
+   "page": 2,
+   "quote": "Cricoid pressure was applied to all patients. In-line cervical stabilization was maintained in patients at risk for a cervical spinal injury.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Cricoid pressure in all patients; in-line cervical stabilisation when at risk of cervical spinal injury; vecuronium for continued paralysis after intubation; continuous cardiac rhythm, blood pressure and pulse oximetry monitoring.",
+   "reader_b": "Cricoid pressure applied to all patients; in-line cervical stabilization in patients at risk for cervical spinal injury; patients requiring continued paralysis after intubation received vecuronium"
+  },
+  "airway/preoxygenation": {
+   "value": "Whenever possible, nonrebreather face mask, or assisted bag-valve-mask ventilation if spontaneous respiratory effort was inadequate or hypoxia was present",
+   "doc": "D1",
+   "page": 2,
+   "quote": "Whenever possible, patients were preoxygenated prior to intubation with a nonrebreather face mask or assisted BVM ventilations if spontaneous respiratory effort was inadequate or hypoxia was present.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Whenever possible, nonrebreather face mask; assisted bag–valve–mask ventilation for inadequate spontaneous respiratory effort or hypoxia.",
+   "reader_b": "Whenever possible, preoxygenation prior to intubation with a nonrebreather face mask or assisted bag-valve-mask ventilations if spontaneous respiratory effort was inadequate or hypoxia was present"
+  },
+  "airway/sugammadex": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/age_iqr_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/age_iqr_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/age_mean": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/age_median": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/age_sd": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/dose": {
+   "value": "Average 1.0 mg/kg (protocol dose 1.0 mg/kg)",
+   "doc": "D1",
+   "page": 3,
+   "quote": "The average dose of succinylcholine was 1.7 mg/kg, and the average dose of rocuronium was 1.0 mg/kg.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Average 1.0 mg/kg",
+   "reader_b": "Protocol dose 1.0 mg/kg; average dose given 1.0 mg/kg"
+  },
+  "groups/rocuronium/haemodynamics": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/indication": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/induction_agent": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/male_n": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/n": {
+   "value": 138,
+   "doc": "D1",
+   "page": 3,
+   "quote": "Of the 521 patients who underwent RSI, 382 (73% of RSI patients) received succinylcholine, 138 (26% of RSI patients) received rocuronium, and one received vecuronium.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "138",
+   "reader_b": "138"
+  },
+  "groups/rocuronium/severity": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/rocuronium/vasopressor_n": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/age_iqr_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/age_iqr_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/age_mean": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/age_median": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/age_sd": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/dose": {
+   "value": "Average 1.7 mg/kg",
+   "doc": "D1",
+   "page": 3,
+   "quote": "The average dose of succinylcholine was 1.7 mg/kg, and the average dose of rocuronium was 1.0 mg/kg.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Average 1.7 mg/kg",
+   "reader_b": "Average dose 1.7 mg/kg"
+  },
+  "groups/succinylcholine/haemodynamics": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/indication": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/induction_agent": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/male_n": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/n": {
+   "value": 382,
+   "doc": "D1",
+   "page": 3,
+   "quote": "Of the 521 patients who underwent RSI, 382 (73% of RSI patients) received succinylcholine, 138 (26% of RSI patients) received rocuronium, and one received vecuronium.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "382",
+   "reader_b": "382"
+  },
+  "groups/succinylcholine/severity": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "groups/succinylcholine/vasopressor_n": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "study/comparator_composition": {
+   "value": "ED patients intubated by RSI in 1998, grouped by the NMBA chosen by the physician (not mandated): succinylcholine (382), the first choice for most intubations; rocuronium (138), given for agreed indications (known or suspected hyperkalaemia, no available history, chronic neuromuscular disease, raised intracranial pressure, crush injury, nonacute burns, globe injury, avoiding a second succinylcholine dose) or other reasons in 4",
+   "doc": "D1",
+   "page": 2,
+   "quote": "Rocuronium use in patients when no history was available was also allowed. The use of a specific NMBA was not mandated. The first-choice NMBA for most intubations remained succinylcholine.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "ED RSI patients receiving rocuronium (138) versus succinylcholine (382), selected by physicians rather than randomised; succinylcholine remained first choice, with rocuronium preferentially used for contraindications or unavailable history.",
+   "reader_b": "Not randomised: the choice of neuromuscular-blocking agent was at the physician's discretion, not mandated. Rocuronium (138 patients) was used for agreed high-risk indications (known or suspected hyperkalemia, increased intracranial pressure, chronic neuromuscular disease, crush injury, non-acute burns, globe injury, avoiding a second dose of succinylcholine, or no available history); succinylcholine (382 patients) was the first-choice agent for most intubations."
+  },
+  "study/countries": {
+   "value": "United States",
+   "doc": "D1",
+   "page": 1,
+   "quote": "School of Medicine, Sacramento, CA",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "United States",
+   "reader_b": "United States"
+  },
+  "study/data_source": {
+   "value": "Prospective single-centre ED cohort: structured data collection form completed by the intubator immediately after each intubation, cross-referenced to professional billing records",
+   "doc": "D1",
+   "page": 2,
+   "quote": "A structured data collection form was filled out by the intubator immediately after each intubation.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Prospective structured intubation data forms completed by intubators, cross-referenced to professional billing records.",
+   "reader_b": "Structured data collection form completed by the intubator immediately after each intubation, cross-referenced to professional billing services records"
+  },
+  "study/design": {
+   "value": "prospective_cohort",
+   "doc": "D1",
+   "page": 1,
+   "quote": "A oneyear prospective cohort comparison study was performed using a data collection form completed at the time of intubation.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "prospective_cohort",
+   "reader_b": "prospective_cohort"
+  },
+  "study/exclusion_criteria": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "study/inclusion_criteria": {
+   "value": "Every patient intubated in the ED from 1 January to 31 December 1998 (no age limit); the comparison covers those who underwent RSI with succinylcholine or rocuronium",
+   "doc": "D1",
+   "page": 2,
+   "quote": "Every patient intubated in the ED from January 1, 1998, to December 31, 1998, was eligible for enrollment.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Every patient intubated in the ED during 1998; comparison concerned patients undergoing RSI with rocuronium or succinylcholine.",
+   "reader_b": "Every patient intubated in the emergency department from January 1, 1998, to December 31, 1998."
+  },
+  "study/recruitment_end": {
+   "value": "1998-12",
+   "doc": "D1",
+   "page": 2,
+   "quote": "Every patient intubated in the ED from January 1, 1998, to December 31, 1998, was eligible for enrollment.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "1998-12",
+   "reader_b": "1998-12"
+  },
+  "study/recruitment_start": {
+   "value": "1998-01",
+   "doc": "D1",
+   "page": 2,
+   "quote": "Every patient intubated in the ED from January 1, 1998, to December 31, 1998, was eligible for enrollment.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "1998-01",
+   "reader_b": "1998-01"
+  },
+  "study/setting": {
+   "value": [
+    "emergency_department"
+   ],
+   "doc": "D1",
+   "page": 2,
+   "quote": "Every patient intubated in the ED from January 1, 1998, to December 31, 1998, was eligible for enrollment.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "emergency_department",
+   "reader_b": "emergency_department"
+  },
+  "study/site_names": {
+   "value": "University of California, Davis, Medical Center, Sacramento, CA",
+   "doc": "D1",
+   "page": 2,
+   "quote": "The University of California, Davis, Medical Center is an urban Level 1 trauma center",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "University of California, Davis, Medical Center",
+   "reader_b": "University of California, Davis, Medical Center, Sacramento, CA"
+  },
+  "study/sites": {
+   "value": 1,
+   "doc": "D1",
+   "page": 2,
+   "quote": "The University of California, Davis, Medical Center is an urban Level 1 trauma center",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "1",
+   "reader_b": "1"
+  },
+  "outcomes/anaphylaxis/adjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/adjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/adjusted/covariates": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/adjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/adjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/adjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/adjusted/method": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/counts/rocuronium/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/counts/rocuronium/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/counts/succinylcholine/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/counts/succinylcholine/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/definition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/status": {
+   "value": "not_reported",
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "not_reported",
+   "reader_b": "not_reported"
+  },
+  "outcomes/anaphylaxis/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/unadjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/unadjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/unadjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/unadjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/anaphylaxis/unadjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/adjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/adjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/adjusted/covariates": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/adjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/adjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/adjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/adjusted/method": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/counts/rocuronium/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/counts/rocuronium/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/counts/succinylcholine/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/counts/succinylcholine/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/definition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/status": {
+   "value": "not_reported",
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "not_reported",
+   "reader_b": "not_reported"
+  },
+  "outcomes/awareness/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/unadjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/unadjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/unadjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/unadjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/awareness/unadjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/adjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/adjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/adjusted/covariates": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/adjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/adjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/adjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/adjusted/method": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/counts/rocuronium/events": {
+   "value": 2,
+   "doc": "D1",
+   "page": 5,
+   "quote": "These included sinus bradycardia (n = 2), chipped teeth (n = 2), minor oropharyngeal lacerations (n = 2), and vomiting (n = 1).",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "2",
+   "reader_b": "2"
+  },
+  "outcomes/bradycardia_arrhythmia/counts/rocuronium/total": {
+   "value": 138,
+   "doc": "D1",
+   "page": 4,
+   "quote": "Of the 138 patients who received rocuronium (Table 1), the most common reason was suspected hyperkalemia (n = 53, 38%).",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "138",
+   "reader_b": "138"
+  },
+  "outcomes/bradycardia_arrhythmia/counts/succinylcholine/events": {
+   "value": 2,
+   "doc": "D1",
+   "page": 5,
+   "quote": "These included vomiting (n = 4), widening of the QRS complex (n = 1), sinus bradycardia (n = 1), and tube obstruction (n = 1).",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "2",
+   "reader_b": "2"
+  },
+  "outcomes/bradycardia_arrhythmia/counts/succinylcholine/total": {
+   "value": 382,
+   "doc": "D1",
+   "page": 4,
+   "quote": "Of the 521 patients who underwent RSI, 382 received succinylcholine.",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "382",
+   "reader_b": "382"
+  },
+  "outcomes/bradycardia_arrhythmia/definition": {
+   "value": "Not formally defined; complications during intubation recorded on the data form: sinus bradycardia or widening of the QRS complex",
+   "doc": "D1",
+   "page": 5,
+   "quote": "These included vomiting (n = 4), widening of the QRS complex (n = 1), sinus bradycardia (n = 1), and tube obstruction (n = 1).",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Sinus bradycardia or widening of the QRS complex",
+   "reader_b": "Sinus bradycardia or widening of the QRS complex during intubation"
+  },
+  "outcomes/bradycardia_arrhythmia/status": {
+   "value": "reported",
+   "doc": "D1",
+   "page": 5,
+   "quote": "These included vomiting (n = 4), widening of the QRS complex (n = 1), sinus bradycardia (n = 1), and tube obstruction (n = 1).",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "reported",
+   "reader_b": "reported"
+  },
+  "outcomes/bradycardia_arrhythmia/time_window": {
+   "value": "During intubation",
+   "doc": "D1",
+   "page": 5,
+   "quote": "Complications during intubation occurred in 15 patients (2.6%).",
+   "where": "text",
+   "source": "readers",
+   "reader_a": "During intubation",
+   "reader_b": "during intubation"
+  },
+  "outcomes/bradycardia_arrhythmia/unadjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/unadjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/unadjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/unadjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/bradycardia_arrhythmia/unadjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/adjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/adjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/adjusted/covariates": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/adjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/adjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/adjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/adjusted/method": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/counts/rocuronium/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/counts/rocuronium/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/counts/succinylcholine/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/counts/succinylcholine/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/definition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/status": {
+   "value": "not_reported",
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "not_reported",
+   "reader_b": "not_reported"
+  },
+  "outcomes/cardiac_arrest/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/unadjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/unadjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/unadjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/unadjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/cardiac_arrest/unadjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/adjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/adjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/adjusted/covariates": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/adjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/adjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/adjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/adjusted/method": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/counts/rocuronium/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "23"
+  },
+  "outcomes/hyperkalaemia/counts/rocuronium/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "138"
+  },
+  "outcomes/hyperkalaemia/counts/succinylcholine/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "5"
+  },
+  "outcomes/hyperkalaemia/counts/succinylcholine/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "adjudicator",
+   "reader_a": "",
+   "reader_b": "382"
+  },
+  "outcomes/hyperkalaemia/definition": {
+   "value": "Serum potassium higher than 5.0 meq/L",
+   "doc": "D1",
+   "page": 3,
+   "quote": "For the purposes of this study, hyperkalemia was defined as a serum potassium level higher than 5.0 meq/L.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "Serum potassium higher than 5.0 meq/L; specified for baseline hyperkalemia",
+   "reader_b": "Serum potassium level higher than 5.0 meq/L (pre-existing hyperkalemia)"
+  },
+  "outcomes/hyperkalaemia/status": {
+   "value": "measured_not_reported",
+   "doc": "D1",
+   "page": 3,
+   "quote": "Only pre-intubation levels were analyzed to determine the prevalence of baseline hyperkalemia in this population.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "measured_not_reported",
+   "reader_b": "reported"
+  },
+  "outcomes/hyperkalaemia/time_window": {
+   "value": "At the time of intubation (sample drawn before or after the NMBA); only pre-intubation levels analysed",
+   "doc": "D1",
+   "page": 3,
+   "quote": "serum potassium levels were recorded at the time of intubation. The intubator was required to note on the data form whether the serum potassium was drawn before or after the administration of NMBA.",
+   "where": "text",
+   "source": "adjudicator",
+   "reader_a": "At the time of intubation; only pre-intubation levels analyzed",
+   "reader_b": "pre-intubation (at the time of intubation)"
+  },
+  "outcomes/hyperkalaemia/unadjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/unadjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/unadjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/unadjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/hyperkalaemia/unadjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/adjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/adjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/adjusted/covariates": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/adjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/adjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/adjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/adjusted/method": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/counts/rocuronium/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/counts/rocuronium/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/counts/succinylcholine/events": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/counts/succinylcholine/total": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/definition": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/status": {
+   "value": "not_reported",
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "not_reported",
+   "reader_b": "not_reported"
+  },
+  "outcomes/malignant_hyperthermia/time_window": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/unadjusted/ci_high": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/unadjusted/ci_low": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/unadjusted/direction": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/unadjusted/estimate": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  },
+  "outcomes/malignant_hyperthermia/unadjusted/measure": {
+   "value": null,
+   "doc": "",
+   "page": null,
+   "quote": "",
+   "where": "none",
+   "source": "readers",
+   "reader_a": "",
+   "reader_b": ""
+  }
+ },
+ "pending": [],
+ "notes": {
+  "sol characteristics": "The study included children and adults; adult-only group counts were not reported. Age and sex were reported only for all 578 ED intubations (mean age 46 years; 63% male; 55 children under 16), not for the compared groups. Sedatives were reported only for all 521 RSI patients: etomidate 464, midazolam 12, ketamine 6, diazepam 5, droperidol 2, lorazepam 2, fentanyl 1, no sedative 15, missing data 14. Mean etomidate dose was 0.29 mg/kg and mean midazolam dose 0.09 mg/kg. Table 1 reports reasons for choosing rocuronium, not indications for intubation; three patients received it to avoid a second succinylcholine dose, so the rocuronium group is not explicitly restricted to first-NMBA exposure.",
+  "deepseek characteristics": "Design is a single-centre prospective cohort comparison (not randomised). 'sites' = 1 is inferred from the description of one study centre (University of California, Davis, Medical Center), not stated as a count. Age (mean 46 years) and sex (63% male) are reported for all 578 intubated patients only, not by drug group, so group-level age and male_n are null. Sedative agents (etomidate 89% of RSI patients, mean 0.29 mg/kg; midazolam 0.09 mg/kg; ketamine 6; diazepam 5; droperidol 2; lorazepam 2; fentanyl 1; none in 15 obtunded patients) are reported for the whole RSI cohort, not separately by neuromuscular-blocking agent.",
+  "sol outcomes": "Succinylcholine bradycardia/arrhythmia count sums one sinus bradycardia and one QRS-widening event in different patients. The authors described the QRS-widening event as a life-threatening dysrhythmia; the three sinus bradycardias were attributed to desaturation during difficult intubation. Hyperkalemia measurements primarily describe pre-existing hyperkalemia, not incident harm. The QRS-widening patient was treated for suspected hyperkalemia, but no potassium level was obtained during the dysrhythmia (D1, page 6); incident hyperkalemia counts are therefore left null. Results include children, with no adult-only harm counts reported.",
+  "deepseek outcomes": "Single prospective cohort study (Laurin 2000, D1); rocuronium 138 patients vs succinylcholine 382 patients undergoing RSI in the ED. bradycardia_arrhythmia: succinylcholine events = 2 (sinus bradycardia n=1 plus widening of the QRS complex n=1; the widened QRS is counted as an arrhythmia), rocuronium events = 2 (sinus bradycardia n=2); totals are the randomized/cohort denominators. hyperkalaemia counts are the patients with pre-existing (pre-intubation) serum potassium >5.0 meq/L in each agent group (23 of 34 hyperkalaemic patients received rocuronium, 5 received succinylcholine; 28 of the 34 underwent RSI), not drug-induced hyperkalaemia; potassium was not re-measured after the agents, so incident hyperkalaemia is not reported. cardiac_arrest, awareness, anaphylaxis and malignant_hyperthermia: no events reported in this study (hyperkalaemia-related cardiac arrest and malignant hyperthermia appear only as background citations, and one succinylcholine patient had a life-threatening widened-QRS dysrhythmia that resolved with treatment). No unadjusted or adjusted comparative estimates (OR/RR/HR/RD) were reported for any outcome."
+ },
+ "dropped": {},
+ "arm_renames": {},
+ "prompt_version": "ex-v2",
+ "run": "screening/runs/ex-v2",
+ "readers": [
+  "sol",
+  "deepseek"
+ ]
+}

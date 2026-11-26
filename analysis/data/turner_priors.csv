@@ -1,0 +1,8 @@
+outcome,turner_outcome_type,turner_comparison,log_tau2_mean,log_tau2_sd,source
+first_attempt_success,Surgical/device related success/failure,Pharmacological vs. Pharmacological,-2.37,1.79,"Turner 2015 Table IV (PMC4383649 JATS XML, papers/methods/turner2015_statmed_pmc4383649.xml)"
+failed_intubation_rescue,Surgical/device related success/failure,Pharmacological vs. Pharmacological,-2.37,1.79,"Turner 2015 Table IV (PMC4383649 JATS XML, papers/methods/turner2015_statmed_pmc4383649.xml)"
+cardiac_arrest,Cause-specific mortality/major morbidity event/composite (mortality or morbidity),Pharmacological vs. Pharmacological,-3.95,1.79,"Turner 2015 Table IV (PMC4383649 JATS XML, papers/methods/turner2015_statmed_pmc4383649.xml)"
+any_hypoxaemia,Adverse events,Pharmacological vs. Pharmacological,-2.10,1.58,"Turner 2015 Table IV (PMC4383649 JATS XML, papers/methods/turner2015_statmed_pmc4383649.xml)"
+hypotension,Adverse events,Pharmacological vs. Pharmacological,-2.10,1.58,"Turner 2015 Table IV (PMC4383649 JATS XML, papers/methods/turner2015_statmed_pmc4383649.xml)"
+bradycardia_arrhythmia,Adverse events,Pharmacological vs. Pharmacological,-2.10,1.58,"Turner 2015 Table IV (PMC4383649 JATS XML, papers/methods/turner2015_statmed_pmc4383649.xml)"
+aspiration,Adverse events,Pharmacological vs. Pharmacological,-2.10,1.58,"Turner 2015 Table IV (PMC4383649 JATS XML, papers/methods/turner2015_statmed_pmc4383649.xml)"

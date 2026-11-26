@@ -1,0 +1,166 @@
+[
+ {
+  "id": "robinsiv2",
+  "type": "webpage",
+  "title": "Risk Of Bias In Non-randomized Studies - of Interventions, Version 2 (ROBINS-I V2), draft version",
+  "author": [
+   {
+    "family": "Sterne",
+    "given": "Jonathan A. C."
+   },
+   {
+    "family": "Higgins",
+    "given": "Julian P. T."
+   }
+  ],
+  "container-title": "riskofbias.info",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     20
+    ]
+   ]
+  },
+  "URL": "https://www.riskofbias.info/welcome/robins-i-v2",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": "brms2017",
+  "type": "article-journal",
+  "title": "brms: An R package for Bayesian multilevel models using Stan",
+  "author": [
+   {
+    "family": "Bürkner",
+    "given": "Paul-Christian"
+   }
+  ],
+  "container-title": "Journal of Statistical Software",
+  "volume": "80",
+  "issue": "1",
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "DOI": "10.18637/jss.v080.i01",
+  "page": "1-28"
+ },
+ {
+  "id": "nct05534243",
+  "type": "webpage",
+  "title": "Awareness With Paralysis and Post-Traumatic Stress Disorder Among Mechanically Ventilated Emergency Department Survivors: the ED-AWARENESS-2 Trial (NCT05534243)",
+  "container-title": "ClinicalTrials.gov",
+  "URL": "https://clinicaltrials.gov/study/NCT05534243",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "type": "journal-article",
+  "title": "Comparison of Rocuronium and Succinylcholine for First‐Attempt Intubation Success in the Emergency Department",
+  "container-title": "Journal of Clinical Pharmacy and Therapeutics",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-5306-0072",
+    "authenticated-orcid": false,
+    "given": "Helen Y.",
+    "family": "Wang",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3918-7824",
+    "authenticated-orcid": false,
+    "given": "Kaitlin E.",
+    "family": "Crowley",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7047-7512",
+    "authenticated-orcid": false,
+    "given": "Lena K.",
+    "family": "Tran",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1313-5241",
+    "authenticated-orcid": false,
+    "given": "Calvin A.",
+    "family": "Brown",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0003-0261",
+    "authenticated-orcid": false,
+    "given": "Kaylee",
+    "family": "Marino",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     1
+    ]
+   ]
+  },
+  "volume": "2024",
+  "DOI": "10.1155/2024/5581626",
+  "issue": "1",
+  "id": "wang2024",
+  "page": "5581626"
+ }
+]

@@ -1,0 +1,120 @@
+order,record_id,year,pub_type,decision,note
+1,EM72294335,2015,Conference Abstract,exclude,
+2,EMNCT04802122,2021,Clinical Trial,exclude,
+3,PM19429669,2009,Journal Article; Randomized Controlled Trial,exclude,
+4,EM2004186351,2020,Article,exclude,
+5,PM2531457,1989,Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,exclude,
+6,EM2022034275,2022,Article,exclude,
+7,EM2032643623,2024,Article,exclude,
+8,EM25025379,1995,Article,exclude,
+9,EM32014131,2001,Article,exclude,
+10,EMNCT04426617,2020,Clinical Trial,exclude,
+11,PM35866657,2022,"Journal Article; Multicenter Study; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't",include,
+12,PM2932041,1985,Clinical Trial; Comparative Study; Letter,exclude,
+13,EM23240723,1993,Article,exclude,
+14,EMNCT03213392,2017,Clinical Trial,exclude,
+15,EMNCT02056288,2014,Clinical Trial,exclude,
+16,PM21804625,2011,Comparative Study; Journal Article; Randomized Controlled Trial,exclude,
+17,PM33441534,2021,Comparative Study; Journal Article,include,
+18,EM2038767145,2025,Article,exclude,Elective surgery; oral care and nutrition interventions.
+19,PM38019685,2024,Comparative Study; Journal Article; Observational Study,exclude,"Explicit pre/post design. Outcomes are view, attempts and hypoxemia."
+20,PM23646240,2013,Journal Article,exclude,Laryngoscope comparison; rocuronium used in both groups.
+21,EM28518802,1998,Article,exclude,Descriptive dental-anaesthesia series; no eligible drug comparison.
+22,EM71084743,2012,Conference Abstract,exclude,Cricoid-pressure crossover study in elective surgery.
+23,EM2042556801,2026,Article,exclude,Remimazolam versus propofol; wrong drug comparison.
+24,PM6670732,1983,Clinical Trial; English Abstract; Journal Article; Randomized Controlled Trial,exclude,Fentanyl/droperidol/atropine comparison; succinylcholine in all groups.
+25,EM2031029540,2024,Article,exclude,Snakebite management series; no eligible blocker comparison.
+26,PM35037125,2022,Journal Article,include,CURASMUR secondary report; blocker comparison and cardiac arrest. Link to #102.
+27,PM21846380,2011,Journal Article; Randomized Controlled Trial,include,Randomized rocuronium versus succinylcholine for emergent ICU intubation.
+28,EM2027599383,2023,Article,exclude,Clinical practice guideline; not an original comparative study.
+29,EM354514078,2009,Article,exclude,Obstetric population; diclofenac-patch comparison.
+30,EMNCT05010499,2021,Clinical Trial,exclude,Femoral versus fascia iliaca block; cisatracurium for induction.
+31,EM627853942,2019,Article,exclude,Spinal/epidural versus general/epidural anaesthesia.
+32,EM2018700060,2022,Article,exclude,Lidocaine versus fentanyl in elective surgery.
+33,EM27065952,1997,Review,exclude,Narrative review of cisatracurium.
+34,PM31804404,2020,"Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",exclude,Muscle relaxant versus spontaneous breathing; wrong comparison.
+35,EM23040753,1992,Article,exclude,Elective ophthalmic surgery; general versus local anaesthesia.
+36,PM9926179,1999,"Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",include,Randomized drug comparison; mixed elective/emergency surgery. Check separability.
+37,EM47534779,2007,Article,exclude,Airway-device evaluation in elective surgery.
+38,EM37455531,2003,Review,exclude,Narrative review of blockade and monitoring.
+39,PM41380422,2026,Journal Article,include,Adult ED cohort comparing both drugs; cardiac arrest within 1 hour.
+40,EM355784677,2010,Letter,unsure,No abstract; drugs/design unclear.
+41,EM2024131115,2023,Article,exclude,Costal margin block versus no block; wrong intervention.
+42,EM24372330,1994,Article,exclude,Anaesthetic techniques for oocyte aspiration; wrong comparison.
+43,EM2046655359,2026,Article,exclude,Acetaminophen/ibuprofen versus saline; wrong comparison.
+44,PM12067876,2002,"Clinical Trial; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",exclude,Cricoid-pressure crossover study in elective surgery.
+45,EM44885099,2006,Article,exclude,Genotype comparison; blocker is not a compared exposure.
+46,EM634008566,2020,Conference Abstract,exclude,COVID-19 microcirculation study; no eligible drug comparison.
+47,EM22840401,1991,Article,exclude,Other blockers studied; no rocuronium-succinylcholine comparison.
+48,EMNCT02839668,2016,Clinical Trial,exclude,Anaesthetic/lidocaine regimens; atracurium in all groups.
+49,PM39387758,2025,"Journal Article; Multicenter Study; Research Support, N.I.H., Extramural",include,ED/ICU drug comparison; severe complications. Verify listed harms at full text.
+50,PM11099426,2000,Comparative Study; Journal Article,include,ED comparative cohort; succinylcholine-related hyperkalemic QRS widening.
+51,EM2029495186,2024,Article,exclude,TAP block for routine cholecystectomy; wrong comparison.
+52,EM2036834863,2025,Article,exclude,Erector spinae versus serratus plane block; wrong comparison.
+53,EM72281245,2016,Conference Abstract,exclude,trace;  Conference abstract. Check full report for eligible harms.
+54,PM9842809,1998,"Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",exclude,"Pediatric-only emergency-surgery trial, stated in abstract conclusion."
+55,EM2007669946,2021,Article,exclude,Stylet comparison in elective surgery; rocuronium in all patients.
+56,EM46548309,2007,Article,exclude,Entropy predictor study; vecuronium in all patients.
+57,EM2034403260,2024,Article,exclude,Etomidate versus propofol in elective surgery.
+58,EM2013513848,2021,Article,exclude,Ventilation during prone positioning; not an intubating-drug comparison.
+59,EM2038453858,2025,Article,exclude,Pediatric elective-surgery airway-device comparison.
+60,PM26799349,2016,Journal Article,exclude,Nonrandomized comparison reporting mortality only; no eligible harm studied.
+61,PM2564715,1989,Clinical Trial; Comparative Study; Controlled Clinical Trial; Journal Article,exclude,Vecuronium/atracurium/succinylcholine comparison; no rocuronium arm.
+62,EM2036167540,2025,Article,exclude,Ciprofol versus saline for postoperative nausea; wrong comparison.
+63,PM21568699,2011,Comparative Study; Journal Article,exclude,Nonrandomized study of attempts/airway success only; no eligible harms.
+64,EM650691555,2026,Conference Abstract,exclude,Ketamine versus etomidate; blocker is not the compared exposure.
+65,EM33078454,2001,Editorial,exclude,Editorial.
+66,PM9443119,1998,Journal Article,exclude,Pediatric enteral-feeding study; wrong population and intervention.
+67,PM16243994,2005,Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,include,Randomized drug comparison in adults requiring emergent surgery.
+68,EM368009682,2012,Article,exclude,Descriptive drug-error incident series; no eligible blocker comparison.
+69,PM42414011,2026,Clinical Trial Protocol; Journal Article,exclude,Protocol compares rocuronium dose/ventilation bundles; no succinylcholine.
+70,PM24340990,2013,Clinical Trial; Journal Article,unsure,Allocation unclear; eligible harms not specified.
+71,EM369733266,2013,Article,exclude,Calcium versus placebo in elective CABG; pancuronium in both groups.
+72,PM39144416,2024,Journal Article,exclude,Oxygen/suction technique comparison; not a blocker comparison.
+73,PM35384375,2022,"Journal Article; Research Support, Non-U.S. Gov't",exclude,Myopathy diagnostic study; no intubating-drug comparison.
+74,PM23956709,2013,Journal Article,exclude,Opioid pretreatment comparison; rocuronium in all groups.
+75,EMNCT03547687,2018,Clinical Trial,exclude,Electrical muscle stimulation; wrong intervention.
+76,PM8494129,1993,Clinical Trial; Journal Article; Randomized Controlled Trial,exclude,Nitroglycerin versus placebo; succinylcholine in both groups.
+77,PM33485698,2021,"Journal Article; Observational Study; Research Support, N.I.H., Extramural",unsure,Awareness cohort; succinylcholine comparator and intubation-specific exposure unclear.
+78,EM2047368911,2026,Article,exclude,Pediatric sedation trial; wrong population and intervention.
+79,EM2018146735,2023,Article,exclude,Propofol versus desflurane; wrong comparison.
+80,EM2025064880,2023,Article,exclude,Norepinephrine versus phenylephrine; wrong comparison.
+81,EM631582075,2018,Conference Abstract,exclude,Single difficult-airway case report; no drug comparison.
+82,EM351115015,2008,Article,exclude,Airtraq versus Macintosh laryngoscope; wrong comparison.
+83,EM643294124,2024,Conference Abstract,exclude,NMB infusion versus none during proning; not the eligible RSI comparison.
+84,PM6640397,1983,Journal Article,exclude,Diazepam versus placebo; succinylcholine in both groups.
+85,EM36442913,2003,Article,exclude,Sevoflurane versus propofol induction; wrong comparison.
+86,PM19318297,2009,Journal Article; Randomized Controlled Trial,exclude,Ephedrine/priming with atracurium; no eligible drug comparison.
+87,EM29469213,1999,Letter,unsure,No abstract; original data unclear.
+88,EMNCT02400879,2015,Clinical Trial,exclude,Anaesthetic-regimen comparison; emergency surgery excluded.
+89,EM25041891,1995,Article,exclude,Single-regimen elective-surgery study; no eligible drug comparison.
+90,EM624841050,2018,Article,exclude,Supraglottic airway-device comparison in elective surgery.
+91,EM22010492,1991,Article,exclude,Neonatal pancuronium study; wrong population and comparison.
+92,EM2018292795,2022,Article,exclude,PEEP/recruitment comparison in elective bariatric surgery.
+93,EM2039324992,2025,Article,exclude,Recruitment-manoeuvre comparison in elective bariatric surgery.
+94,PM16211732,2005,Journal Article; Randomized Controlled Trial,include,Randomized drug comparison in adults having emergency surgery.
+95,EM359677586,2010,Article,exclude,Lidocaine versus placebo in elective surgery; cisatracurium used.
+96,EM71989227,2012,Conference Abstract,exclude,Single botulism case report; no drug comparison.
+97,EM600099901,2014,Article,exclude,Pediatric airway-device comparison.
+98,EM72049447,2015,Conference Abstract,exclude,Single aspergillosis case report; no drug comparison.
+99,PM22137512,2011,Comparative Study; Journal Article; Randomized Controlled Trial,exclude,Airway-device comparison; rocuronium in all groups.
+100,EM36040670,2002,Article,exclude,Tube-position diagnostic device; no blocker comparison.
+101,EM2034620761,2024,Article,exclude,Pediatric LMA insertion-technique trial.
+102,PM31846014,2019,"Comparative Study; Equivalence Trial; Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",include,Adult prehospital randomized trial (CURASMUR). Link secondary report #26.
+103,EMNCT04630717,2020,Clinical Trial,exclude,Hypnosis intervention in elective surgery; same blocker regimen.
+104,EM50966093,2010,Article,exclude,Smoking/sevoflurane washout study in elective surgery.
+105,EM607060167,2016,Short Survey,exclude,Case series and literature review; ineligible design.
+106,PM31276107,2019,Journal Article,exclude,Supraglottic airway-device comparison without muscle relaxants.
+107,EM40392419,2003,Article,exclude,Esmolol versus lignocaine; wrong drug comparison.
+108,EM2016608729,2021,Article,exclude,Pediatric caudal-analgesia comparison.
+109,PM29747958,2018,"Comparative Study; Journal Article; Multicenter Study; Observational Study; Research Support, U.S. Gov't, Non-P.H.S.",include,ED registry comparing both drugs; arrest/dysrhythmia/MH. Verify adult majority.
+110,EM2048934414,2026,Article,exclude,Cortisol/autonomic predictor study in elective surgery.
+111,PM32965903,2023,Study Guide; Book Chapter,exclude,Educational book chapter on myopathy; no original comparative data.
+112,EM362632236,2011,Letter,exclude,Pediatric propofol correspondence.
+113,EM2036018601,2025,Article,exclude,Single rabies case report; no drug comparison.
+114,PM21182564,2011,Comparative Study; Journal Article,exclude,Nonrandomized study of first-attempt success only; no eligible harms.
+115,EM2041059049,2025,Article,exclude,Paravertebral/local-analgesia protocol; wrong comparison.
+116,EM38252692,2004,Article,exclude,Intubation-position comparison; vecuronium in all patients.
+117,EM32055841,2001,Article,exclude,Pediatric anaesthetic-complication predictor study.
+118,EM2017517816,2022,Review,exclude,Review of drug reactions in critically ill children.
+119,PM29413725,2018,"Journal Article; Multicenter Study; Observational Study; Research Support, Non-U.S. Gov't",unsure,Bradycardia reported; rocuronium comparator and eligible cohort design unclear.

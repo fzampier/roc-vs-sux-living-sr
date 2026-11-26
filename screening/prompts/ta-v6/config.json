@@ -1,0 +1,39 @@
+{
+  "version": "ta-v6",
+  "readers": {
+    "glm": {
+      "provider": "zai",
+      "model": "glm-5.3",
+      "params": {
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        }
+      },
+      "max_tokens": 4000,
+      "retry_max_tokens": 8000
+    },
+    "luna": {
+      "provider": "openai",
+      "model": "gpt-6-luna",
+      "params": {
+        "response_format": {
+          "type": "json_object"
+        }
+      },
+      "max_tokens_param": "max_completion_tokens",
+      "max_tokens": 4000,
+      "retry_max_tokens": 8000
+    }
+  },
+  "claude": {
+    "runs_in": "Claude Code session (no API)",
+    "model": "claude-opus-5-5",
+    "stages": {
+      "claude-reader": "calibration set only; reader_system.md",
+      "adjudicator": "reader_system.md + adjudicator_addendum.md"
+    },
+    "instructions": "claude_code.md"
+  },
+  "notes": "ta-v6 calibrates GPT 6-Luna (`gpt-6-luna`, OpenAI) as a candidate third reader under the trigger pre-specified on 2026-10-04 (changes log). The glm entry repeats ta-v5's GLM 5.3 settings only because a prompt configures two readers. gpt-6-luna is a reasoning model: it rejects max_tokens (max_completion_tokens instead, which includes reasoning tokens) and any temperature other than the default 1 (API responses, 2026-10-04), and it returns no system_fingerprint. Criteria text identical to ta-v1; claude_code.md differs only in the folder name."
+}

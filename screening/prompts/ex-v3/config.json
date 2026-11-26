@@ -1,0 +1,14 @@
+{
+  "version": "ex-v3",
+  "readers": {
+    "sol": {"provider": "openai", "model": "gpt-6.1-sol", "params": {"response_format": {"type": "json_object"}},
+            "max_tokens_param": "max_completion_tokens", "max_tokens": 16000, "retry_max_tokens": 32000},
+    "kimi": {"provider": "moonshot", "model": "kimi-k3", "params": {"response_format": {"type": "json_object"}},
+             "max_tokens": 32000, "retry_max_tokens": 64000}
+  },
+  "images": {"tool": "pdftoppm (poppler 26.10.0)", "dpi": 150, "format": "png"},
+  "claude": {"runs_in": "Claude Code session (no API)", "model": "claude-opus-5-5",
+             "stages": {"adjudicator": "reader_system.md + <stratum>_<part>.md + adjudicator_addendum.md"},
+             "instructions": "claude_code.md"},
+  "notes": "ex-v2 with Kimi 3.0 in DeepSeek's place: DeepSeek V4.1 Flash failed the extraction gate (80.1% field agreement; screening/extraction/gate.md) and FGZ chose Kimi 3.0 (2026-10-14; GLM 5.3 takes no images, screening/extraction/image-check/). Reader texts are ex-v2's, byte for byte; claude_code.md differs only in the folder name; Sol's settings are unchanged. Kimi takes only the default temperature (changes log 2026-10-01), so none is set; its output budget is DeepSeek's in ex-v2 (32,000 tokens, 64,000 on retry). Kimi re-extracts the 8 gate studies (run screening/runs/ex-v3) and is scored on the data SF verified; then Sol and Kimi read the other 9 studies."
+}

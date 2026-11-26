@@ -1,0 +1,120 @@
+order,record_id,year,pub_type,decision,note
+1,EM72294335,2015,Conference Abstract,exclude,This is a survey study of trainees - does not compare the two drugs
+2,EMNCT04802122,2021,Clinical Trial,exclude,Does not study NMBs
+3,PM19429669,2009,Journal Article; Randomized Controlled Trial,exclude,Does not include NMBs
+4,EM2004186351,2020,Article,exclude,Does not study NMBs
+5,PM2531457,1989,Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,exclude,Does not study NMBs
+6,EM2022034275,2022,Article,exclude,
+7,EM2032643623,2024,Article,exclude,
+8,EM25025379,1995,Article,exclude,Does not study roc vs sux
+9,EM32014131,2001,Article,exclude,
+10,EMNCT04426617,2020,Clinical Trial,exclude,
+11,PM35866657,2022,"Journal Article; Multicenter Study; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't",exclude,
+12,PM2932041,1985,Clinical Trial; Comparative Study; Letter,exclude,
+13,EM23240723,1993,Article,exclude,
+14,EMNCT03213392,2017,Clinical Trial,exclude,
+15,EMNCT02056288,2014,Clinical Trial,exclude,
+16,PM21804625,2011,Comparative Study; Journal Article; Randomized Controlled Trial,exclude,
+17,PM33441534,2021,Comparative Study; Journal Article,include,Comparative study; likely adults; ER patients means non-elective; direct roc vs sux comparison; includes harms
+18,EM2038767145,2025,Article,exclude,
+19,PM38019685,2024,Comparative Study; Journal Article; Observational Study,include,Comparative study (retrospective) directly for emergent intubations comparing roc vs sux
+20,PM23646240,2013,Journal Article,exclude,
+21,EM28518802,1998,Article,exclude,
+22,EM71084743,2012,Conference Abstract,exclude,
+23,EM2042556801,2026,Article,exclude,
+24,PM6670732,1983,Clinical Trial; English Abstract; Journal Article; Randomized Controlled Trial,exclude,
+25,EM2031029540,2024,Article,exclude,
+26,PM35037125,2022,Journal Article,include,Roc vs sux; secondary analysis of RCT; emergent out of hospital settings; focuses on harm (peri-intubation arrest)
+27,PM21846380,2011,Journal Article; Randomized Controlled Trial,include,"RCT, sux vs roc for ICU patients; adult patients"
+28,EM2027599383,2023,Article,exclude,
+29,EM354514078,2009,Article,exclude,
+30,EMNCT05010499,2021,Clinical Trial,exclude,
+31,EM627853942,2019,Article,exclude,
+32,EM2018700060,2022,Article,exclude,
+33,EM27065952,1997,Review,exclude,
+34,PM31804404,2020,"Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",exclude,
+35,EM23040753,1992,Article,exclude,
+36,PM9926179,1999,"Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",include,"RCT comparing sux, and roc at different doses; in the OR for both ELECTIVE and EMERGENCY patients"
+37,EM47534779,2007,Article,exclude,
+38,EM37455531,2003,Review,exclude,
+39,PM41380422,2026,Journal Article,include,"Meets population, setting, comparison criteria. Focuses on harm (hyperkalemia). Adult patients."
+40,EM355784677,2010,Letter,exclude,
+41,EM2024131115,2023,Article,exclude,
+42,EM24372330,1994,Article,exclude,
+43,EM2046655359,2026,Article,exclude,
+44,PM12067876,2002,"Clinical Trial; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",exclude,
+45,EM44885099,2006,Article,exclude,
+46,EM634008566,2020,Conference Abstract,exclude,
+47,EM22840401,1991,Article,exclude,
+48,EMNCT02839668,2016,Clinical Trial,exclude,
+49,PM39387758,2025,"Journal Article; Multicenter Study; Research Support, N.I.H., Extramural",include,"Secondary analysis of RCTs, compares roc and sux, adult population, emergency population"
+50,PM11099426,2000,Comparative Study; Journal Article,include,"ER patients, roc vs sux direct comparison, prospective cohort study"
+51,EM2029495186,2024,Article,exclude,
+52,EM2036834863,2025,Article,exclude,
+53,EM72281245,2016,Conference Abstract,exclude,Conference abstract
+54,PM9842809,1998,"Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",exclude,Population is pediatrics
+55,EM2007669946,2021,Article,exclude,
+56,EM46548309,2007,Article,exclude,
+57,EM2034403260,2024,Article,exclude,
+58,EM2013513848,2021,Article,exclude,
+59,EM2038453858,2025,Article,exclude,
+60,PM26799349,2016,Journal Article,unsure,Harm specified is mortality; unclear if it looks at the listed harms. Should be looked in more detail.
+61,PM2564715,1989,Clinical Trial; Comparative Study; Controlled Clinical Trial; Journal Article,exclude,Does not include sux or roc
+62,EM2036167540,2025,Article,exclude,
+63,PM21568699,2011,Comparative Study; Journal Article,unsure,"Retrospective study looking at roc vs sux; unclear which harms were analyzed, based on abstract, just looked at first pass success"
+64,EM650691555,2026,Conference Abstract,exclude,
+65,EM33078454,2001,Editorial,exclude,
+66,PM9443119,1998,Journal Article,exclude,
+67,PM16243994,2005,Clinical Trial; Comparative Study; Journal Article; Randomized Controlled Trial,include,RCT that directly compares roc vs sux in adult patients for emergency situations
+68,EM368009682,2012,Article,exclude,
+69,PM42414011,2026,Clinical Trial Protocol; Journal Article,exclude,Does not look at sux
+70,PM24340990,2013,Clinical Trial; Journal Article,include,RCT looking at adult patients comparing sux and roc for intubation conditions
+71,EM369733266,2013,Article,exclude,
+72,PM39144416,2024,Journal Article,exclude,
+73,PM35384375,2022,"Journal Article; Research Support, Non-U.S. Gov't",exclude,
+74,PM23956709,2013,Journal Article,exclude,
+75,EMNCT03547687,2018,Clinical Trial,exclude,
+76,PM8494129,1993,Clinical Trial; Journal Article; Randomized Controlled Trial,exclude,
+77,PM33485698,2021,"Journal Article; Observational Study; Research Support, N.I.H., Extramural",exclude,
+78,EM2047368911,2026,Article,exclude,
+79,EM2018146735,2023,Article,exclude,
+80,EM2025064880,2023,Article,exclude,
+81,EM631582075,2018,Conference Abstract,exclude,
+82,EM351115015,2008,Article,exclude,
+83,EM643294124,2024,Conference Abstract,exclude,
+84,PM6640397,1983,Journal Article,exclude,
+85,EM36442913,2003,Article,exclude,
+86,PM19318297,2009,Journal Article; Randomized Controlled Trial,exclude,
+87,EM29469213,1999,Letter,exclude,
+88,EMNCT02400879,2015,Clinical Trial,exclude,
+89,EM25041891,1995,Article,exclude,
+90,EM624841050,2018,Article,exclude,
+91,EM22010492,1991,Article,exclude,
+92,EM2018292795,2022,Article,exclude,
+93,EM2039324992,2025,Article,exclude,
+94,PM16211732,2005,Journal Article; Randomized Controlled Trial,include,"Adults, roc vs sux, emergency cases, RCT"
+95,EM359677586,2010,Article,exclude,
+96,EM71989227,2012,Conference Abstract,exclude,
+97,EM600099901,2014,Article,exclude,
+98,EM72049447,2015,Conference Abstract,exclude,
+99,PM22137512,2011,Comparative Study; Journal Article; Randomized Controlled Trial,exclude,
+100,EM36040670,2002,Article,exclude,
+101,EM2034620761,2024,Article,exclude,
+102,PM31846014,2019,"Comparative Study; Equivalence Trial; Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, Non-U.S. Gov't",include,"RCT, comparitive study of sux vs roc in emergency out of hospital patients, and harm analyzed"
+103,EMNCT04630717,2020,Clinical Trial,exclude,
+104,EM50966093,2010,Article,exclude,
+105,EM607060167,2016,Short Survey,exclude,
+106,PM31276107,2019,Journal Article,exclude,
+107,EM40392419,2003,Article,exclude,
+108,EM2016608729,2021,Article,exclude,
+109,PM29747958,2018,"Comparative Study; Journal Article; Multicenter Study; Observational Study; Research Support, U.S. Gov't, Non-P.H.S.",include,"Comparative study; compares roc and sux; likely includes majority adult patients (>16 in this study), looks at harm"
+110,EM2048934414,2026,Article,exclude,
+111,PM32965903,2023,Study Guide; Book Chapter,exclude,
+112,EM362632236,2011,Letter,exclude,
+113,EM2036018601,2025,Article,exclude,
+114,PM21182564,2011,Comparative Study; Journal Article,unsure,Unclear if it looked at harms
+115,EM2041059049,2025,Article,exclude,
+116,EM38252692,2004,Article,exclude,
+117,EM32055841,2001,Article,exclude,
+118,EM2017517816,2022,Review,exclude,
+119,PM29413725,2018,"Journal Article; Multicenter Study; Observational Study; Research Support, Non-U.S. Gov't",exclude,

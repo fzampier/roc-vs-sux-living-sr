@@ -1,0 +1,281 @@
+tool,group,result,study,outcome,column,column_title,judgement
+rob2,Primary analyses,CURASMUR: First-attempt intubation success,curasmur,first_attempt_success,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,CURASMUR: First-attempt intubation success,curasmur,first_attempt_success,D2,D2: Bias due to deviations from intended interventions,Low
+rob2,Primary analyses,CURASMUR: First-attempt intubation success,curasmur,first_attempt_success,D3,D3: Bias due to missing outcome data,Low
+rob2,Primary analyses,CURASMUR: First-attempt intubation success,curasmur,first_attempt_success,D4,D4: Bias in measurement of the outcome,Low
+rob2,Primary analyses,CURASMUR: First-attempt intubation success,curasmur,first_attempt_success,D5,D5: Bias in selection of the reported result,Low
+rob2,Primary analyses,CURASMUR: First-attempt intubation success,curasmur,first_attempt_success,Overall,Overall,Low
+rob2,Primary analyses,CURASMUR: Peri-intubation cardiac arrest,curasmur,cardiac_arrest,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,CURASMUR: Peri-intubation cardiac arrest,curasmur,cardiac_arrest,D2,D2: Bias due to deviations from intended interventions,Low
+rob2,Primary analyses,CURASMUR: Peri-intubation cardiac arrest,curasmur,cardiac_arrest,D3,D3: Bias due to missing outcome data,Low
+rob2,Primary analyses,CURASMUR: Peri-intubation cardiac arrest,curasmur,cardiac_arrest,D4,D4: Bias in measurement of the outcome,Low
+rob2,Primary analyses,CURASMUR: Peri-intubation cardiac arrest,curasmur,cardiac_arrest,D5,D5: Bias in selection of the reported result,Low
+rob2,Primary analyses,CURASMUR: Peri-intubation cardiac arrest,curasmur,cardiac_arrest,Overall,Overall,Low
+rob2,Primary analyses,CURASMUR: Any hypoxaemia or desaturation,curasmur,any_hypoxaemia,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,CURASMUR: Any hypoxaemia or desaturation,curasmur,any_hypoxaemia,D2,D2: Bias due to deviations from intended interventions,Low
+rob2,Primary analyses,CURASMUR: Any hypoxaemia or desaturation,curasmur,any_hypoxaemia,D3,D3: Bias due to missing outcome data,Low
+rob2,Primary analyses,CURASMUR: Any hypoxaemia or desaturation,curasmur,any_hypoxaemia,D4,D4: Bias in measurement of the outcome,Low
+rob2,Primary analyses,CURASMUR: Any hypoxaemia or desaturation,curasmur,any_hypoxaemia,D5,D5: Bias in selection of the reported result,Low
+rob2,Primary analyses,CURASMUR: Any hypoxaemia or desaturation,curasmur,any_hypoxaemia,Overall,Overall,Low
+rob2,Primary analyses,CURASMUR: Hypotension or cardiovascular collapse,curasmur,hypotension,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,CURASMUR: Hypotension or cardiovascular collapse,curasmur,hypotension,D2,D2: Bias due to deviations from intended interventions,Low
+rob2,Primary analyses,CURASMUR: Hypotension or cardiovascular collapse,curasmur,hypotension,D3,D3: Bias due to missing outcome data,Low
+rob2,Primary analyses,CURASMUR: Hypotension or cardiovascular collapse,curasmur,hypotension,D4,D4: Bias in measurement of the outcome,Low
+rob2,Primary analyses,CURASMUR: Hypotension or cardiovascular collapse,curasmur,hypotension,D5,D5: Bias in selection of the reported result,Low
+rob2,Primary analyses,CURASMUR: Hypotension or cardiovascular collapse,curasmur,hypotension,Overall,Overall,Low
+rob2,Primary analyses,CURASMUR: Bradycardia or arrhythmia,curasmur,bradycardia_arrhythmia,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,CURASMUR: Bradycardia or arrhythmia,curasmur,bradycardia_arrhythmia,D2,D2: Bias due to deviations from intended interventions,Low
+rob2,Primary analyses,CURASMUR: Bradycardia or arrhythmia,curasmur,bradycardia_arrhythmia,D3,D3: Bias due to missing outcome data,Low
+rob2,Primary analyses,CURASMUR: Bradycardia or arrhythmia,curasmur,bradycardia_arrhythmia,D4,D4: Bias in measurement of the outcome,Low
+rob2,Primary analyses,CURASMUR: Bradycardia or arrhythmia,curasmur,bradycardia_arrhythmia,D5,D5: Bias in selection of the reported result,Low
+rob2,Primary analyses,CURASMUR: Bradycardia or arrhythmia,curasmur,bradycardia_arrhythmia,Overall,Overall,Low
+rob2,Primary analyses,CURASMUR: Aspiration,curasmur,aspiration,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,CURASMUR: Aspiration,curasmur,aspiration,D2,D2: Bias due to deviations from intended interventions,Low
+rob2,Primary analyses,CURASMUR: Aspiration,curasmur,aspiration,D3,D3: Bias due to missing outcome data,Low
+rob2,Primary analyses,CURASMUR: Aspiration,curasmur,aspiration,D4,D4: Bias in measurement of the outcome,Some concerns
+rob2,Primary analyses,CURASMUR: Aspiration,curasmur,aspiration,D5,D5: Bias in selection of the reported result,Low
+rob2,Primary analyses,CURASMUR: Aspiration,curasmur,aspiration,Overall,Overall,Some concerns
+rob2,Primary analyses,CURASMUR: Failed intubation requiring a rescue airway,curasmur,failed_intubation_rescue,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,CURASMUR: Failed intubation requiring a rescue airway,curasmur,failed_intubation_rescue,D2,D2: Bias due to deviations from intended interventions,Low
+rob2,Primary analyses,CURASMUR: Failed intubation requiring a rescue airway,curasmur,failed_intubation_rescue,D3,D3: Bias due to missing outcome data,Low
+rob2,Primary analyses,CURASMUR: Failed intubation requiring a rescue airway,curasmur,failed_intubation_rescue,D4,D4: Bias in measurement of the outcome,Low
+rob2,Primary analyses,CURASMUR: Failed intubation requiring a rescue airway,curasmur,failed_intubation_rescue,D5,D5: Bias in selection of the reported result,Low
+rob2,Primary analyses,CURASMUR: Failed intubation requiring a rescue airway,curasmur,failed_intubation_rescue,Overall,Overall,Low
+rob2,Primary analyses,Marsch 2011: First-attempt intubation success,marsch2011,first_attempt_success,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,Marsch 2011: First-attempt intubation success,marsch2011,first_attempt_success,D2,D2: Bias due to deviations from intended interventions,Some concerns
+rob2,Primary analyses,Marsch 2011: First-attempt intubation success,marsch2011,first_attempt_success,D3,D3: Bias due to missing outcome data,Low
+rob2,Primary analyses,Marsch 2011: First-attempt intubation success,marsch2011,first_attempt_success,D4,D4: Bias in measurement of the outcome,Low
+rob2,Primary analyses,Marsch 2011: First-attempt intubation success,marsch2011,first_attempt_success,D5,D5: Bias in selection of the reported result,Low
+rob2,Primary analyses,Marsch 2011: First-attempt intubation success,marsch2011,first_attempt_success,Overall,Overall,Some concerns
+rob2,Primary analyses,Marsch 2011: Mortality (closest to 28 days),marsch2011,mortality,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,Marsch 2011: Mortality (closest to 28 days),marsch2011,mortality,D2,D2: Bias due to deviations from intended interventions,Some concerns
+rob2,Primary analyses,Marsch 2011: Mortality (closest to 28 days),marsch2011,mortality,D3,D3: Bias due to missing outcome data,Low
+rob2,Primary analyses,Marsch 2011: Mortality (closest to 28 days),marsch2011,mortality,D4,D4: Bias in measurement of the outcome,Low
+rob2,Primary analyses,Marsch 2011: Mortality (closest to 28 days),marsch2011,mortality,D5,D5: Bias in selection of the reported result,Low
+rob2,Primary analyses,Marsch 2011: Mortality (closest to 28 days),marsch2011,mortality,Overall,Overall,Some concerns
+rob2,Primary analyses,Marsch 2011: Peri-intubation cardiac arrest,marsch2011,cardiac_arrest,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,Marsch 2011: Peri-intubation cardiac arrest,marsch2011,cardiac_arrest,D2,D2: Bias due to deviations from intended interventions,Some concerns
+rob2,Primary analyses,Marsch 2011: Peri-intubation cardiac arrest,marsch2011,cardiac_arrest,D3,D3: Bias due to missing outcome data,Low
+rob2,Primary analyses,Marsch 2011: Peri-intubation cardiac arrest,marsch2011,cardiac_arrest,D4,D4: Bias in measurement of the outcome,Low
+rob2,Primary analyses,Marsch 2011: Peri-intubation cardiac arrest,marsch2011,cardiac_arrest,D5,D5: Bias in selection of the reported result,Low
+rob2,Primary analyses,Marsch 2011: Peri-intubation cardiac arrest,marsch2011,cardiac_arrest,Overall,Overall,Some concerns
+rob2,Primary analyses,Marsch 2011: Severe hypoxaemia (SpO2 80% or less),marsch2011,severe_hypoxaemia,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,Marsch 2011: Severe hypoxaemia (SpO2 80% or less),marsch2011,severe_hypoxaemia,D2,D2: Bias due to deviations from intended interventions,Some concerns
+rob2,Primary analyses,Marsch 2011: Severe hypoxaemia (SpO2 80% or less),marsch2011,severe_hypoxaemia,D3,D3: Bias due to missing outcome data,Some concerns
+rob2,Primary analyses,Marsch 2011: Severe hypoxaemia (SpO2 80% or less),marsch2011,severe_hypoxaemia,D4,D4: Bias in measurement of the outcome,Low
+rob2,Primary analyses,Marsch 2011: Severe hypoxaemia (SpO2 80% or less),marsch2011,severe_hypoxaemia,D5,D5: Bias in selection of the reported result,Low
+rob2,Primary analyses,Marsch 2011: Severe hypoxaemia (SpO2 80% or less),marsch2011,severe_hypoxaemia,Overall,Overall,Some concerns
+rob2,Primary analyses,Marsch 2011: Any hypoxaemia or desaturation,marsch2011,any_hypoxaemia,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,Marsch 2011: Any hypoxaemia or desaturation,marsch2011,any_hypoxaemia,D2,D2: Bias due to deviations from intended interventions,Some concerns
+rob2,Primary analyses,Marsch 2011: Any hypoxaemia or desaturation,marsch2011,any_hypoxaemia,D3,D3: Bias due to missing outcome data,Some concerns
+rob2,Primary analyses,Marsch 2011: Any hypoxaemia or desaturation,marsch2011,any_hypoxaemia,D4,D4: Bias in measurement of the outcome,Low
+rob2,Primary analyses,Marsch 2011: Any hypoxaemia or desaturation,marsch2011,any_hypoxaemia,D5,D5: Bias in selection of the reported result,Low
+rob2,Primary analyses,Marsch 2011: Any hypoxaemia or desaturation,marsch2011,any_hypoxaemia,Overall,Overall,Some concerns
+rob2,Primary analyses,Marsch 2011: Hypotension or cardiovascular collapse,marsch2011,hypotension,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,Marsch 2011: Hypotension or cardiovascular collapse,marsch2011,hypotension,D2,D2: Bias due to deviations from intended interventions,Some concerns
+rob2,Primary analyses,Marsch 2011: Hypotension or cardiovascular collapse,marsch2011,hypotension,D3,D3: Bias due to missing outcome data,Low
+rob2,Primary analyses,Marsch 2011: Hypotension or cardiovascular collapse,marsch2011,hypotension,D4,D4: Bias in measurement of the outcome,Some concerns
+rob2,Primary analyses,Marsch 2011: Hypotension or cardiovascular collapse,marsch2011,hypotension,D5,D5: Bias in selection of the reported result,Some concerns
+rob2,Primary analyses,Marsch 2011: Hypotension or cardiovascular collapse,marsch2011,hypotension,Overall,Overall,Some concerns
+rob2,Primary analyses,Marsch 2011: Bradycardia or arrhythmia,marsch2011,bradycardia_arrhythmia,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,Marsch 2011: Bradycardia or arrhythmia,marsch2011,bradycardia_arrhythmia,D2,D2: Bias due to deviations from intended interventions,Some concerns
+rob2,Primary analyses,Marsch 2011: Bradycardia or arrhythmia,marsch2011,bradycardia_arrhythmia,D3,D3: Bias due to missing outcome data,Low
+rob2,Primary analyses,Marsch 2011: Bradycardia or arrhythmia,marsch2011,bradycardia_arrhythmia,D4,D4: Bias in measurement of the outcome,Low
+rob2,Primary analyses,Marsch 2011: Bradycardia or arrhythmia,marsch2011,bradycardia_arrhythmia,D5,D5: Bias in selection of the reported result,Low
+rob2,Primary analyses,Marsch 2011: Bradycardia or arrhythmia,marsch2011,bradycardia_arrhythmia,Overall,Overall,Some concerns
+rob2,Primary analyses,Marsch 2011: Aspiration,marsch2011,aspiration,D1,D1: Bias arising from the randomization process,Low
+rob2,Primary analyses,Marsch 2011: Aspiration,marsch2011,aspiration,D2,D2: Bias due to deviations from intended interventions,Some concerns
+rob2,Primary analyses,Marsch 2011: Aspiration,marsch2011,aspiration,D3,D3: Bias due to missing outcome data,Low
+rob2,Primary analyses,Marsch 2011: Aspiration,marsch2011,aspiration,D4,D4: Bias in measurement of the outcome,Low
+rob2,Primary analyses,Marsch 2011: Aspiration,marsch2011,aspiration,D5,D5: Bias in selection of the reported result,Low
+rob2,Primary analyses,Marsch 2011: Aspiration,marsch2011,aspiration,Overall,Overall,Some concerns
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: First-attempt intubation success,larsen2005,first_attempt_success,D1,D1: Bias arising from the randomization process,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: First-attempt intubation success,larsen2005,first_attempt_success,D2,D2: Bias due to deviations from intended interventions,Some concerns
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: First-attempt intubation success,larsen2005,first_attempt_success,D3,D3: Bias due to missing outcome data,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: First-attempt intubation success,larsen2005,first_attempt_success,D4,D4: Bias in measurement of the outcome,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: First-attempt intubation success,larsen2005,first_attempt_success,D5,D5: Bias in selection of the reported result,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: First-attempt intubation success,larsen2005,first_attempt_success,Overall,Overall,Some concerns
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Hypotension or cardiovascular collapse,larsen2005,hypotension,D1,D1: Bias arising from the randomization process,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Hypotension or cardiovascular collapse,larsen2005,hypotension,D2,D2: Bias due to deviations from intended interventions,Some concerns
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Hypotension or cardiovascular collapse,larsen2005,hypotension,D3,D3: Bias due to missing outcome data,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Hypotension or cardiovascular collapse,larsen2005,hypotension,D4,D4: Bias in measurement of the outcome,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Hypotension or cardiovascular collapse,larsen2005,hypotension,D5,D5: Bias in selection of the reported result,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Hypotension or cardiovascular collapse,larsen2005,hypotension,Overall,Overall,Some concerns
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Bradycardia or arrhythmia,larsen2005,bradycardia_arrhythmia,D1,D1: Bias arising from the randomization process,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Bradycardia or arrhythmia,larsen2005,bradycardia_arrhythmia,D2,D2: Bias due to deviations from intended interventions,Some concerns
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Bradycardia or arrhythmia,larsen2005,bradycardia_arrhythmia,D3,D3: Bias due to missing outcome data,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Bradycardia or arrhythmia,larsen2005,bradycardia_arrhythmia,D4,D4: Bias in measurement of the outcome,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Bradycardia or arrhythmia,larsen2005,bradycardia_arrhythmia,D5,D5: Bias in selection of the reported result,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Bradycardia or arrhythmia,larsen2005,bradycardia_arrhythmia,Overall,Overall,Some concerns
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Failed intubation requiring a rescue airway,larsen2005,failed_intubation_rescue,D1,D1: Bias arising from the randomization process,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Failed intubation requiring a rescue airway,larsen2005,failed_intubation_rescue,D2,D2: Bias due to deviations from intended interventions,Some concerns
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Failed intubation requiring a rescue airway,larsen2005,failed_intubation_rescue,D3,D3: Bias due to missing outcome data,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Failed intubation requiring a rescue airway,larsen2005,failed_intubation_rescue,D4,D4: Bias in measurement of the outcome,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Failed intubation requiring a rescue airway,larsen2005,failed_intubation_rescue,D5,D5: Bias in selection of the reported result,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Failed intubation requiring a rescue airway,larsen2005,failed_intubation_rescue,Overall,Overall,Some concerns
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Awareness with paralysis,larsen2005,awareness,D1,D1: Bias arising from the randomization process,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Awareness with paralysis,larsen2005,awareness,D2,D2: Bias due to deviations from intended interventions,Some concerns
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Awareness with paralysis,larsen2005,awareness,D3,D3: Bias due to missing outcome data,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Awareness with paralysis,larsen2005,awareness,D4,D4: Bias in measurement of the outcome,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Awareness with paralysis,larsen2005,awareness,D5,D5: Bias in selection of the reported result,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Larsen 2005: Awareness with paralysis,larsen2005,awareness,Overall,Overall,Some concerns
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: First-attempt intubation success,sluga2005,first_attempt_success,D1,D1: Bias arising from the randomization process,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: First-attempt intubation success,sluga2005,first_attempt_success,D2,D2: Bias due to deviations from intended interventions,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: First-attempt intubation success,sluga2005,first_attempt_success,D3,D3: Bias due to missing outcome data,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: First-attempt intubation success,sluga2005,first_attempt_success,D4,D4: Bias in measurement of the outcome,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: First-attempt intubation success,sluga2005,first_attempt_success,D5,D5: Bias in selection of the reported result,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: First-attempt intubation success,sluga2005,first_attempt_success,Overall,Overall,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: Any hypoxaemia or desaturation,sluga2005,any_hypoxaemia,D1,D1: Bias arising from the randomization process,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: Any hypoxaemia or desaturation,sluga2005,any_hypoxaemia,D2,D2: Bias due to deviations from intended interventions,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: Any hypoxaemia or desaturation,sluga2005,any_hypoxaemia,D3,D3: Bias due to missing outcome data,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: Any hypoxaemia or desaturation,sluga2005,any_hypoxaemia,D4,D4: Bias in measurement of the outcome,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: Any hypoxaemia or desaturation,sluga2005,any_hypoxaemia,D5,D5: Bias in selection of the reported result,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: Any hypoxaemia or desaturation,sluga2005,any_hypoxaemia,Overall,Overall,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: Failed intubation requiring a rescue airway,sluga2005,failed_intubation_rescue,D1,D1: Bias arising from the randomization process,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: Failed intubation requiring a rescue airway,sluga2005,failed_intubation_rescue,D2,D2: Bias due to deviations from intended interventions,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: Failed intubation requiring a rescue airway,sluga2005,failed_intubation_rescue,D3,D3: Bias due to missing outcome data,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: Failed intubation requiring a rescue airway,sluga2005,failed_intubation_rescue,D4,D4: Bias in measurement of the outcome,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: Failed intubation requiring a rescue airway,sluga2005,failed_intubation_rescue,D5,D5: Bias in selection of the reported result,Low
+rob2,Sensitivity analysis 1 only (emergency-surgery trials),Sluga 2005: Failed intubation requiring a rescue airway,sluga2005,failed_intubation_rescue,Overall,Overall,Low
+rob2,"Reported beside the analysis, not pooled",CURASMUR: Mortality (closest to 28 days),curasmur,mortality,D1,D1: Bias arising from the randomization process,Low
+rob2,"Reported beside the analysis, not pooled",CURASMUR: Mortality (closest to 28 days),curasmur,mortality,D2,D2: Bias due to deviations from intended interventions,Low
+rob2,"Reported beside the analysis, not pooled",CURASMUR: Mortality (closest to 28 days),curasmur,mortality,D3,D3: Bias due to missing outcome data,Low
+rob2,"Reported beside the analysis, not pooled",CURASMUR: Mortality (closest to 28 days),curasmur,mortality,D4,D4: Bias in measurement of the outcome,Low
+rob2,"Reported beside the analysis, not pooled",CURASMUR: Mortality (closest to 28 days),curasmur,mortality,D5,D5: Bias in selection of the reported result,Low
+rob2,"Reported beside the analysis, not pooled",CURASMUR: Mortality (closest to 28 days),curasmur,mortality,Overall,Overall,Low
+robins,Narrative synthesis,April 2018: Peri-intubation cardiac arrest,april2018,cardiac_arrest,Triage,Triage,Proceed
+robins,Narrative synthesis,April 2018: Peri-intubation cardiac arrest,april2018,cardiac_arrest,D1,D1: Bias due to confounding,Serious
+robins,Narrative synthesis,April 2018: Peri-intubation cardiac arrest,april2018,cardiac_arrest,D2,D2: Bias in classification of interventions,Low
+robins,Narrative synthesis,April 2018: Peri-intubation cardiac arrest,april2018,cardiac_arrest,D3,D3: Bias in selection of participants into the study (or into the analysis),Low
+robins,Narrative synthesis,April 2018: Peri-intubation cardiac arrest,april2018,cardiac_arrest,D4,D4: Bias due to missing data,Moderate
+robins,Narrative synthesis,April 2018: Peri-intubation cardiac arrest,april2018,cardiac_arrest,D5,D5: Bias in measurement of the outcome,Low
+robins,Narrative synthesis,April 2018: Peri-intubation cardiac arrest,april2018,cardiac_arrest,D6,D6: Bias in selection of the reported result,Moderate
+robins,Narrative synthesis,April 2018: Peri-intubation cardiac arrest,april2018,cardiac_arrest,Overall,Overall,Serious
+robins,Narrative synthesis,April 2018: Bradycardia or arrhythmia,april2018,bradycardia_arrhythmia,Triage,Triage,Proceed
+robins,Narrative synthesis,April 2018: Bradycardia or arrhythmia,april2018,bradycardia_arrhythmia,D1,D1: Bias due to confounding,Serious
+robins,Narrative synthesis,April 2018: Bradycardia or arrhythmia,april2018,bradycardia_arrhythmia,D2,D2: Bias in classification of interventions,Low
+robins,Narrative synthesis,April 2018: Bradycardia or arrhythmia,april2018,bradycardia_arrhythmia,D3,D3: Bias in selection of participants into the study (or into the analysis),Low
+robins,Narrative synthesis,April 2018: Bradycardia or arrhythmia,april2018,bradycardia_arrhythmia,D4,D4: Bias due to missing data,Moderate
+robins,Narrative synthesis,April 2018: Bradycardia or arrhythmia,april2018,bradycardia_arrhythmia,D5,D5: Bias in measurement of the outcome,Moderate
+robins,Narrative synthesis,April 2018: Bradycardia or arrhythmia,april2018,bradycardia_arrhythmia,D6,D6: Bias in selection of the reported result,Moderate
+robins,Narrative synthesis,April 2018: Bradycardia or arrhythmia,april2018,bradycardia_arrhythmia,Overall,Overall,Serious
+robins,Narrative synthesis,April 2018: Malignant hyperthermia,april2018,malignant_hyperthermia,Triage,Triage,Critical
+robins,Narrative synthesis,April 2018: Malignant hyperthermia,april2018,malignant_hyperthermia,D1,D1: Bias due to confounding,Not assessed (Critical at triage)
+robins,Narrative synthesis,April 2018: Malignant hyperthermia,april2018,malignant_hyperthermia,D2,D2: Bias in classification of interventions,Not assessed (Critical at triage)
+robins,Narrative synthesis,April 2018: Malignant hyperthermia,april2018,malignant_hyperthermia,D3,D3: Bias in selection of participants into the study (or into the analysis),Not assessed (Critical at triage)
+robins,Narrative synthesis,April 2018: Malignant hyperthermia,april2018,malignant_hyperthermia,D4,D4: Bias due to missing data,Not assessed (Critical at triage)
+robins,Narrative synthesis,April 2018: Malignant hyperthermia,april2018,malignant_hyperthermia,D5,D5: Bias in measurement of the outcome,Not assessed (Critical at triage)
+robins,Narrative synthesis,April 2018: Malignant hyperthermia,april2018,malignant_hyperthermia,D6,D6: Bias in selection of the reported result,Not assessed (Critical at triage)
+robins,Narrative synthesis,April 2018: Malignant hyperthermia,april2018,malignant_hyperthermia,Overall,Overall,Critical
+robins,Narrative synthesis,Bakhsh 2026: Peri-intubation cardiac arrest,bakhsh2026,cardiac_arrest,Triage,Triage,Critical
+robins,Narrative synthesis,Bakhsh 2026: Peri-intubation cardiac arrest,bakhsh2026,cardiac_arrest,D1,D1: Bias due to confounding,Not assessed (Critical at triage)
+robins,Narrative synthesis,Bakhsh 2026: Peri-intubation cardiac arrest,bakhsh2026,cardiac_arrest,D2,D2: Bias in classification of interventions,Not assessed (Critical at triage)
+robins,Narrative synthesis,Bakhsh 2026: Peri-intubation cardiac arrest,bakhsh2026,cardiac_arrest,D3,D3: Bias in selection of participants into the study (or into the analysis),Not assessed (Critical at triage)
+robins,Narrative synthesis,Bakhsh 2026: Peri-intubation cardiac arrest,bakhsh2026,cardiac_arrest,D4,D4: Bias due to missing data,Not assessed (Critical at triage)
+robins,Narrative synthesis,Bakhsh 2026: Peri-intubation cardiac arrest,bakhsh2026,cardiac_arrest,D5,D5: Bias in measurement of the outcome,Not assessed (Critical at triage)
+robins,Narrative synthesis,Bakhsh 2026: Peri-intubation cardiac arrest,bakhsh2026,cardiac_arrest,D6,D6: Bias in selection of the reported result,Not assessed (Critical at triage)
+robins,Narrative synthesis,Bakhsh 2026: Peri-intubation cardiac arrest,bakhsh2026,cardiac_arrest,Overall,Overall,Critical
+robins,Narrative synthesis,Billups 2019: Awareness with paralysis,billups2019,awareness,Triage,Triage,Critical
+robins,Narrative synthesis,Billups 2019: Awareness with paralysis,billups2019,awareness,D1,D1: Bias due to confounding,Not assessed (Critical at triage)
+robins,Narrative synthesis,Billups 2019: Awareness with paralysis,billups2019,awareness,D2,D2: Bias in classification of interventions,Not assessed (Critical at triage)
+robins,Narrative synthesis,Billups 2019: Awareness with paralysis,billups2019,awareness,D3,D3: Bias in selection of participants into the study (or into the analysis),Not assessed (Critical at triage)
+robins,Narrative synthesis,Billups 2019: Awareness with paralysis,billups2019,awareness,D4,D4: Bias due to missing data,Not assessed (Critical at triage)
+robins,Narrative synthesis,Billups 2019: Awareness with paralysis,billups2019,awareness,D5,D5: Bias in measurement of the outcome,Not assessed (Critical at triage)
+robins,Narrative synthesis,Billups 2019: Awareness with paralysis,billups2019,awareness,D6,D6: Bias in selection of the reported result,Not assessed (Critical at triage)
+robins,Narrative synthesis,Billups 2019: Awareness with paralysis,billups2019,awareness,Overall,Overall,Critical
+robins,Narrative synthesis,DeMasi 2025: Peri-intubation cardiac arrest,demasi2025,cardiac_arrest,Triage,Triage,Proceed
+robins,Narrative synthesis,DeMasi 2025: Peri-intubation cardiac arrest,demasi2025,cardiac_arrest,D1,D1: Bias due to confounding,Serious
+robins,Narrative synthesis,DeMasi 2025: Peri-intubation cardiac arrest,demasi2025,cardiac_arrest,D2,D2: Bias in classification of interventions,Low
+robins,Narrative synthesis,DeMasi 2025: Peri-intubation cardiac arrest,demasi2025,cardiac_arrest,D3,D3: Bias in selection of participants into the study (or into the analysis),Moderate
+robins,Narrative synthesis,DeMasi 2025: Peri-intubation cardiac arrest,demasi2025,cardiac_arrest,D4,D4: Bias due to missing data,Low
+robins,Narrative synthesis,DeMasi 2025: Peri-intubation cardiac arrest,demasi2025,cardiac_arrest,D5,D5: Bias in measurement of the outcome,Low
+robins,Narrative synthesis,DeMasi 2025: Peri-intubation cardiac arrest,demasi2025,cardiac_arrest,D6,D6: Bias in selection of the reported result,Moderate
+robins,Narrative synthesis,DeMasi 2025: Peri-intubation cardiac arrest,demasi2025,cardiac_arrest,Overall,Overall,Serious
+robins,Narrative synthesis,Driver 2023: Awareness with paralysis,driver2023,awareness,Triage,Triage,Proceed
+robins,Narrative synthesis,Driver 2023: Awareness with paralysis,driver2023,awareness,D1,D1: Bias due to confounding,Serious
+robins,Narrative synthesis,Driver 2023: Awareness with paralysis,driver2023,awareness,D2,D2: Bias in classification of interventions,Low
+robins,Narrative synthesis,Driver 2023: Awareness with paralysis,driver2023,awareness,D3,D3: Bias in selection of participants into the study (or into the analysis),Low
+robins,Narrative synthesis,Driver 2023: Awareness with paralysis,driver2023,awareness,D4,D4: Bias due to missing data,Critical
+robins,Narrative synthesis,Driver 2023: Awareness with paralysis,driver2023,awareness,D5,D5: Bias in measurement of the outcome,Serious
+robins,Narrative synthesis,Driver 2023: Awareness with paralysis,driver2023,awareness,D6,D6: Bias in selection of the reported result,Low
+robins,Narrative synthesis,Driver 2023: Awareness with paralysis,driver2023,awareness,Overall,Overall,Critical
+robins,Narrative synthesis,Fuller 2022: Awareness with paralysis,fuller2022,awareness,Triage,Triage,Proceed
+robins,Narrative synthesis,Fuller 2022: Awareness with paralysis,fuller2022,awareness,D1,D1: Bias due to confounding,Serious
+robins,Narrative synthesis,Fuller 2022: Awareness with paralysis,fuller2022,awareness,D2,D2: Bias in classification of interventions,Moderate
+robins,Narrative synthesis,Fuller 2022: Awareness with paralysis,fuller2022,awareness,D3,D3: Bias in selection of participants into the study (or into the analysis),Serious
+robins,Narrative synthesis,Fuller 2022: Awareness with paralysis,fuller2022,awareness,D4,D4: Bias due to missing data,Serious
+robins,Narrative synthesis,Fuller 2022: Awareness with paralysis,fuller2022,awareness,D5,D5: Bias in measurement of the outcome,Serious
+robins,Narrative synthesis,Fuller 2022: Awareness with paralysis,fuller2022,awareness,D6,D6: Bias in selection of the reported result,Moderate
+robins,Narrative synthesis,Fuller 2022: Awareness with paralysis,fuller2022,awareness,Overall,Overall,Critical
+robins,Narrative synthesis,Groth 2018: Malignant hyperthermia,groth2018,malignant_hyperthermia,Triage,Triage,Critical
+robins,Narrative synthesis,Groth 2018: Malignant hyperthermia,groth2018,malignant_hyperthermia,D1,D1: Bias due to confounding,Not assessed (Critical at triage)
+robins,Narrative synthesis,Groth 2018: Malignant hyperthermia,groth2018,malignant_hyperthermia,D2,D2: Bias in classification of interventions,Not assessed (Critical at triage)
+robins,Narrative synthesis,Groth 2018: Malignant hyperthermia,groth2018,malignant_hyperthermia,D3,D3: Bias in selection of participants into the study (or into the analysis),Not assessed (Critical at triage)
+robins,Narrative synthesis,Groth 2018: Malignant hyperthermia,groth2018,malignant_hyperthermia,D4,D4: Bias due to missing data,Not assessed (Critical at triage)
+robins,Narrative synthesis,Groth 2018: Malignant hyperthermia,groth2018,malignant_hyperthermia,D5,D5: Bias in measurement of the outcome,Not assessed (Critical at triage)
+robins,Narrative synthesis,Groth 2018: Malignant hyperthermia,groth2018,malignant_hyperthermia,D6,D6: Bias in selection of the reported result,Not assessed (Critical at triage)
+robins,Narrative synthesis,Groth 2018: Malignant hyperthermia,groth2018,malignant_hyperthermia,Overall,Overall,Critical
+robins,Narrative synthesis,Laurin 2000: Bradycardia or arrhythmia,laurin2000,bradycardia_arrhythmia,Triage,Triage,Critical
+robins,Narrative synthesis,Laurin 2000: Bradycardia or arrhythmia,laurin2000,bradycardia_arrhythmia,D1,D1: Bias due to confounding,Not assessed (Critical at triage)
+robins,Narrative synthesis,Laurin 2000: Bradycardia or arrhythmia,laurin2000,bradycardia_arrhythmia,D2,D2: Bias in classification of interventions,Not assessed (Critical at triage)
+robins,Narrative synthesis,Laurin 2000: Bradycardia or arrhythmia,laurin2000,bradycardia_arrhythmia,D3,D3: Bias in selection of participants into the study (or into the analysis),Not assessed (Critical at triage)
+robins,Narrative synthesis,Laurin 2000: Bradycardia or arrhythmia,laurin2000,bradycardia_arrhythmia,D4,D4: Bias due to missing data,Not assessed (Critical at triage)
+robins,Narrative synthesis,Laurin 2000: Bradycardia or arrhythmia,laurin2000,bradycardia_arrhythmia,D5,D5: Bias in measurement of the outcome,Not assessed (Critical at triage)
+robins,Narrative synthesis,Laurin 2000: Bradycardia or arrhythmia,laurin2000,bradycardia_arrhythmia,D6,D6: Bias in selection of the reported result,Not assessed (Critical at triage)
+robins,Narrative synthesis,Laurin 2000: Bradycardia or arrhythmia,laurin2000,bradycardia_arrhythmia,Overall,Overall,Critical
+robins,Narrative synthesis,Li 2021: Peri-intubation cardiac arrest,li2021,cardiac_arrest,Triage,Triage,Proceed
+robins,Narrative synthesis,Li 2021: Peri-intubation cardiac arrest,li2021,cardiac_arrest,D1,D1: Bias due to confounding,Serious
+robins,Narrative synthesis,Li 2021: Peri-intubation cardiac arrest,li2021,cardiac_arrest,D2,D2: Bias in classification of interventions,Low
+robins,Narrative synthesis,Li 2021: Peri-intubation cardiac arrest,li2021,cardiac_arrest,D3,D3: Bias in selection of participants into the study (or into the analysis),Low
+robins,Narrative synthesis,Li 2021: Peri-intubation cardiac arrest,li2021,cardiac_arrest,D4,D4: Bias due to missing data,Low
+robins,Narrative synthesis,Li 2021: Peri-intubation cardiac arrest,li2021,cardiac_arrest,D5,D5: Bias in measurement of the outcome,Low
+robins,Narrative synthesis,Li 2021: Peri-intubation cardiac arrest,li2021,cardiac_arrest,D6,D6: Bias in selection of the reported result,Moderate
+robins,Narrative synthesis,Li 2021: Peri-intubation cardiac arrest,li2021,cardiac_arrest,Overall,Overall,Serious
+robins,Narrative synthesis,Li 2021: Bradycardia or arrhythmia,li2021,bradycardia_arrhythmia,Triage,Triage,Proceed
+robins,Narrative synthesis,Li 2021: Bradycardia or arrhythmia,li2021,bradycardia_arrhythmia,D1,D1: Bias due to confounding,Serious
+robins,Narrative synthesis,Li 2021: Bradycardia or arrhythmia,li2021,bradycardia_arrhythmia,D2,D2: Bias in classification of interventions,Low
+robins,Narrative synthesis,Li 2021: Bradycardia or arrhythmia,li2021,bradycardia_arrhythmia,D3,D3: Bias in selection of participants into the study (or into the analysis),Low
+robins,Narrative synthesis,Li 2021: Bradycardia or arrhythmia,li2021,bradycardia_arrhythmia,D4,D4: Bias due to missing data,Low
+robins,Narrative synthesis,Li 2021: Bradycardia or arrhythmia,li2021,bradycardia_arrhythmia,D5,D5: Bias in measurement of the outcome,Low
+robins,Narrative synthesis,Li 2021: Bradycardia or arrhythmia,li2021,bradycardia_arrhythmia,D6,D6: Bias in selection of the reported result,Moderate
+robins,Narrative synthesis,Li 2021: Bradycardia or arrhythmia,li2021,bradycardia_arrhythmia,Overall,Overall,Serious
+robins,Narrative synthesis,Li 2021: Anaphylaxis,li2021,anaphylaxis,Triage,Triage,Critical
+robins,Narrative synthesis,Li 2021: Anaphylaxis,li2021,anaphylaxis,D1,D1: Bias due to confounding,Not assessed (Critical at triage)
+robins,Narrative synthesis,Li 2021: Anaphylaxis,li2021,anaphylaxis,D2,D2: Bias in classification of interventions,Not assessed (Critical at triage)
+robins,Narrative synthesis,Li 2021: Anaphylaxis,li2021,anaphylaxis,D3,D3: Bias in selection of participants into the study (or into the analysis),Not assessed (Critical at triage)
+robins,Narrative synthesis,Li 2021: Anaphylaxis,li2021,anaphylaxis,D4,D4: Bias due to missing data,Not assessed (Critical at triage)
+robins,Narrative synthesis,Li 2021: Anaphylaxis,li2021,anaphylaxis,D5,D5: Bias in measurement of the outcome,Not assessed (Critical at triage)
+robins,Narrative synthesis,Li 2021: Anaphylaxis,li2021,anaphylaxis,D6,D6: Bias in selection of the reported result,Not assessed (Critical at triage)
+robins,Narrative synthesis,Li 2021: Anaphylaxis,li2021,anaphylaxis,Overall,Overall,Critical
+robins,Narrative synthesis,O'Connell 2026: Malignant hyperthermia,oconnell2026,malignant_hyperthermia,Triage,Triage,Critical
+robins,Narrative synthesis,O'Connell 2026: Malignant hyperthermia,oconnell2026,malignant_hyperthermia,D1,D1: Bias due to confounding,Not assessed (Critical at triage)
+robins,Narrative synthesis,O'Connell 2026: Malignant hyperthermia,oconnell2026,malignant_hyperthermia,D2,D2: Bias in classification of interventions,Not assessed (Critical at triage)
+robins,Narrative synthesis,O'Connell 2026: Malignant hyperthermia,oconnell2026,malignant_hyperthermia,D3,D3: Bias in selection of participants into the study (or into the analysis),Not assessed (Critical at triage)
+robins,Narrative synthesis,O'Connell 2026: Malignant hyperthermia,oconnell2026,malignant_hyperthermia,D4,D4: Bias due to missing data,Not assessed (Critical at triage)
+robins,Narrative synthesis,O'Connell 2026: Malignant hyperthermia,oconnell2026,malignant_hyperthermia,D5,D5: Bias in measurement of the outcome,Not assessed (Critical at triage)
+robins,Narrative synthesis,O'Connell 2026: Malignant hyperthermia,oconnell2026,malignant_hyperthermia,D6,D6: Bias in selection of the reported result,Not assessed (Critical at triage)
+robins,Narrative synthesis,O'Connell 2026: Malignant hyperthermia,oconnell2026,malignant_hyperthermia,Overall,Overall,Critical
+robins,Narrative synthesis,Simmer 2026: Peri-intubation cardiac arrest,simmer2026,cardiac_arrest,Triage,Triage,Proceed
+robins,Narrative synthesis,Simmer 2026: Peri-intubation cardiac arrest,simmer2026,cardiac_arrest,D1,D1: Bias due to confounding,Serious
+robins,Narrative synthesis,Simmer 2026: Peri-intubation cardiac arrest,simmer2026,cardiac_arrest,D2,D2: Bias in classification of interventions,Low
+robins,Narrative synthesis,Simmer 2026: Peri-intubation cardiac arrest,simmer2026,cardiac_arrest,D3,D3: Bias in selection of participants into the study (or into the analysis),Low
+robins,Narrative synthesis,Simmer 2026: Peri-intubation cardiac arrest,simmer2026,cardiac_arrest,D4,D4: Bias due to missing data,Moderate
+robins,Narrative synthesis,Simmer 2026: Peri-intubation cardiac arrest,simmer2026,cardiac_arrest,D5,D5: Bias in measurement of the outcome,Low
+robins,Narrative synthesis,Simmer 2026: Peri-intubation cardiac arrest,simmer2026,cardiac_arrest,D6,D6: Bias in selection of the reported result,Moderate
+robins,Narrative synthesis,Simmer 2026: Peri-intubation cardiac arrest,simmer2026,cardiac_arrest,Overall,Overall,Serious
+robins,Narrative synthesis,Wang 2024: Peri-intubation cardiac arrest,wang2024,cardiac_arrest,Triage,Triage,Proceed
+robins,Narrative synthesis,Wang 2024: Peri-intubation cardiac arrest,wang2024,cardiac_arrest,D1,D1: Bias due to confounding,Serious
+robins,Narrative synthesis,Wang 2024: Peri-intubation cardiac arrest,wang2024,cardiac_arrest,D2,D2: Bias in classification of interventions,Low
+robins,Narrative synthesis,Wang 2024: Peri-intubation cardiac arrest,wang2024,cardiac_arrest,D3,D3: Bias in selection of participants into the study (or into the analysis),Moderate
+robins,Narrative synthesis,Wang 2024: Peri-intubation cardiac arrest,wang2024,cardiac_arrest,D4,D4: Bias due to missing data,Moderate
+robins,Narrative synthesis,Wang 2024: Peri-intubation cardiac arrest,wang2024,cardiac_arrest,D5,D5: Bias in measurement of the outcome,Low
+robins,Narrative synthesis,Wang 2024: Peri-intubation cardiac arrest,wang2024,cardiac_arrest,D6,D6: Bias in selection of the reported result,Moderate
+robins,Narrative synthesis,Wang 2024: Peri-intubation cardiac arrest,wang2024,cardiac_arrest,Overall,Overall,Serious
+robins,Narrative synthesis,Wang 2024: Malignant hyperthermia,wang2024,malignant_hyperthermia,Triage,Triage,Critical
+robins,Narrative synthesis,Wang 2024: Malignant hyperthermia,wang2024,malignant_hyperthermia,D1,D1: Bias due to confounding,Not assessed (Critical at triage)
+robins,Narrative synthesis,Wang 2024: Malignant hyperthermia,wang2024,malignant_hyperthermia,D2,D2: Bias in classification of interventions,Not assessed (Critical at triage)
+robins,Narrative synthesis,Wang 2024: Malignant hyperthermia,wang2024,malignant_hyperthermia,D3,D3: Bias in selection of participants into the study (or into the analysis),Not assessed (Critical at triage)
+robins,Narrative synthesis,Wang 2024: Malignant hyperthermia,wang2024,malignant_hyperthermia,D4,D4: Bias due to missing data,Not assessed (Critical at triage)
+robins,Narrative synthesis,Wang 2024: Malignant hyperthermia,wang2024,malignant_hyperthermia,D5,D5: Bias in measurement of the outcome,Not assessed (Critical at triage)
+robins,Narrative synthesis,Wang 2024: Malignant hyperthermia,wang2024,malignant_hyperthermia,D6,D6: Bias in selection of the reported result,Not assessed (Critical at triage)
+robins,Narrative synthesis,Wang 2024: Malignant hyperthermia,wang2024,malignant_hyperthermia,Overall,Overall,Critical

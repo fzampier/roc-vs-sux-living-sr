@@ -1,0 +1,19 @@
+# PubMed strategy: rocuronium vs succinylcholine for emergency intubation (living SR)
+# Version 1.0, 2026-10-01 (after PRESS first pass). Block A = RCTs (no setting filter); Block B = NRS harms. Final line = A OR B.
+# No language or date limits.
+#1: "Rocuronium"[Mesh] OR rocuronium[tiab] OR zemuron[tiab] OR esmeron[tiab] OR "Succinylcholine"[Mesh] OR succinylcholine[tiab] OR suxamethonium[tiab] OR "succinyl choline"[tiab] OR anectine[tiab] OR quelicin[tiab] OR scoline[tiab]
+#2: "Neuromuscular Blocking Agents"[Mesh] OR "neuromuscular block*"[tiab] OR "neuromuscular blocking"[tiab] OR paralytic*[tiab] OR "muscle relaxant*"[tiab]
+#3: "Intubation, Intratracheal"[Mesh] OR "Rapid Sequence Induction and Intubation"[Mesh] OR "Airway Management"[Mesh] OR intubat*[tiab] OR "rapid sequence"[tiab] OR "rapid-sequence"[tiab] OR RSI[tiab] OR "crash induction"[tiab] OR laryngoscop*[tiab] OR "airway management"[tiab]
+#4: randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR randomised[tiab] OR placebo[tiab]
+#5: clinical trials as topic[mesh:noexp] OR randomly[tiab] OR trial[ti]
+#6: #4 OR #5
+#7: animals[mh] NOT humans[mh]
+#8: ((#1 OR #2) AND #3 AND #6) NOT #7
+#9: "Respiration, Artificial"[Mesh] OR "mechanically ventilated"[tiab] OR "mechanical ventilation"[tiab]
+#10: "Hyperkalemia"[Mesh] OR hyperkal*[tiab] OR potassium[tiab] OR "Anaphylaxis"[Mesh] OR anaphyla*[tiab] OR "Malignant Hyperthermia"[Mesh] OR "malignant hyperthermia"[tiab] OR awareness[tiab] OR "Heart Arrest"[Mesh] OR "cardiac arrest"[tiab] OR "Bradycardia"[Mesh] OR bradycard*[tiab] OR "Arrhythmias, Cardiac"[Mesh] OR arrhythm*[tiab] OR dysrhythm*[tiab] OR asystol*[tiab] OR awake*[tiab] OR allerg*[tiab]
+#11: "Drug-Related Side Effects and Adverse Reactions"[Mesh] OR "adverse event*"[tiab] OR "adverse effect*"[tiab] OR "side effect*"[tiab] OR complication*[tiab] OR safety[tiab]
+#12: "Emergency Service, Hospital"[Mesh] OR "Emergency Medical Services"[Mesh] OR "Emergency Medicine"[Mesh] OR emergenc*[tiab] OR prehospital[tiab] OR "pre-hospital"[tiab] OR "out-of-hospital"[tiab] OR paramedic*[tiab] OR helicopter*[tiab] OR "air medical"[tiab] OR aeromedical[tiab] OR HEMS[tiab] OR ambulance*[tiab] OR resuscitat*[tiab]
+#13: "Intensive Care Units"[Mesh] OR "Critical Illness"[Mesh] OR "Critical Care"[Mesh] OR "critically ill"[tiab] OR "critical illness"[tiab] OR "intensive care"[tiab] OR ICU[tiab] OR "acutely ill"[tiab] OR "Wounds and Injuries"[Mesh] OR trauma*[tiab]
+#14: ("Rocuronium"[Mesh] OR rocuronium[tiab]) AND ("Succinylcholine"[Mesh] OR succinylcholine[tiab] OR suxamethonium[tiab])
+#15: ((#14 OR ((#1 OR #2) AND (#10 OR #11))) AND (#3 OR #9) AND (#12 OR #13)) NOT ("Case Reports"[pt] OR #7)
+#16: #8 OR #15

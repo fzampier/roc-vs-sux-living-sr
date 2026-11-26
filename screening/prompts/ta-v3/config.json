@@ -1,0 +1,16 @@
+{
+  "version": "ta-v3",
+  "readers": {
+    "glm": {"provider": "zai", "model": "glm-5.3-flashx",
+            "params": {"temperature": 0, "response_format": {"type": "json_object"}},
+            "max_tokens": 4000, "retry_max_tokens": 8000},
+    "kimi": {"provider": "moonshot", "model": "kimi-k3",
+             "params": {"response_format": {"type": "json_object"}},
+             "max_tokens": 4000, "retry_max_tokens": 8000}
+  },
+  "claude": {"runs_in": "Claude Code session (no API)", "model": "claude-opus-5-5",
+             "stages": {"claude-reader": "calibration set only; reader_system.md",
+                        "adjudicator": "reader_system.md + adjudicator_addendum.md"},
+             "instructions": "claude_code.md"},
+  "notes": "ta-v3 differs from ta-v1 only in the GLM model and the folder name in claude_code.md: the GLM reader is glm-5.3-flashx (was glm-5.3-flash, which failed the title/abstract calibration gate on 2026-10-03; changes log). Kimi 3.0 accepts only temperature 1, so it sets none; Claude's sampling is not user-set in Claude Code (changes log, 2026-10-01)."
+}

@@ -1,0 +1,1555 @@
+study,tool,outcome,item,answer,doc,page,quote,source
+curasmur,rob2,any_hypoxaemia,1.1,Y,D1,3,"randomization lists were generated using randomly permuted blocks of 4, 6, and 8 patients.",readers
+curasmur,rob2,any_hypoxaemia,1.2,Y,D1,3,The emergency physicians conducting the intubation procedures were blinded to the contents of the envelope at the time of assigning an individual patient.,readers
+curasmur,rob2,any_hypoxaemia,1.3,PN,D1,5,"Peripheral oxygen saturation,
+mean (SD), %",readers
+curasmur,rob2,any_hypoxaemia,2.1,N,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,any_hypoxaemia,2.2,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,any_hypoxaemia,2.3,PN,D1,3,"Aside from the randomization for paralytic agent used for the induction of sedation, there was no change from usual practices.",readers
+curasmur,rob2,any_hypoxaemia,2.4,NA,,,,readers
+curasmur,rob2,any_hypoxaemia,2.5,NA,,,,readers
+curasmur,rob2,any_hypoxaemia,2.6,Y,D1,4,An additional analysis was conducted that analyzed patients according to their randomized group and included all patients who were randomized and completed the trial.,readers
+curasmur,rob2,any_hypoxaemia,2.7,NA,,,,readers
+curasmur,rob2,any_hypoxaemia,3.1,PY,D5,3,"56/613 (9.1)
+13/612 (2.1)
+22/611 (3.6)
+19/612 (3.1)
+
+61/617 (9.9)",readers
+curasmur,rob2,any_hypoxaemia,3.2,NA,,,,readers
+curasmur,rob2,any_hypoxaemia,3.3,NA,,,,readers
+curasmur,rob2,any_hypoxaemia,3.4,NA,,,,readers
+curasmur,rob2,any_hypoxaemia,4.1,N,D1,7,Defined as any oxygen saturation reading of less than 90%.,readers
+curasmur,rob2,any_hypoxaemia,4.2,PN,R1,21,To evaluate the rate of immediate complications (first 15 minutes) of intubation based on the type of curare used:,readers
+curasmur,rob2,any_hypoxaemia,4.3,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,any_hypoxaemia,4.4,PN,D1,7,Defined as any oxygen saturation reading of less than 90%.,readers
+curasmur,rob2,any_hypoxaemia,4.5,NA,,,,readers
+curasmur,rob2,any_hypoxaemia,5.1,PY,R1,29,The analyses of difference will be done on population ITT.,adjudicator
+curasmur,rob2,any_hypoxaemia,5.2,PN,R1,21,"curare used: arterial hypotension, troubles with cardiac rhythm, cardiac arrest, pulmonary inhalation,
+occurrence of arterial hypoxemia episodes, allergic reaction.",readers
+curasmur,rob2,any_hypoxaemia,5.3,PN,D5,3,eTable 1. ITT analysis,readers
+curasmur,rob2,aspiration,1.1,Y,D1,3,"randomization lists were generated using randomly permuted blocks of 4, 6, and 8 patients.",readers
+curasmur,rob2,aspiration,1.2,Y,D1,3,The emergency physicians conducting the intubation procedures were blinded to the contents of the envelope at the time of assigning an individual patient.,readers
+curasmur,rob2,aspiration,1.3,PN,D1,5,"Glasgow Coma Scale score,
+median (IQR)b
+
+6.0 (3.0-8.0)
+
+6.0 (3.0-8.0)",readers
+curasmur,rob2,aspiration,2.1,N,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,aspiration,2.2,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,aspiration,2.3,PN,D1,3,"Aside from the randomization for paralytic agent used for the induction of sedation, there was no change from usual practices.",readers
+curasmur,rob2,aspiration,2.4,NA,,,,readers
+curasmur,rob2,aspiration,2.5,NA,,,,readers
+curasmur,rob2,aspiration,2.6,Y,D1,4,An additional analysis was conducted that analyzed patients according to their randomized group and included all patients who were randomized and completed the trial.,readers
+curasmur,rob2,aspiration,2.7,NA,,,,readers
+curasmur,rob2,aspiration,3.1,PN,D5,3,"19/612 (3.1)
+
+61/617 (9.9)
+26/617 (4.2)
+13/616 (2.1)
+21/617 (3.4)",adjudicator
+curasmur,rob2,aspiration,3.2,N,D1,4,Analyses were performed on complete cases and no assumptions,adjudicator
+curasmur,rob2,aspiration,3.3,PY,D1,2,"offering the opportunity to provide consent or to opt out of inclusion in the study was systematically sent to the patient if he or she survived and left the
+hospital or to a relative if the patient died",adjudicator
+curasmur,rob2,aspiration,3.4,PN,D1,3,"11 Did not receive intervention
+as randomized
+5 Withdrew consent
+3 No health insurance
+1 Age <18 years
+1 Under guardianship
+1 Pregnant",adjudicator
+curasmur,rob2,aspiration,4.1,PN,D1,7,Visually detected by the physician during laryngoscopy.,readers
+curasmur,rob2,aspiration,4.2,PN,R1,21,To evaluate the rate of immediate complications (first 15 minutes) of intubation based on the type of curare used:,readers
+curasmur,rob2,aspiration,4.3,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,aspiration,4.4,Y,D1,7,Visually detected by the physician during laryngoscopy.,readers
+curasmur,rob2,aspiration,4.5,PN,D1,7,"Visually detected by the physician
+during laryngoscopy.",adjudicator
+curasmur,rob2,aspiration,5.1,PY,R1,29,The analyses of difference will be done on population ITT.,adjudicator
+curasmur,rob2,aspiration,5.2,PN,R1,21,"curare used: arterial hypotension, troubles with cardiac rhythm, cardiac arrest, pulmonary inhalation,
+occurrence of arterial hypoxemia episodes, allergic reaction.",readers
+curasmur,rob2,aspiration,5.3,PN,D5,3,eTable 1. ITT analysis,readers
+curasmur,rob2,bradycardia_arrhythmia,1.1,Y,D1,3,"randomization lists were generated using randomly permuted blocks of 4, 6, and 8 patients.",readers
+curasmur,rob2,bradycardia_arrhythmia,1.2,Y,D1,3,The emergency physicians conducting the intubation procedures were blinded to the contents of the envelope at the time of assigning an individual patient.,readers
+curasmur,rob2,bradycardia_arrhythmia,1.3,PN,D1,5,"Heart rate, mean (SD), beats/min
+
+99.4 (28.4)
+
+95.6 (27.2)",readers
+curasmur,rob2,bradycardia_arrhythmia,2.1,N,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,bradycardia_arrhythmia,2.2,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,bradycardia_arrhythmia,2.3,PN,D1,3,"Aside from the randomization for paralytic agent used for the induction of sedation, there was no change from usual practices.",readers
+curasmur,rob2,bradycardia_arrhythmia,2.4,NA,,,,readers
+curasmur,rob2,bradycardia_arrhythmia,2.5,NA,,,,readers
+curasmur,rob2,bradycardia_arrhythmia,2.6,Y,D1,4,An additional analysis was conducted that analyzed patients according to their randomized group and included all patients who were randomized and completed the trial.,readers
+curasmur,rob2,bradycardia_arrhythmia,2.7,NA,,,,readers
+curasmur,rob2,bradycardia_arrhythmia,3.1,PN,D5,3,"13/612 (2.1)
+22/611 (3.6)
+19/612 (3.1)
+
+61/617 (9.9)
+26/617 (4.2)",adjudicator
+curasmur,rob2,bradycardia_arrhythmia,3.2,N,D1,4,Analyses were performed on complete cases and no assumptions,adjudicator
+curasmur,rob2,bradycardia_arrhythmia,3.3,PY,D1,2,"offering the opportunity to provide consent or to opt out of inclusion in the study was systematically sent to the patient if he or she survived and left the
+hospital or to a relative if the patient died",adjudicator
+curasmur,rob2,bradycardia_arrhythmia,3.4,PN,D1,3,"11 Did not receive intervention
+as randomized
+5 Withdrew consent
+3 No health insurance
+1 Age <18 years
+1 Under guardianship
+1 Pregnant",adjudicator
+curasmur,rob2,bradycardia_arrhythmia,4.1,N,D1,7,"Ventricular tachycardia and
+ventricular fibrillation.",readers
+curasmur,rob2,bradycardia_arrhythmia,4.2,PN,R1,21,To evaluate the rate of immediate complications (first 15 minutes) of intubation based on the type of curare used:,readers
+curasmur,rob2,bradycardia_arrhythmia,4.3,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,bradycardia_arrhythmia,4.4,PN,D1,7,"Ventricular tachycardia and
+ventricular fibrillation.",readers
+curasmur,rob2,bradycardia_arrhythmia,4.5,NA,,,,readers
+curasmur,rob2,bradycardia_arrhythmia,5.1,PY,R1,29,The analyses of difference will be done on population ITT.,adjudicator
+curasmur,rob2,bradycardia_arrhythmia,5.2,PN,R2,7,Severe Cardiac arrhythmia,readers
+curasmur,rob2,bradycardia_arrhythmia,5.3,PN,D5,3,eTable 1. ITT analysis,readers
+curasmur,rob2,cardiac_arrest,1.1,Y,D1,3,"randomization lists were generated using randomly permuted blocks of 4, 6, and 8 patients.",readers
+curasmur,rob2,cardiac_arrest,1.2,Y,D1,3,The emergency physicians conducting the intubation procedures were blinded to the contents of the envelope at the time of assigning an individual patient.,readers
+curasmur,rob2,cardiac_arrest,1.3,PN,D1,5,"Heart rate, mean (SD), beats/min
+
+99.4 (28.4)
+
+95.6 (27.2)",readers
+curasmur,rob2,cardiac_arrest,2.1,N,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,cardiac_arrest,2.2,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,cardiac_arrest,2.3,PN,D1,3,"Aside from the randomization for paralytic agent used for the induction of sedation, there was no change from usual practices.",readers
+curasmur,rob2,cardiac_arrest,2.4,NA,,,,readers
+curasmur,rob2,cardiac_arrest,2.5,NA,,,,readers
+curasmur,rob2,cardiac_arrest,2.6,Y,D1,4,An additional analysis was conducted that analyzed patients according to their randomized group and included all patients who were randomized and completed the trial.,readers
+curasmur,rob2,cardiac_arrest,2.7,NA,,,,readers
+curasmur,rob2,cardiac_arrest,3.1,PN,D5,3,"22/611 (3.6)
+19/612 (3.1)
+
+61/617 (9.9)
+26/617 (4.2)
+13/616 (2.1)",adjudicator
+curasmur,rob2,cardiac_arrest,3.2,N,D1,4,Analyses were performed on complete cases and no assumptions,adjudicator
+curasmur,rob2,cardiac_arrest,3.3,PY,D1,2,"offering the opportunity to provide consent or to opt out of inclusion in the study was systematically sent to the patient if he or she survived and left the
+hospital or to a relative if the patient died",adjudicator
+curasmur,rob2,cardiac_arrest,3.4,PN,D1,3,"11 Did not receive intervention
+as randomized
+5 Withdrew consent
+3 No health insurance
+1 Age <18 years
+1 Under guardianship
+1 Pregnant",adjudicator
+curasmur,rob2,cardiac_arrest,4.1,N,D3,3,"PICA was defined as the delivery of chest compressions
+for the loss of a detectable pulse, occurring within 15 min
+following intubation.",readers
+curasmur,rob2,cardiac_arrest,4.2,PN,R1,21,To evaluate the rate of immediate complications (first 15 minutes) of intubation based on the type of curare used:,readers
+curasmur,rob2,cardiac_arrest,4.3,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,cardiac_arrest,4.4,PN,D3,3,"PICA was defined as the delivery of chest compressions
+for the loss of a detectable pulse, occurring within 15 min
+following intubation.",readers
+curasmur,rob2,cardiac_arrest,4.5,NA,,,,readers
+curasmur,rob2,cardiac_arrest,5.1,PY,R1,29,The analyses of difference will be done on population ITT.,adjudicator
+curasmur,rob2,cardiac_arrest,5.2,PN,R1,21,"curare used: arterial hypotension, troubles with cardiac rhythm, cardiac arrest, pulmonary inhalation,
+occurrence of arterial hypoxemia episodes, allergic reaction.",readers
+curasmur,rob2,cardiac_arrest,5.3,PN,D5,3,eTable 1. ITT analysis,readers
+curasmur,rob2,failed_intubation_rescue,1.1,Y,D1,3,"randomization lists were generated using randomly permuted blocks of 4, 6, and 8 patients.",readers
+curasmur,rob2,failed_intubation_rescue,1.2,Y,D1,3,The emergency physicians conducting the intubation procedures were blinded to the contents of the envelope at the time of assigning an individual patient.,readers
+curasmur,rob2,failed_intubation_rescue,1.3,PN,D1,5,"BMI, mean (SD)
+
+25.5 (5.4)
+
+25.8 (5.1)",readers
+curasmur,rob2,failed_intubation_rescue,2.1,N,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,failed_intubation_rescue,2.2,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,failed_intubation_rescue,2.3,PN,D1,3,"Aside from the randomization for paralytic agent used for the induction of sedation, there was no change from usual practices.",readers
+curasmur,rob2,failed_intubation_rescue,2.4,NA,,,,readers
+curasmur,rob2,failed_intubation_rescue,2.5,NA,,,,readers
+curasmur,rob2,failed_intubation_rescue,2.6,Y,D1,4,An additional analysis was conducted that analyzed patients according to their randomized group and included all patients who were randomized and completed the trial.,readers
+curasmur,rob2,failed_intubation_rescue,2.7,NA,,,,readers
+curasmur,rob2,failed_intubation_rescue,3.1,PN,D5,3,"Intubation failure under direct laryngoscopy
+11/613 (1.8)
+4/617 (0.7)",adjudicator
+curasmur,rob2,failed_intubation_rescue,3.2,N,D1,4,Analyses were performed on complete cases and no assumptions,adjudicator
+curasmur,rob2,failed_intubation_rescue,3.3,PY,D1,2,"offering the opportunity to provide consent or to opt out of inclusion in the study was systematically sent to the patient if he or she survived and left the
+hospital or to a relative if the patient died",adjudicator
+curasmur,rob2,failed_intubation_rescue,3.4,PN,D1,3,"11 Did not receive intervention
+as randomized
+5 Withdrew consent
+3 No health insurance
+1 Age <18 years
+1 Under guardianship
+1 Pregnant",adjudicator
+curasmur,rob2,failed_intubation_rescue,4.1,N,D1,6,"Fifteen patients could not be intubated under direct
+laryngoscopy in the out-of-hospital care period.",readers
+curasmur,rob2,failed_intubation_rescue,4.2,PN,D1,4,Patients were followed up until hospital admission.,readers
+curasmur,rob2,failed_intubation_rescue,4.3,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,failed_intubation_rescue,4.4,Y,D1,6,"For the second patient, sugammadex
+was injected after only 1 intubation attempt failure under
+direct laryngoscopy, without attempting any alternative technique.",readers
+curasmur,rob2,failed_intubation_rescue,4.5,PY,D1,6,"For the second patient, sugammadex
+was injected after only 1 intubation attempt failure under
+direct laryngoscopy, without attempting any alternative technique.",adjudicator
+curasmur,rob2,failed_intubation_rescue,5.1,N,D1,4,"Post hoc exploratory outcomes were the number of intubation attempts, the number of intubation failures under direct laryngoscopy,",readers
+curasmur,rob2,failed_intubation_rescue,5.2,PN,D1,6,"Fifteen patients could not be intubated under direct
+laryngoscopy in the out-of-hospital care period.",adjudicator
+curasmur,rob2,failed_intubation_rescue,5.3,PN,D5,3,"Intubation failure under direct laryngoscopy
+11/613 (1.8)
+4/617 (0.7)",adjudicator
+curasmur,rob2,first_attempt_success,1.1,Y,D1,3,"randomization lists were generated using randomly permuted blocks of 4, 6, and 8 patients.",readers
+curasmur,rob2,first_attempt_success,1.2,Y,D1,3,The emergency physicians conducting the intubation procedures were blinded to the contents of the envelope at the time of assigning an individual patient.,readers
+curasmur,rob2,first_attempt_success,1.3,PN,D1,5,"BMI, mean (SD)
+
+25.5 (5.4)
+
+25.8 (5.1)",readers
+curasmur,rob2,first_attempt_success,2.1,N,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,first_attempt_success,2.2,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,first_attempt_success,2.3,PN,D1,3,"Aside from the randomization for paralytic agent used for the induction of sedation, there was no change from usual practices.",readers
+curasmur,rob2,first_attempt_success,2.4,NA,,,,readers
+curasmur,rob2,first_attempt_success,2.5,NA,,,,readers
+curasmur,rob2,first_attempt_success,2.6,Y,D1,4,An additional analysis was conducted that analyzed patients according to their randomized group and included all patients who were randomized and completed the trial.,readers
+curasmur,rob2,first_attempt_success,2.7,NA,,,,readers
+curasmur,rob2,first_attempt_success,3.1,Y,D1,6,"Randomized group analysis
+
+456/613 (74.4)
+
+489/617 (79.2)",readers
+curasmur,rob2,first_attempt_success,3.2,NA,,,,readers
+curasmur,rob2,first_attempt_success,3.3,NA,,,,readers
+curasmur,rob2,first_attempt_success,3.4,NA,,,,readers
+curasmur,rob2,first_attempt_success,4.1,N,D1,4,"assessed by the physician and confirmed by a capnography curve
+consistent over 3 respiratory cycles.",readers
+curasmur,rob2,first_attempt_success,4.2,PN,D1,4,The primary outcome measure was the percentage of patients with successful first-attempt orotracheal intubation,readers
+curasmur,rob2,first_attempt_success,4.3,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,first_attempt_success,4.4,PY,D1,8,the physician might have been influenced by knowledge of which drug was administered,adjudicator
+curasmur,rob2,first_attempt_success,4.5,PN,D2,3,"Successful orotracheal intubation was assessed by
+the physician and confirmed by a capnography
+curve consistent over 3 respiratory cycles.",adjudicator
+curasmur,rob2,first_attempt_success,5.1,PY,R1,28,"The analysis will be done as per protocol, as recommended by the noninferiority tests, and completed with an intent-to-treat analysis.",adjudicator
+curasmur,rob2,first_attempt_success,5.2,N,R1,21,Proportion of successful intubation after the first laryngoscopy,readers
+curasmur,rob2,first_attempt_success,5.3,PN,R1,28,"The analysis will be done as per protocol, as recommended by the noninferiority tests, and completed with an intent-to-treat analysis.",readers
+curasmur,rob2,hypotension,1.1,Y,D1,3,"randomization lists were generated using randomly permuted blocks of 4, 6, and 8 patients.",readers
+curasmur,rob2,hypotension,1.2,Y,D1,3,The emergency physicians conducting the intubation procedures were blinded to the contents of the envelope at the time of assigning an individual patient.,readers
+curasmur,rob2,hypotension,1.3,PN,D1,5,"Heart rate, mean (SD), beats/min
+
+99.4 (28.4)
+
+95.6 (27.2)",readers
+curasmur,rob2,hypotension,2.1,N,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,hypotension,2.2,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,hypotension,2.3,PN,D1,3,"Aside from the randomization for paralytic agent used for the induction of sedation, there was no change from usual practices.",readers
+curasmur,rob2,hypotension,2.4,NA,,,,readers
+curasmur,rob2,hypotension,2.5,NA,,,,readers
+curasmur,rob2,hypotension,2.6,Y,D1,4,An additional analysis was conducted that analyzed patients according to their randomized group and included all patients who were randomized and completed the trial.,readers
+curasmur,rob2,hypotension,2.7,NA,,,,readers
+curasmur,rob2,hypotension,3.1,PY,D5,3,"Severe cardiovascular collapse
+39/612 (6.4)
+62/616 (10.1)",readers
+curasmur,rob2,hypotension,3.2,NA,,,,readers
+curasmur,rob2,hypotension,3.3,NA,,,,readers
+curasmur,rob2,hypotension,3.4,NA,,,,readers
+curasmur,rob2,hypotension,4.1,N,D1,7,"Defined as a new episode of
+arterial systolic pressure of less
+than 90 mm Hg.",readers
+curasmur,rob2,hypotension,4.2,PN,R1,21,To evaluate the rate of immediate complications (first 15 minutes) of intubation based on the type of curare used:,readers
+curasmur,rob2,hypotension,4.3,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,hypotension,4.4,PN,D1,7,"Defined as a new episode of
+arterial systolic pressure of less
+than 90 mm Hg.",readers
+curasmur,rob2,hypotension,4.5,NA,,,,readers
+curasmur,rob2,hypotension,5.1,PY,R1,29,The analyses of difference will be done on population ITT.,adjudicator
+curasmur,rob2,hypotension,5.2,PN,R1,21,"curare used: arterial hypotension, troubles with cardiac rhythm, cardiac arrest, pulmonary inhalation,
+occurrence of arterial hypoxemia episodes, allergic reaction.",readers
+curasmur,rob2,hypotension,5.3,PN,D5,3,eTable 1. ITT analysis,readers
+curasmur,rob2,mortality,1.1,Y,D1,3,"randomization lists were generated using randomly permuted blocks of 4, 6, and 8 patients.",readers
+curasmur,rob2,mortality,1.2,Y,D1,3,The emergency physicians conducting the intubation procedures were blinded to the contents of the envelope at the time of assigning an individual patient.,readers
+curasmur,rob2,mortality,1.3,PN,D1,5,"Glasgow Coma Scale score,
+median (IQR)b
+
+6.0 (3.0-8.0)
+
+6.0 (3.0-8.0)",readers
+curasmur,rob2,mortality,2.1,N,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,mortality,2.2,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,mortality,2.3,PN,D1,3,"Aside from the randomization for paralytic agent used for the induction of sedation, there was no change from usual practices.",readers
+curasmur,rob2,mortality,2.4,NA,,,,readers
+curasmur,rob2,mortality,2.5,NA,,,,readers
+curasmur,rob2,mortality,2.6,Y,D1,4,An additional analysis was conducted that analyzed patients according to their randomized group and included all patients who were randomized and completed the trial.,readers
+curasmur,rob2,mortality,2.7,NA,,,,readers
+curasmur,rob2,mortality,3.1,N,D5,3,"Death during prehospital care
+6/610 (1.0)
+3/616 (0.5)",adjudicator
+curasmur,rob2,mortality,3.2,N,D1,4,Analyses were performed on complete cases and no assumptions,adjudicator
+curasmur,rob2,mortality,3.3,PY,D1,2,"offering the opportunity to provide consent or to opt out of inclusion in the study was systematically sent to the patient if he or she survived and left the
+hospital or to a relative if the patient died",adjudicator
+curasmur,rob2,mortality,3.4,PN,D1,3,"11 Did not receive intervention
+as randomized
+5 Withdrew consent
+3 No health insurance
+1 Age <18 years
+1 Under guardianship
+1 Pregnant",adjudicator
+curasmur,rob2,mortality,4.1,N,D1,6,"Six patients in the rocuronium group and 3 in the
+succinylcholine group died during out-of-hospital care.",readers
+curasmur,rob2,mortality,4.2,N,D1,4,Patients were followed up until hospital admission.,readers
+curasmur,rob2,mortality,4.3,Y,D1,2,"The study patients were blinded to intervention assignment, but the physicians conducting the intubation procedures were not blinded.",readers
+curasmur,rob2,mortality,4.4,N,D1,6,"Six patients in the rocuronium group and 3 in the
+succinylcholine group died during out-of-hospital care.",readers
+curasmur,rob2,mortality,4.5,NA,,,,readers
+curasmur,rob2,mortality,5.1,N,D1,4,"Post hoc exploratory outcomes were the number of intubation attempts, the number of intubation failures under direct laryngoscopy, the time of out-of-hospital care, the number of deaths during out-of-hospital care,",readers
+curasmur,rob2,mortality,5.2,PN,D1,4,Patients were followed up until hospital admission.,adjudicator
+curasmur,rob2,mortality,5.3,PN,D5,3,"Death during prehospital care
+6/610 (1.0)
+3/616 (0.5)",adjudicator
+larsen2005,rob2,awareness,1.1,NI,,,,readers
+larsen2005,rob2,awareness,1.2,PY,D1,2,"theatre the patient was allocated by the concealed
+envelope method to receive either succinylcholine",readers
+larsen2005,rob2,awareness,1.3,PN,D1,3,"The patient characteristics and doses of alfentanil and propofol of the
+remaining 209 patients are given in Table 1",adjudicator
+larsen2005,rob2,awareness,2.1,PN,D1,2,"propofol 2–3 mg kg⫺1
+given within 5 and 20 s, respectively in a fast running saline infusion and followed immediately by
+either rocuronium 0.6 mg kg⫺1 or succinylcholine
+1.0 mg kg⫺1 over 5 s.",adjudicator
+larsen2005,rob2,awareness,2.2,PY,D1,2,"until 40 s after its administration, hereby preventing
+him from seeing fasciculations after succinylcholine,",readers
+larsen2005,rob2,awareness,2.3,PN,,,,readers
+larsen2005,rob2,awareness,2.4,NA,,,,readers
+larsen2005,rob2,awareness,2.5,NA,,,,readers
+larsen2005,rob2,awareness,2.6,PN,D1,3,"The operation was cancelled
+before study drug administration in three patients
+(all succinylcholine group)",readers
+larsen2005,rob2,awareness,2.7,PY,D1,4,"None of the
+patients reported signs of awareness.",readers
+larsen2005,rob2,awareness,3.1,PY,D1,3,"The operation was cancelled
+before study drug administration in three patients
+(all succinylcholine group)",adjudicator
+larsen2005,rob2,awareness,3.2,NA,,,,adjudicator
+larsen2005,rob2,awareness,3.3,NA,,,,adjudicator
+larsen2005,rob2,awareness,3.4,NA,,,,readers
+larsen2005,rob2,awareness,4.1,PN,D1,3,"The patients were visited the
+next day by an anaesthesiologist and specifically
+screened for awareness and muscle pain.",readers
+larsen2005,rob2,awareness,4.2,PN,D1,3,"The patients were visited the
+next day by an anaesthesiologist and specifically
+screened for awareness and muscle pain.",readers
+larsen2005,rob2,awareness,4.3,NI,,,,readers
+larsen2005,rob2,awareness,4.4,PY,D1,3,"The patients were visited the
+next day by an anaesthesiologist and specifically
+screened for awareness and muscle pain.",adjudicator
+larsen2005,rob2,awareness,4.5,PN,,,,adjudicator
+larsen2005,rob2,awareness,5.1,NI,,,,readers
+larsen2005,rob2,awareness,5.2,NI,,,,readers
+larsen2005,rob2,awareness,5.3,NI,,,,readers
+larsen2005,rob2,bradycardia_arrhythmia,1.1,NI,,,,readers
+larsen2005,rob2,bradycardia_arrhythmia,1.2,PY,D1,2,"theatre the patient was allocated by the concealed
+envelope method to receive either succinylcholine",readers
+larsen2005,rob2,bradycardia_arrhythmia,1.3,PN,D1,3,"The patient characteristics and doses of alfentanil and propofol of the
+remaining 209 patients are given in Table 1",adjudicator
+larsen2005,rob2,bradycardia_arrhythmia,2.1,PN,D1,2,"propofol 2–3 mg kg⫺1
+given within 5 and 20 s, respectively in a fast running saline infusion and followed immediately by
+either rocuronium 0.6 mg kg⫺1 or succinylcholine
+1.0 mg kg⫺1 over 5 s.",adjudicator
+larsen2005,rob2,bradycardia_arrhythmia,2.2,PY,D1,2,"until 40 s after its administration, hereby preventing
+him from seeing fasciculations after succinylcholine,",readers
+larsen2005,rob2,bradycardia_arrhythmia,2.3,PN,,,,readers
+larsen2005,rob2,bradycardia_arrhythmia,2.4,NA,,,,readers
+larsen2005,rob2,bradycardia_arrhythmia,2.5,NA,,,,readers
+larsen2005,rob2,bradycardia_arrhythmia,2.6,PN,D1,3,"The operation was cancelled
+before study drug administration in three patients
+(all succinylcholine group)",readers
+larsen2005,rob2,bradycardia_arrhythmia,2.7,PY,D1,4,Only one patient (succinylcholine group) required treatment of dysrhythmias.,readers
+larsen2005,rob2,bradycardia_arrhythmia,3.1,PY,D1,3,"The operation was cancelled
+before study drug administration in three patients
+(all succinylcholine group)",adjudicator
+larsen2005,rob2,bradycardia_arrhythmia,3.2,NA,,,,adjudicator
+larsen2005,rob2,bradycardia_arrhythmia,3.3,NA,,,,adjudicator
+larsen2005,rob2,bradycardia_arrhythmia,3.4,NA,,,,readers
+larsen2005,rob2,bradycardia_arrhythmia,4.1,PN,D1,4,"A persistent atrial fibrillation with a ventricular rate
+of 118–132 was treated with verapamil and sotalol
+after induction of anaesthesia.",readers
+larsen2005,rob2,bradycardia_arrhythmia,4.2,PN,D1,2,"The heart rate (HR), systolic and
+diastolic blood pressure (BP) were measured noninvasively before induction of anaesthesia (control),",readers
+larsen2005,rob2,bradycardia_arrhythmia,4.3,PY,D1,2,"Another anaesthesiologist (a senior member of
+the study group) blinded to the muscle relaxant and
+concealed in a room next to the operation theatre
+until 40 s after its administration, hereby preventing
+him from seeing fasciculations after succinylcholine",adjudicator
+larsen2005,rob2,bradycardia_arrhythmia,4.4,PY,D1,4,Only one patient (succinylcholine group) required treatment of dysrhythmias.,adjudicator
+larsen2005,rob2,bradycardia_arrhythmia,4.5,PN,D1,4,"A persistent atrial fibrillation with a ventricular rate
+of 118–132 was treated with verapamil and sotalol
+after induction of anaesthesia.",adjudicator
+larsen2005,rob2,bradycardia_arrhythmia,5.1,NI,,,,readers
+larsen2005,rob2,bradycardia_arrhythmia,5.2,NI,,,,readers
+larsen2005,rob2,bradycardia_arrhythmia,5.3,NI,,,,readers
+larsen2005,rob2,failed_intubation_rescue,1.1,NI,,,,readers
+larsen2005,rob2,failed_intubation_rescue,1.2,PY,D1,2,"theatre the patient was allocated by the concealed
+envelope method to receive either succinylcholine",readers
+larsen2005,rob2,failed_intubation_rescue,1.3,PN,D1,3,"The patient characteristics and doses of alfentanil and propofol of the
+remaining 209 patients are given in Table 1",adjudicator
+larsen2005,rob2,failed_intubation_rescue,2.1,PN,D1,2,"propofol 2–3 mg kg⫺1
+given within 5 and 20 s, respectively in a fast running saline infusion and followed immediately by
+either rocuronium 0.6 mg kg⫺1 or succinylcholine
+1.0 mg kg⫺1 over 5 s.",adjudicator
+larsen2005,rob2,failed_intubation_rescue,2.2,PY,D1,2,"until 40 s after its administration, hereby preventing
+him from seeing fasciculations after succinylcholine,",readers
+larsen2005,rob2,failed_intubation_rescue,2.3,PN,,,,readers
+larsen2005,rob2,failed_intubation_rescue,2.4,NA,,,,readers
+larsen2005,rob2,failed_intubation_rescue,2.5,NA,,,,readers
+larsen2005,rob2,failed_intubation_rescue,2.6,PN,D1,3,"The operation was cancelled
+before study drug administration in three patients
+(all succinylcholine group)",readers
+larsen2005,rob2,failed_intubation_rescue,2.7,PY,D1,3,"Although all patients were intubated,",readers
+larsen2005,rob2,failed_intubation_rescue,3.1,PY,D1,3,"A second statistical analysis was performed including the data of the 10 patients excluded from the
+study.",adjudicator
+larsen2005,rob2,failed_intubation_rescue,3.2,NA,,,,adjudicator
+larsen2005,rob2,failed_intubation_rescue,3.3,NA,,,,adjudicator
+larsen2005,rob2,failed_intubation_rescue,3.4,NA,,,,readers
+larsen2005,rob2,failed_intubation_rescue,4.1,N,D1,3,"In these patients tracheal intubation was successful either in the second, third or fourth attempt.",readers
+larsen2005,rob2,failed_intubation_rescue,4.2,PN,D1,2,"Another anaesthesiologist (a senior member of
+the study group) blinded to the muscle relaxant",readers
+larsen2005,rob2,failed_intubation_rescue,4.3,N,D1,2,"Another anaesthesiologist (a senior member of
+the study group) blinded to the muscle relaxant",readers
+larsen2005,rob2,failed_intubation_rescue,4.4,NA,,,,readers
+larsen2005,rob2,failed_intubation_rescue,4.5,NA,,,,readers
+larsen2005,rob2,failed_intubation_rescue,5.1,NI,,,,readers
+larsen2005,rob2,failed_intubation_rescue,5.2,NI,,,,readers
+larsen2005,rob2,failed_intubation_rescue,5.3,NI,,,,readers
+larsen2005,rob2,first_attempt_success,1.1,NI,,,,readers
+larsen2005,rob2,first_attempt_success,1.2,PY,D1,2,"theatre the patient was allocated by the concealed
+envelope method to receive either succinylcholine",readers
+larsen2005,rob2,first_attempt_success,1.3,PN,D1,3,"The patient characteristics and doses of alfentanil and propofol of the
+remaining 209 patients are given in Table 1",adjudicator
+larsen2005,rob2,first_attempt_success,2.1,PN,D1,2,"propofol 2–3 mg kg⫺1
+given within 5 and 20 s, respectively in a fast running saline infusion and followed immediately by
+either rocuronium 0.6 mg kg⫺1 or succinylcholine
+1.0 mg kg⫺1 over 5 s.",adjudicator
+larsen2005,rob2,first_attempt_success,2.2,PY,D1,2,"until 40 s after its administration, hereby preventing
+him from seeing fasciculations after succinylcholine,",readers
+larsen2005,rob2,first_attempt_success,2.3,PN,,,,readers
+larsen2005,rob2,first_attempt_success,2.4,NA,,,,readers
+larsen2005,rob2,first_attempt_success,2.5,NA,,,,readers
+larsen2005,rob2,first_attempt_success,2.6,PN,D1,3,"The operation was cancelled
+before study drug administration in three patients
+(all succinylcholine group)",readers
+larsen2005,rob2,first_attempt_success,2.7,PY,D1,3,"Tracheal intubation failed within
+30 s. in five patients in the succinylcholine group
+and in two patients in the rocuronium group, respectively.",readers
+larsen2005,rob2,first_attempt_success,3.1,PY,D1,3,"Tracheal intubation failed within
+30 s. in five patients in the succinylcholine group
+and in two patients in the rocuronium group, respectively.",readers
+larsen2005,rob2,first_attempt_success,3.2,NA,,,,readers
+larsen2005,rob2,first_attempt_success,3.3,NA,,,,readers
+larsen2005,rob2,first_attempt_success,3.4,NA,,,,readers
+larsen2005,rob2,first_attempt_success,4.1,N,D1,2,"Intubating conditions were
+graded as failed if tracheal intubation was not completed within 30 s.",readers
+larsen2005,rob2,first_attempt_success,4.2,N,D1,2,"commenced laryngoscopy with a MacIntosh blade
+number 3, 50 s after muscle relaxant administration,
+aiming at tracheal intubation exactly 60 s after the
+end of muscle relaxant injection.",readers
+larsen2005,rob2,first_attempt_success,4.3,N,D1,2,"Another anaesthesiologist (a senior member of
+the study group) blinded to the muscle relaxant",readers
+larsen2005,rob2,first_attempt_success,4.4,NA,,,,readers
+larsen2005,rob2,first_attempt_success,4.5,NA,,,,readers
+larsen2005,rob2,first_attempt_success,5.1,NI,,,,readers
+larsen2005,rob2,first_attempt_success,5.2,NI,,,,readers
+larsen2005,rob2,first_attempt_success,5.3,NI,,,,readers
+larsen2005,rob2,hypotension,1.1,NI,,,,readers
+larsen2005,rob2,hypotension,1.2,PY,D1,2,"theatre the patient was allocated by the concealed
+envelope method to receive either succinylcholine",readers
+larsen2005,rob2,hypotension,1.3,PN,D1,3,"The patient characteristics and doses of alfentanil and propofol of the
+remaining 209 patients are given in Table 1",adjudicator
+larsen2005,rob2,hypotension,2.1,PN,D1,2,"propofol 2–3 mg kg⫺1
+given within 5 and 20 s, respectively in a fast running saline infusion and followed immediately by
+either rocuronium 0.6 mg kg⫺1 or succinylcholine
+1.0 mg kg⫺1 over 5 s.",adjudicator
+larsen2005,rob2,hypotension,2.2,PY,D1,2,"until 40 s after its administration, hereby preventing
+him from seeing fasciculations after succinylcholine,",readers
+larsen2005,rob2,hypotension,2.3,PN,,,,readers
+larsen2005,rob2,hypotension,2.4,NA,,,,readers
+larsen2005,rob2,hypotension,2.5,NA,,,,readers
+larsen2005,rob2,hypotension,2.6,PN,D1,3,"The operation was cancelled
+before study drug administration in three patients
+(all succinylcholine group)",readers
+larsen2005,rob2,hypotension,2.7,PY,D1,3,"The operation was cancelled
+before study drug administration in three patients
+(all succinylcholine group)",readers
+larsen2005,rob2,hypotension,3.1,PY,D1,3,"The operation was cancelled
+before study drug administration in three patients
+(all succinylcholine group)",adjudicator
+larsen2005,rob2,hypotension,3.2,NA,,,,adjudicator
+larsen2005,rob2,hypotension,3.3,NA,,,,adjudicator
+larsen2005,rob2,hypotension,3.4,NA,,,,readers
+larsen2005,rob2,hypotension,4.1,PN,D1,4,"Eighteen patients in
+the succinylcholine group and 17 patients in the
+rocuronium group received treatment with ephedrine,
+volume and/or Trendelenburg’s position due to a
+decrease in BP.",readers
+larsen2005,rob2,hypotension,4.2,PN,D1,2,"The heart rate (HR), systolic and
+diastolic blood pressure (BP) were measured noninvasively before induction of anaesthesia (control),",readers
+larsen2005,rob2,hypotension,4.3,PY,D1,2,"Another anaesthesiologist (a senior member of
+the study group) blinded to the muscle relaxant and
+concealed in a room next to the operation theatre
+until 40 s after its administration, hereby preventing
+him from seeing fasciculations after succinylcholine",adjudicator
+larsen2005,rob2,hypotension,4.4,PY,D1,4,"Eighteen patients in
+the succinylcholine group and 17 patients in the
+rocuronium group received treatment with ephedrine,
+volume and/or Trendelenburg’s position due to a
+decrease in BP.",adjudicator
+larsen2005,rob2,hypotension,4.5,PN,,,,adjudicator
+larsen2005,rob2,hypotension,5.1,NI,,,,readers
+larsen2005,rob2,hypotension,5.2,NI,,,,readers
+larsen2005,rob2,hypotension,5.3,NI,,,,readers
+marsch2011,rob2,any_hypoxaemia,1.1,NI,,,,adjudicator
+marsch2011,rob2,any_hypoxaemia,1.2,PY,D1,2,"Using
+sealed envelopes, patients were randomly allocated by
+the study physician",readers
+marsch2011,rob2,any_hypoxaemia,1.3,PN,D1,6,"Apache II Score
+
+21 ± 7
+
+22 ± 7
+
+21 ± 6",readers
+marsch2011,rob2,any_hypoxaemia,2.1,N,D2,1,protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]: PARTICIPANT,readers
+marsch2011,rob2,any_hypoxaemia,2.2,Y,D1,7,"A limitation of this trial is the lack of a double-blind
+design.",readers
+marsch2011,rob2,any_hypoxaemia,2.3,PN,D1,2,"the
+management of difficulties and complications, if any,
+was at the discretion of the study physicians.",readers
+marsch2011,rob2,any_hypoxaemia,2.4,NA,,,,readers
+marsch2011,rob2,any_hypoxaemia,2.5,NA,,,,readers
+marsch2011,rob2,any_hypoxaemia,2.6,PN,D1,4,"Did not receive succinylcholine (n = 2)
+
+i Did not receive rocuronium (n = 2)",adjudicator
+marsch2011,rob2,any_hypoxaemia,2.7,PN,D1,3,"succinylcholine 73/196 = 37%; rocuronium
+66/195 = 34%; P = 0.67",adjudicator
+marsch2011,rob2,any_hypoxaemia,3.1,PY,D1,3,"Due to a severe shock state, pulse oxymetry could not
+measure oxygen saturation in four patients of the succinylcholine group and in six patients of the rocuronium group.",adjudicator
+marsch2011,rob2,any_hypoxaemia,3.2,NA,,,,adjudicator
+marsch2011,rob2,any_hypoxaemia,3.3,NA,,,,adjudicator
+marsch2011,rob2,any_hypoxaemia,3.4,NA,,,,adjudicator
+marsch2011,rob2,any_hypoxaemia,4.1,N,D1,3,"a decrease in oxygen saturation ≥
+5%, assessed by continuous pulse oxymetry",readers
+marsch2011,rob2,any_hypoxaemia,4.2,N,D1,3,"at any time
+between the start of the induction sequence and two
+minutes after the completion of the intubation.",readers
+marsch2011,rob2,any_hypoxaemia,4.3,PY,D2,1,protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]: PARTICIPANT,readers
+marsch2011,rob2,any_hypoxaemia,4.4,N,D1,3,"a decrease in oxygen saturation ≥
+5%, assessed by continuous pulse oxymetry",readers
+marsch2011,rob2,any_hypoxaemia,4.5,NA,,,,readers
+marsch2011,rob2,any_hypoxaemia,5.1,PN,D2,1,"5) desaturations, defined as saturation below 90% and/or any decrease in saturation of 5% or more.",adjudicator
+marsch2011,rob2,any_hypoxaemia,5.2,PN,D1,3,"detect a difference of 20% in the primary outcome, incidence of oxygen desaturation ≥ 5%",adjudicator
+marsch2011,rob2,any_hypoxaemia,5.3,PN,D1,3,"succinylcholine 73/196 = 37%; rocuronium
+66/195 = 34%; P = 0.67",adjudicator
+marsch2011,rob2,aspiration,1.1,NI,,,,adjudicator
+marsch2011,rob2,aspiration,1.2,PY,D1,2,"Using
+sealed envelopes, patients were randomly allocated by
+the study physician",readers
+marsch2011,rob2,aspiration,1.3,PN,D1,6,"Apache II Score
+
+21 ± 7
+
+22 ± 7
+
+21 ± 6",readers
+marsch2011,rob2,aspiration,2.1,N,D2,1,protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]: PARTICIPANT,readers
+marsch2011,rob2,aspiration,2.2,Y,D1,7,"A limitation of this trial is the lack of a double-blind
+design.",readers
+marsch2011,rob2,aspiration,2.3,PN,D1,2,"the
+management of difficulties and complications, if any,
+was at the discretion of the study physicians.",readers
+marsch2011,rob2,aspiration,2.4,NA,,,,readers
+marsch2011,rob2,aspiration,2.5,NA,,,,readers
+marsch2011,rob2,aspiration,2.6,PN,D1,4,"Did not receive succinylcholine (n = 2)
+
+i Did not receive rocuronium (n = 2)",adjudicator
+marsch2011,rob2,aspiration,2.7,PY,D1,7,"Aspiration†
+
+4 (2%)
+
+3 (1.5%)",adjudicator
+marsch2011,rob2,aspiration,3.1,Y,D1,4,"Lost to follow-up (n = 0)
+
+Lost to follow-up (n = 0)",readers
+marsch2011,rob2,aspiration,3.2,NA,,,,readers
+marsch2011,rob2,aspiration,3.3,NA,,,,readers
+marsch2011,rob2,aspiration,3.4,NA,,,,readers
+marsch2011,rob2,aspiration,4.1,N,D1,7,"Blood, gastric content, or foreign body visible below the vocal cords during
+laryngoscopy",readers
+marsch2011,rob2,aspiration,4.2,PN,D1,7,"Blood, gastric content, or foreign body visible below the vocal cords during
+laryngoscopy",readers
+marsch2011,rob2,aspiration,4.3,Y,D1,7,"A limitation of this trial is the lack of a double-blind
+design.",readers
+marsch2011,rob2,aspiration,4.4,PY,D1,7,"† Blood, gastric content, or foreign body visible below the vocal cords during
+laryngoscopy",adjudicator
+marsch2011,rob2,aspiration,4.5,PN,,,,adjudicator
+marsch2011,rob2,aspiration,5.1,PN,,,,adjudicator
+marsch2011,rob2,aspiration,5.2,NI,,,,adjudicator
+marsch2011,rob2,aspiration,5.3,PN,D1,7,"Aspiration†
+
+4 (2%)
+
+3 (1.5%)",adjudicator
+marsch2011,rob2,bradycardia_arrhythmia,1.1,NI,,,,adjudicator
+marsch2011,rob2,bradycardia_arrhythmia,1.2,PY,D1,2,"Using
+sealed envelopes, patients were randomly allocated by
+the study physician",readers
+marsch2011,rob2,bradycardia_arrhythmia,1.3,PN,D1,6,"Apache II Score
+
+21 ± 7
+
+22 ± 7
+
+21 ± 6",readers
+marsch2011,rob2,bradycardia_arrhythmia,2.1,N,D2,1,protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]: PARTICIPANT,readers
+marsch2011,rob2,bradycardia_arrhythmia,2.2,Y,D1,7,"A limitation of this trial is the lack of a double-blind
+design.",readers
+marsch2011,rob2,bradycardia_arrhythmia,2.3,PN,D1,2,"the
+management of difficulties and complications, if any,
+was at the discretion of the study physicians.",readers
+marsch2011,rob2,bradycardia_arrhythmia,2.4,NA,,,,readers
+marsch2011,rob2,bradycardia_arrhythmia,2.5,NA,,,,readers
+marsch2011,rob2,bradycardia_arrhythmia,2.6,PN,D1,4,"Did not receive succinylcholine (n = 2)
+
+i Did not receive rocuronium (n = 2)",adjudicator
+marsch2011,rob2,bradycardia_arrhythmia,2.7,PY,D1,7,"Ventricular fibrillation
+
+2 (1%)
+
+1 (0.5%)",adjudicator
+marsch2011,rob2,bradycardia_arrhythmia,3.1,Y,D1,4,"Lost to follow-up (n = 0)
+
+Lost to follow-up (n = 0)",readers
+marsch2011,rob2,bradycardia_arrhythmia,3.2,NA,,,,readers
+marsch2011,rob2,bradycardia_arrhythmia,3.3,NA,,,,readers
+marsch2011,rob2,bradycardia_arrhythmia,3.4,NA,,,,readers
+marsch2011,rob2,bradycardia_arrhythmia,4.1,PN,D1,7,"Ventricular fibrillation
+
+2 (1%)
+
+1 (0.5%)",readers
+marsch2011,rob2,bradycardia_arrhythmia,4.2,PN,D1,3,"haemodynamic consequences of intubation between the start of the induction
+sequence and five minutes after the completion of the
+intubation.",readers
+marsch2011,rob2,bradycardia_arrhythmia,4.3,PY,D2,1,protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]: PARTICIPANT,readers
+marsch2011,rob2,bradycardia_arrhythmia,4.4,PN,D1,7,"Ventricular fibrillation
+
+2 (1%)
+
+1 (0.5%)",readers
+marsch2011,rob2,bradycardia_arrhythmia,4.5,NA,,,,readers
+marsch2011,rob2,bradycardia_arrhythmia,5.1,NI,,,,adjudicator
+marsch2011,rob2,bradycardia_arrhythmia,5.2,NI,,,,adjudicator
+marsch2011,rob2,bradycardia_arrhythmia,5.3,PN,D1,7,"Ventricular fibrillation
+
+2 (1%)
+
+1 (0.5%)",adjudicator
+marsch2011,rob2,cardiac_arrest,1.1,NI,,,,adjudicator
+marsch2011,rob2,cardiac_arrest,1.2,PY,D1,2,"Using
+sealed envelopes, patients were randomly allocated by
+the study physician",readers
+marsch2011,rob2,cardiac_arrest,1.3,PN,D1,6,"Apache II Score
+
+21 ± 7
+
+22 ± 7
+
+21 ± 6",readers
+marsch2011,rob2,cardiac_arrest,2.1,N,D2,1,protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]: PARTICIPANT,readers
+marsch2011,rob2,cardiac_arrest,2.2,Y,D1,7,"A limitation of this trial is the lack of a double-blind
+design.",readers
+marsch2011,rob2,cardiac_arrest,2.3,PN,D1,2,"the
+management of difficulties and complications, if any,
+was at the discretion of the study physicians.",readers
+marsch2011,rob2,cardiac_arrest,2.4,NA,,,,readers
+marsch2011,rob2,cardiac_arrest,2.5,NA,,,,readers
+marsch2011,rob2,cardiac_arrest,2.6,PN,D1,4,"Did not receive succinylcholine (n = 2)
+
+i Did not receive rocuronium (n = 2)",adjudicator
+marsch2011,rob2,cardiac_arrest,2.7,PY,D1,4,"2 cardiac arrests prior to RSI
+
+1 cardiac arrest prior to RSI
+1 apnea prior to RSI",adjudicator
+marsch2011,rob2,cardiac_arrest,3.1,Y,D1,4,"Lost to follow-up (n = 0)
+
+Lost to follow-up (n = 0)",readers
+marsch2011,rob2,cardiac_arrest,3.2,NA,,,,readers
+marsch2011,rob2,cardiac_arrest,3.3,NA,,,,readers
+marsch2011,rob2,cardiac_arrest,3.4,NA,,,,readers
+marsch2011,rob2,cardiac_arrest,4.1,PN,D1,7,"Ventricular fibrillation
+
+2 (1%)
+
+1 (0.5%)
+
+Pulsless electrical activity
+
+4 (2%)
+
+3 (1.5%)",readers
+marsch2011,rob2,cardiac_arrest,4.2,PN,D1,3,"haemodynamic consequences of intubation between the start of the induction
+sequence and five minutes after the completion of the
+intubation.",readers
+marsch2011,rob2,cardiac_arrest,4.3,PY,D2,1,protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]: PARTICIPANT,readers
+marsch2011,rob2,cardiac_arrest,4.4,PN,D1,7,"Ventricular fibrillation
+
+2 (1%)
+
+1 (0.5%)
+
+Pulsless electrical activity
+
+4 (2%)
+
+3 (1.5%)",readers
+marsch2011,rob2,cardiac_arrest,4.5,NA,,,,readers
+marsch2011,rob2,cardiac_arrest,5.1,NI,,,,adjudicator
+marsch2011,rob2,cardiac_arrest,5.2,NI,,,,adjudicator
+marsch2011,rob2,cardiac_arrest,5.3,PN,D1,7,"Need of a vasopressor after intubation¶
+Cardiac arrest
+
+84 (42%)
+6 (3%)
+
+90 (45%)
+4 (2%)",adjudicator
+marsch2011,rob2,first_attempt_success,1.1,NI,,,,adjudicator
+marsch2011,rob2,first_attempt_success,1.2,PY,D1,2,"Using
+sealed envelopes, patients were randomly allocated by
+the study physician",readers
+marsch2011,rob2,first_attempt_success,1.3,PN,D1,6,"Apache II Score
+
+21 ± 7
+
+22 ± 7
+
+21 ± 6",readers
+marsch2011,rob2,first_attempt_success,2.1,N,D2,1,protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]: PARTICIPANT,readers
+marsch2011,rob2,first_attempt_success,2.2,Y,D1,7,"A limitation of this trial is the lack of a double-blind
+design.",readers
+marsch2011,rob2,first_attempt_success,2.3,PN,D1,2,"the
+management of difficulties and complications, if any,
+was at the discretion of the study physicians.",readers
+marsch2011,rob2,first_attempt_success,2.4,NA,,,,readers
+marsch2011,rob2,first_attempt_success,2.5,NA,,,,readers
+marsch2011,rob2,first_attempt_success,2.6,PN,D1,4,"Did not receive succinylcholine (n = 2)
+
+i Did not receive rocuronium (n = 2)",adjudicator
+marsch2011,rob2,first_attempt_success,2.7,PN,D1,4,"More than one intubation attempt was required in 32/
+200 patients under succinylcholine and in 36/201
+patients under rocuronium",adjudicator
+marsch2011,rob2,first_attempt_success,3.1,Y,D1,4,"Lost to follow-up (n = 0)
+
+Lost to follow-up (n = 0)",readers
+marsch2011,rob2,first_attempt_success,3.2,NA,,,,readers
+marsch2011,rob2,first_attempt_success,3.3,NA,,,,readers
+marsch2011,rob2,first_attempt_success,3.4,NA,,,,readers
+marsch2011,rob2,first_attempt_success,4.1,N,D1,4,"More than one intubation attempt was required in 32/
+200 patients under succinylcholine and in 36/201
+patients under rocuronium",readers
+marsch2011,rob2,first_attempt_success,4.2,PN,D1,4,"More than one intubation attempt was required in 32/
+200 patients under succinylcholine and in 36/201
+patients under rocuronium",readers
+marsch2011,rob2,first_attempt_success,4.3,Y,D1,7,"A limitation of this trial is the lack of a double-blind
+design.",readers
+marsch2011,rob2,first_attempt_success,4.4,PY,D1,2,"management of difficulties and complications, if any,
+was at the discretion of the study physicians.",adjudicator
+marsch2011,rob2,first_attempt_success,4.5,PN,,,,adjudicator
+marsch2011,rob2,first_attempt_success,5.1,PN,D2,1,defined as either uncompleted intubation attempt within 90 sec or starting a second intubation attempt,adjudicator
+marsch2011,rob2,first_attempt_success,5.2,PN,D1,4,"More than one intubation attempt was required in 32/
+200 patients under succinylcholine and in 36/201
+patients under rocuronium",adjudicator
+marsch2011,rob2,first_attempt_success,5.3,PN,D1,4,"More than one intubation attempt was required in 32/
+200 patients under succinylcholine and in 36/201
+patients under rocuronium",adjudicator
+marsch2011,rob2,hypotension,1.1,NI,,,,adjudicator
+marsch2011,rob2,hypotension,1.2,PY,D1,2,"Using
+sealed envelopes, patients were randomly allocated by
+the study physician",readers
+marsch2011,rob2,hypotension,1.3,PN,D1,6,"Apache II Score
+
+21 ± 7
+
+22 ± 7
+
+21 ± 6",readers
+marsch2011,rob2,hypotension,2.1,N,D2,1,protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]: PARTICIPANT,readers
+marsch2011,rob2,hypotension,2.2,Y,D1,7,"A limitation of this trial is the lack of a double-blind
+design.",readers
+marsch2011,rob2,hypotension,2.3,PN,D1,2,"the
+management of difficulties and complications, if any,
+was at the discretion of the study physicians.",readers
+marsch2011,rob2,hypotension,2.4,NA,,,,readers
+marsch2011,rob2,hypotension,2.5,NA,,,,readers
+marsch2011,rob2,hypotension,2.6,PN,D1,4,"Did not receive succinylcholine (n = 2)
+
+i Did not receive rocuronium (n = 2)",adjudicator
+marsch2011,rob2,hypotension,2.7,PN,D1,7,"Need of a vasopressor after intubation¶
+Cardiac arrest
+
+84 (42%)
+6 (3%)
+
+90 (45%)
+4 (2%)",adjudicator
+marsch2011,rob2,hypotension,3.1,Y,D1,4,"Lost to follow-up (n = 0)
+
+Lost to follow-up (n = 0)",readers
+marsch2011,rob2,hypotension,3.2,NA,,,,readers
+marsch2011,rob2,hypotension,3.3,NA,,,,readers
+marsch2011,rob2,hypotension,3.4,NA,,,,readers
+marsch2011,rob2,hypotension,4.1,N,D1,7,"Need of vasopressor was defined as an intravenous bolus of a vasopressor
+or an increase in infusion rate of a running catecholamine infusion.",readers
+marsch2011,rob2,hypotension,4.2,PN,D1,3,"haemodynamic consequences of intubation between the start of the induction
+sequence and five minutes after the completion of the
+intubation.",readers
+marsch2011,rob2,hypotension,4.3,Y,D1,7,"A limitation of this trial is the lack of a double-blind
+design.",readers
+marsch2011,rob2,hypotension,4.4,Y,D1,7,"Need of vasopressor was defined as an intravenous bolus of a vasopressor
+or an increase in infusion rate of a running catecholamine infusion.",readers
+marsch2011,rob2,hypotension,4.5,PN,,,,readers
+marsch2011,rob2,hypotension,5.1,NI,,,,adjudicator
+marsch2011,rob2,hypotension,5.2,PN,D2,1,"4) hemodynamic sequelae of intubation, defined as events requiring injection of vasoactive drugs",adjudicator
+marsch2011,rob2,hypotension,5.3,PN,D1,7,"Need of a vasopressor after intubation¶
+Cardiac arrest
+
+84 (42%)
+6 (3%)
+
+90 (45%)
+4 (2%)",adjudicator
+marsch2011,rob2,mortality,1.1,NI,,,,adjudicator
+marsch2011,rob2,mortality,1.2,PY,D1,2,"Using
+sealed envelopes, patients were randomly allocated by
+the study physician",readers
+marsch2011,rob2,mortality,1.3,PN,D1,6,"Apache II Score
+
+21 ± 7
+
+22 ± 7
+
+21 ± 6",readers
+marsch2011,rob2,mortality,2.1,N,D2,1,protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]: PARTICIPANT,readers
+marsch2011,rob2,mortality,2.2,Y,D1,7,"A limitation of this trial is the lack of a double-blind
+design.",readers
+marsch2011,rob2,mortality,2.3,PN,D1,2,"the
+management of difficulties and complications, if any,
+was at the discretion of the study physicians.",readers
+marsch2011,rob2,mortality,2.4,NA,,,,readers
+marsch2011,rob2,mortality,2.5,NA,,,,readers
+marsch2011,rob2,mortality,2.6,PN,D1,4,"Did not receive succinylcholine (n = 2)
+
+i Did not receive rocuronium (n = 2)",adjudicator
+marsch2011,rob2,mortality,2.7,PN,D1,6,"28-day mortality
+
+73 (37%)
+
+82 (41%)",adjudicator
+marsch2011,rob2,mortality,3.1,Y,D1,4,"Lost to follow-up (n = 0)
+
+Lost to follow-up (n = 0)",readers
+marsch2011,rob2,mortality,3.2,NA,,,,readers
+marsch2011,rob2,mortality,3.3,NA,,,,readers
+marsch2011,rob2,mortality,3.4,NA,,,,readers
+marsch2011,rob2,mortality,4.1,PN,D1,6,"28-day mortality
+
+73 (37%)
+
+82 (41%)
+
+53 (36%)",readers
+marsch2011,rob2,mortality,4.2,PN,D1,6,"28-day mortality
+
+73 (37%)
+
+82 (41%)
+
+53 (36%)",readers
+marsch2011,rob2,mortality,4.3,PY,D2,1,protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]: PARTICIPANT,adjudicator
+marsch2011,rob2,mortality,4.4,N,D1,6,"28-day mortality
+
+73 (37%)
+
+82 (41%)
+
+53 (36%)",readers
+marsch2011,rob2,mortality,4.5,NA,,,,readers
+marsch2011,rob2,mortality,5.1,PN,,,,adjudicator
+marsch2011,rob2,mortality,5.2,NI,,,,adjudicator
+marsch2011,rob2,mortality,5.3,PN,D1,6,"28-day mortality
+
+73 (37%)
+
+82 (41%)",adjudicator
+marsch2011,rob2,severe_hypoxaemia,1.1,NI,,,,adjudicator
+marsch2011,rob2,severe_hypoxaemia,1.2,PY,D1,2,"Using
+sealed envelopes, patients were randomly allocated by
+the study physician",readers
+marsch2011,rob2,severe_hypoxaemia,1.3,PN,D1,6,"Apache II Score
+
+21 ± 7
+
+22 ± 7
+
+21 ± 6",readers
+marsch2011,rob2,severe_hypoxaemia,2.1,N,D2,1,protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]: PARTICIPANT,readers
+marsch2011,rob2,severe_hypoxaemia,2.2,Y,D1,7,"A limitation of this trial is the lack of a double-blind
+design.",readers
+marsch2011,rob2,severe_hypoxaemia,2.3,PN,D1,2,"the
+management of difficulties and complications, if any,
+was at the discretion of the study physicians.",readers
+marsch2011,rob2,severe_hypoxaemia,2.4,NA,,,,readers
+marsch2011,rob2,severe_hypoxaemia,2.5,NA,,,,readers
+marsch2011,rob2,severe_hypoxaemia,2.6,PN,D1,4,"Did not receive succinylcholine (n = 2)
+
+i Did not receive rocuronium (n = 2)",adjudicator
+marsch2011,rob2,severe_hypoxaemia,2.7,PN,D1,3,"severe oxygen desaturations (succinylcholine 20/196 = 10%; rocuronium 20/
+195 = 10%; P = 1.0)",adjudicator
+marsch2011,rob2,severe_hypoxaemia,3.1,PN,D1,3,"Due to a severe shock state, pulse oxymetry could not
+measure oxygen saturation in four patients of the succinylcholine group and in six patients of the rocuronium group.",adjudicator
+marsch2011,rob2,severe_hypoxaemia,3.2,N,,,,adjudicator
+marsch2011,rob2,severe_hypoxaemia,3.3,PY,D1,3,"Due to a severe shock state, pulse oxymetry could not
+measure oxygen saturation",adjudicator
+marsch2011,rob2,severe_hypoxaemia,3.4,PN,D1,3,"Due to a severe shock state, pulse oxymetry could not
+measure oxygen saturation in four patients of the succinylcholine group and in six patients of the rocuronium group.",adjudicator
+marsch2011,rob2,severe_hypoxaemia,4.1,N,D1,3,"A severe
+oxygen desaturation was defined as a decrease in oxygen
+saturation of ≥ 5% leading to a saturation value of ≤
+80%.",readers
+marsch2011,rob2,severe_hypoxaemia,4.2,N,D1,3,"at any time
+between the start of the induction sequence and two
+minutes after the completion of the intubation.",readers
+marsch2011,rob2,severe_hypoxaemia,4.3,PY,D2,1,protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]: PARTICIPANT,readers
+marsch2011,rob2,severe_hypoxaemia,4.4,N,D1,3,"a decrease in oxygen saturation ≥
+5%, assessed by continuous pulse oxymetry",readers
+marsch2011,rob2,severe_hypoxaemia,4.5,NA,,,,readers
+marsch2011,rob2,severe_hypoxaemia,5.1,PN,D2,1,"5) desaturations, defined as saturation below 90% and/or any decrease in saturation of 5% or more.",adjudicator
+marsch2011,rob2,severe_hypoxaemia,5.2,NI,,,,adjudicator
+marsch2011,rob2,severe_hypoxaemia,5.3,PN,D1,3,"severe oxygen desaturations (succinylcholine 20/196 = 10%; rocuronium 20/
+195 = 10%; P = 1.0)",adjudicator
+sluga2005,rob2,any_hypoxaemia,1.1,NI,,,,readers
+sluga2005,rob2,any_hypoxaemia,1.2,PY,D1,2,Patients were randomly allocated (sealed envelopes),readers
+sluga2005,rob2,any_hypoxaemia,1.3,N,D1,3,There was no statistically significant difference between the groups.,readers
+sluga2005,rob2,any_hypoxaemia,2.1,PN,D1,5,we opted for a single-blind study design.,readers
+sluga2005,rob2,any_hypoxaemia,2.2,Y,D1,2,The staff anesthesiologist was not blinded to the neuromuscular blocking drug used,readers
+sluga2005,rob2,any_hypoxaemia,2.3,PN,D1,3,"One-hundredeighty patients were randomized, received the allocated treatment, and were included in the analysis",readers
+sluga2005,rob2,any_hypoxaemia,2.4,NA,,,,readers
+sluga2005,rob2,any_hypoxaemia,2.5,NA,,,,readers
+sluga2005,rob2,any_hypoxaemia,2.6,Y,D1,3,"One-hundredeighty patients were randomized, received the allocated treatment, and were included in the analysis",readers
+sluga2005,rob2,any_hypoxaemia,2.7,NA,,,,readers
+sluga2005,rob2,any_hypoxaemia,3.1,Y,D1,4,A desaturation occurred in 5 of 90 patients in the succinylcholine group and in 9 of 90 patients of the rocuronium group,readers
+sluga2005,rob2,any_hypoxaemia,3.2,NA,,,,readers
+sluga2005,rob2,any_hypoxaemia,3.3,NA,,,,readers
+sluga2005,rob2,any_hypoxaemia,3.4,NA,,,,readers
+sluga2005,rob2,any_hypoxaemia,4.1,N,D1,2,Desaturation was defined as either a saturation ⱕ90% or a decrease in saturation of ⱖ5% occurring at any time between the start of the induction sequence and 3 min after the completion of the intubation.,readers
+sluga2005,rob2,any_hypoxaemia,4.2,N,D1,2,Desaturation was defined as either a saturation ⱕ90% or a decrease in saturation of ⱖ5% occurring at any time between the start of the induction sequence and 3 min after the completion of the intubation.,readers
+sluga2005,rob2,any_hypoxaemia,4.3,PY,D1,2,The staff anesthesiologist was not blinded to the neuromuscular blocking drug used,readers
+sluga2005,rob2,any_hypoxaemia,4.4,N,D1,2,Desaturation was defined as either a saturation ⱕ90% or a decrease in saturation of ⱖ5%,readers
+sluga2005,rob2,any_hypoxaemia,4.5,NA,,,,readers
+sluga2005,rob2,any_hypoxaemia,5.1,NI,,,,readers
+sluga2005,rob2,any_hypoxaemia,5.2,NI,,,,readers
+sluga2005,rob2,any_hypoxaemia,5.3,NI,,,,readers
+sluga2005,rob2,failed_intubation_rescue,1.1,NI,,,,readers
+sluga2005,rob2,failed_intubation_rescue,1.2,PY,D1,2,Patients were randomly allocated (sealed envelopes),readers
+sluga2005,rob2,failed_intubation_rescue,1.3,N,D1,3,There was no statistically significant difference between the groups.,readers
+sluga2005,rob2,failed_intubation_rescue,2.1,PN,D1,5,we opted for a single-blind study design.,readers
+sluga2005,rob2,failed_intubation_rescue,2.2,Y,D1,2,The staff anesthesiologist was not blinded to the neuromuscular blocking drug used,readers
+sluga2005,rob2,failed_intubation_rescue,2.3,PN,D1,3,"One-hundredeighty patients were randomized, received the allocated treatment, and were included in the analysis",readers
+sluga2005,rob2,failed_intubation_rescue,2.4,NA,,,,readers
+sluga2005,rob2,failed_intubation_rescue,2.5,NA,,,,readers
+sluga2005,rob2,failed_intubation_rescue,2.6,Y,D1,3,"One-hundredeighty patients were randomized, received the allocated treatment, and were included in the analysis",readers
+sluga2005,rob2,failed_intubation_rescue,2.7,NA,,,,readers
+sluga2005,rob2,failed_intubation_rescue,3.1,Y,D1,3,All remaining nine patients were successfully endotracheally intubated in the second attempt.,readers
+sluga2005,rob2,failed_intubation_rescue,3.2,NA,,,,readers
+sluga2005,rob2,failed_intubation_rescue,3.3,NA,,,,readers
+sluga2005,rob2,failed_intubation_rescue,3.4,NA,,,,readers
+sluga2005,rob2,failed_intubation_rescue,4.1,PN,D1,3,All remaining nine patients were successfully endotracheally intubated in the second attempt.,readers
+sluga2005,rob2,failed_intubation_rescue,4.2,PN,D1,3,All remaining nine patients were successfully endotracheally intubated in the second attempt.,readers
+sluga2005,rob2,failed_intubation_rescue,4.3,Y,D1,2,The staff anesthesiologist was not blinded to the neuromuscular blocking drug used,readers
+sluga2005,rob2,failed_intubation_rescue,4.4,PN,D1,2,The endotracheal intubation sequence was defined as time interval between the injection of propofol and the first appearance of end-tidal carbon dioxide on the screen of the monitor.,adjudicator
+sluga2005,rob2,failed_intubation_rescue,4.5,NA,,,,adjudicator
+sluga2005,rob2,failed_intubation_rescue,5.1,NI,,,,readers
+sluga2005,rob2,failed_intubation_rescue,5.2,NI,,,,readers
+sluga2005,rob2,failed_intubation_rescue,5.3,NI,,,,readers
+sluga2005,rob2,first_attempt_success,1.1,NI,,,,readers
+sluga2005,rob2,first_attempt_success,1.2,PY,D1,2,Patients were randomly allocated (sealed envelopes),readers
+sluga2005,rob2,first_attempt_success,1.3,N,D1,3,There was no statistically significant difference between the groups.,readers
+sluga2005,rob2,first_attempt_success,2.1,PN,D1,5,we opted for a single-blind study design.,readers
+sluga2005,rob2,first_attempt_success,2.2,Y,D1,2,The staff anesthesiologist was not blinded to the neuromuscular blocking drug used,readers
+sluga2005,rob2,first_attempt_success,2.3,PN,D1,3,"One-hundredeighty patients were randomized, received the allocated treatment, and were included in the analysis",readers
+sluga2005,rob2,first_attempt_success,2.4,NA,,,,readers
+sluga2005,rob2,first_attempt_success,2.5,NA,,,,readers
+sluga2005,rob2,first_attempt_success,2.6,Y,D1,3,"One-hundredeighty patients were randomized, received the allocated treatment, and were included in the analysis",readers
+sluga2005,rob2,first_attempt_success,2.7,NA,,,,readers
+sluga2005,rob2,first_attempt_success,3.1,Y,D1,3,Eighty-six of 90 patients in the succinylcholine group and 85 of 90 patients in the rocuronium group were intubated during the first attempt,readers
+sluga2005,rob2,first_attempt_success,3.2,NA,,,,readers
+sluga2005,rob2,first_attempt_success,3.3,NA,,,,readers
+sluga2005,rob2,first_attempt_success,3.4,NA,,,,readers
+sluga2005,rob2,first_attempt_success,4.1,PN,D1,3,Eighty-six of 90 patients in the succinylcholine group and 85 of 90 patients in the rocuronium group were intubated during the first attempt,readers
+sluga2005,rob2,first_attempt_success,4.2,PN,D1,3,Eighty-six of 90 patients in the succinylcholine group and 85 of 90 patients in the rocuronium group were intubated during the first attempt,readers
+sluga2005,rob2,first_attempt_success,4.3,Y,D1,2,The staff anesthesiologist was not blinded to the neuromuscular blocking drug used,readers
+sluga2005,rob2,first_attempt_success,4.4,PY,D1,2,"The staff anesthesiologist was not blinded to the neuromuscular blocking drug used, and the management of difficulties and complications, if any, was left to his discretion.",adjudicator
+sluga2005,rob2,first_attempt_success,4.5,PN,D1,2,"To minimize bias, intubations were performed by three different anesthesiologists who had no personal preference for one of the two neuromuscular blocking drugs.",adjudicator
+sluga2005,rob2,first_attempt_success,5.1,NI,,,,readers
+sluga2005,rob2,first_attempt_success,5.2,NI,,,,readers
+sluga2005,rob2,first_attempt_success,5.3,NI,,,,readers
+april2018,robins,bradycardia_arrhythmia,B1,N,,,,readers
+april2018,robins,bradycardia_arrhythmia,B2,PY,D1,4,"Factors such as provider preference or patient contraindications (eg, hyperkalemia, neurologic conditions) may have biased the analysis.",readers
+april2018,robins,bradycardia_arrhythmia,B3,PN,D1,3,all of which were diagnosed clinically by the intubating provider except where otherwise speciﬁed,readers
+april2018,robins,cardiac_arrest,B1,N,,,,readers
+april2018,robins,cardiac_arrest,B2,PY,D1,4,"Factors such as provider preference or patient contraindications (eg, hyperkalemia, neurologic conditions) may have biased the analysis.",readers
+april2018,robins,cardiac_arrest,B3,N,D1,3,cardiac arrest (loss of pulses during or immediately after intubation),readers
+april2018,robins,malignant_hyperthermia,B1,N,D1,7,Adverse events (% of encounters),adjudicator
+april2018,robins,malignant_hyperthermia,B2,PN,,,,adjudicator
+april2018,robins,malignant_hyperthermia,B3,PN,D1,3,all of which were diagnosed clinically by the intubating provider except where otherwise speciﬁed,adjudicator
+april2018,robins,malignant_hyperthermia,1.1,SN,D1,8,"we have no data in regard to any patientspeciﬁc reasons, if any, for each intubating provider’s choice of paralytic, which perhaps caused confounding in our results.",adjudicator
+april2018,robins,malignant_hyperthermia,1.2,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,1.3,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,1.4,N,,,,adjudicator
+april2018,robins,malignant_hyperthermia,2.1,Y,D1,2,Inclusion criteria included receipt of succinylcholine or rocuronium before the ﬁrst intubation attempt.,adjudicator
+april2018,robins,malignant_hyperthermia,2.2,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,2.3,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,2.4,PN,D1,4,encouraging completion of data forms by intubating providers as soon as possible after an intubation procedure.,adjudicator
+april2018,robins,malignant_hyperthermia,2.5,PN,D1,2,"After data upload, study investigators reviewed all data, using quality assurance algorithms to identify and correct data entry errors.",adjudicator
+april2018,robins,malignant_hyperthermia,3.1,Y,D1,2,Inclusion criteria included receipt of succinylcholine or rocuronium before the ﬁrst intubation attempt.,adjudicator
+april2018,robins,malignant_hyperthermia,3.2,PN,,,,adjudicator
+april2018,robins,malignant_hyperthermia,3.3,PN,D1,3,"NEAR collected data on 5,071 encounters (96.7% data capture).",adjudicator
+april2018,robins,malignant_hyperthermia,3.4,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,3.5,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,3.6,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,3.7,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,3.8,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,4.1,PY,D1,3,"We included 2,275 intubation encounters using succinylcholine and 1,800 encounters using rocuronium (Figure 1).",adjudicator
+april2018,robins,malignant_hyperthermia,4.2,PY,D1,5,"Any adverse event, %",adjudicator
+april2018,robins,malignant_hyperthermia,4.3,PY,D1,2,We did not exclude patients with other missing data unrelated to these variables.,adjudicator
+april2018,robins,malignant_hyperthermia,4.4,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,4.5,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,4.6,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,4.7,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,4.8,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,4.9,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,4.10,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,4.11,NA,,,,adjudicator
+april2018,robins,malignant_hyperthermia,5.1,PN,D1,2,Intubating providers at each participating site for the present iteration used a standard data collection instrument to provide information about each patient encounter involving intubation,adjudicator
+april2018,robins,malignant_hyperthermia,5.2,Y,D1,3,all of which were diagnosed clinically by the intubating provider except where otherwise speciﬁed,adjudicator
+april2018,robins,malignant_hyperthermia,5.3,WY,D1,3,all of which were diagnosed clinically by the intubating provider except where otherwise speciﬁed,adjudicator
+april2018,robins,malignant_hyperthermia,6.1,NI,,,,adjudicator
+april2018,robins,malignant_hyperthermia,6.2,PN,D1,3,We deﬁned an adverse event as the occurrence of any of the following events captured by the NEAR data collection forms,adjudicator
+april2018,robins,malignant_hyperthermia,6.3,PN,D1,7,Adverse events (% of encounters),adjudicator
+april2018,robins,malignant_hyperthermia,6.4,PN,D1,4,Adverse events occurred in 14.7% of succinylcholine encounters versus 14.8% of rocuronium encounters,adjudicator
+bakhsh2026,robins,cardiac_arrest,B1,N,D1,4,The secondary outcome and exploratory peri-intubation safety endpoints were compared between paralytic groups using unadjusted absolute differences with 95% CI.,readers
+bakhsh2026,robins,cardiac_arrest,B2,Y,D1,2,"paralytic selection in this cohort was clinician-directed and was influenced by perceived contraindications or precautions to succinylcholine (e.g., concern for hyperkalemia risk), with rocuronium used when succinylcholine was avoided.",readers
+bakhsh2026,robins,cardiac_arrest,B3,PN,D1,2,"All patients were monitored with continuous electrocardiography, pulse oximetry, non-invasive blood pressure, and respiratory rate monitoring.",readers
+billups2019,robins,awareness,B1,N,,,,readers
+billups2019,robins,awareness,B2,PY,D1,3,"Baseline characteristics were similar between groups, except that those who received succinylcholine were more likely to be scene runs, to be transported from the trauma scene, and to receive a long-acting paralytic for transport (Table 1).",readers
+billups2019,robins,awareness,B3,N,D1,4,The bold text highlights patients paralyzed without sedation based on each medication's duration of effect.,readers
+demasi2025,robins,cardiac_arrest,B1,N,D1,16,An aOR could not be calculated for cardiac arrest owing to the limited number of events.,adjudicator
+demasi2025,robins,cardiac_arrest,B2,PY,D1,7,"Our study observed a numerically higher incidence of severe complications in the rocuronium group (24.5% versus 14.1%) that was not significant after adjusting for covariates, suggesting that rocuronium may have been preferentially used in sicker patients.",adjudicator
+demasi2025,robins,cardiac_arrest,B3,N,D1,5,"In both trials, a trained observer who was not involved in the performance of intubation prospectively recorded data.",adjudicator
+demasi2025,robins,cardiac_arrest,1.1,SN,D1,16,An aOR could not be calculated for cardiac arrest owing to the limited number of events.,adjudicator
+demasi2025,robins,cardiac_arrest,1.2,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,1.3,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,1.4,PY,D1,7,"Our study observed a numerically higher incidence of severe complications in the rocuronium group (24.5% versus 14.1%) that was not significant after adjusting for covariates, suggesting that rocuronium may have been preferentially used in sicker patients.",adjudicator
+demasi2025,robins,cardiac_arrest,2.1,Y,D1,5,"In these trials, the neuromuscular blocking agent was selected by treating clinicians according to their usual practice without influence from the trial protocols.",adjudicator
+demasi2025,robins,cardiac_arrest,2.2,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,2.3,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,2.4,PN,D1,5,"In both trials, a trained observer who was not involved in the performance of intubation prospectively recorded data.",adjudicator
+demasi2025,robins,cardiac_arrest,2.5,PN,D1,5,This secondary analysis included all patients in the data sets who received succinylcholine or rocuronium. Patients in the trial data sets who received both succinylcholine and rocuronium were excluded.,adjudicator
+demasi2025,robins,cardiac_arrest,3.1,Y,D1,5,The secondary outcome was the occurrence of severe complications between induction and 2 minutes after intubation,adjudicator
+demasi2025,robins,cardiac_arrest,3.2,N,D1,5,The secondary outcome was the occurrence of severe complications between induction and 2 minutes after intubation,adjudicator
+demasi2025,robins,cardiac_arrest,3.3,PY,D1,5,Patients in the trial data sets who received both succinylcholine and rocuronium were excluded.,adjudicator
+demasi2025,robins,cardiac_arrest,3.4,PY,D1,5,Patients in the trial data sets who received both succinylcholine and rocuronium were excluded.,adjudicator
+demasi2025,robins,cardiac_arrest,3.5,NI,,,,adjudicator
+demasi2025,robins,cardiac_arrest,3.6,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,3.7,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,3.8,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,4.1,Y,D1,6,Patients who did not receive a neuromuscular blocking agent (n=96) or received both succinylcholine and rocuronium (n=5) were excluded (Figure 1).,adjudicator
+demasi2025,robins,cardiac_arrest,4.2,PY,D1,7,Cardiac arrest during intubation occurred in no patients who received succinylcholine and 13 patients (0.7%) who received rocuronium.,adjudicator
+demasi2025,robins,cardiac_arrest,4.3,PY,D1,16,An aOR could not be calculated for cardiac arrest owing to the limited number of events.,adjudicator
+demasi2025,robins,cardiac_arrest,4.4,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,4.5,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,4.6,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,4.7,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,4.8,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,4.9,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,4.10,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,4.11,NA,,,,adjudicator
+demasi2025,robins,cardiac_arrest,5.1,PN,D1,5,"In both trials, a trained observer who was not involved in the performance of intubation prospectively recorded data.",adjudicator
+demasi2025,robins,cardiac_arrest,5.2,PY,D1,5,"In both trials, a trained observer who was not involved in the performance of intubation prospectively recorded data.",adjudicator
+demasi2025,robins,cardiac_arrest,5.3,PN,D1,5,"severe hypoxemia (peripheral oxygen saturation, <80%), severe hypotension (systolic blood pressure, <65 mmHg), new or increased use of vasopressors, cardiac arrest, or death",adjudicator
+demasi2025,robins,cardiac_arrest,6.1,PN,D1,5,We performed a post hoc secondary analysis of the data sets from the Direct versus Video Laryngoscope (DEVICE) trial,adjudicator
+demasi2025,robins,cardiac_arrest,6.2,PN,D1,5,The secondary outcome was the occurrence of severe complications between induction and 2 minutes after intubation,adjudicator
+demasi2025,robins,cardiac_arrest,6.3,PN,D1,16,An aOR could not be calculated for cardiac arrest owing to the limited number of events.,adjudicator
+demasi2025,robins,cardiac_arrest,6.4,PN,D1,7,Cardiac arrest during intubation occurred in no patients who received succinylcholine and 13 patients (0.7%) who received rocuronium.,adjudicator
+driver2023,robins,awareness,B1,Y,D1,3,"For the primary outcome, awareness of paralysis, we adjusted for preintubation mental status by dichotomizing the RASS",readers
+driver2023,robins,awareness,B2,NA,,,,readers
+driver2023,robins,awareness,B3,N,D1,3,"A modiﬁed Brice questionnaire, a well-accepted and validated method for evaluating patient memories, was used to evaluate both outcomes, consistent with prior work.9-13",readers
+driver2023,robins,awareness,1.1,WN,D1,3,and preintubation shock index (heart rate divided by systolic blood pressure).,readers
+driver2023,robins,awareness,1.2,PY,D1,5,Mental status was assessed by the intubating physician prior to intubation and completed on the postintubation data collection form.,readers
+driver2023,robins,awareness,1.3,Y,D1,3,"whether the patient received sedation after intubation (ie, whether either ketamine or propofol was administered following intubation)",readers
+driver2023,robins,awareness,1.4,N,,,,readers
+driver2023,robins,awareness,2.1,Y,D1,3,neuromuscular blocking agent (rocuronium vs succinylcholine),readers
+driver2023,robins,awareness,2.2,NA,,,,readers
+driver2023,robins,awareness,2.3,NA,,,,readers
+driver2023,robins,awareness,2.4,PN,D1,2,They prospectively observe and record the following data: patient demographic characteristics; vital signs prior to intubation; oxygen saturation during and following the intubation procedure; medications used to facilitate intubation;,readers
+driver2023,robins,awareness,2.5,PN,D1,2,They prospectively observe and record the following data: patient demographic characteristics; vital signs prior to intubation; oxygen saturation during and following the intubation procedure; medications used to facilitate intubation;,readers
+driver2023,robins,awareness,3.1,Y,D1,3,"To undergo adjudication for awareness of paralysis, patients needed a memory of wakeful paralysis, which could occur prior to or following losing consciousness from the sedative administered to facilitate intubation.",readers
+driver2023,robins,awareness,3.2,N,D1,3,"the primary goal of the project was to determine memories related to ED or early-ICU care, and not representative of later memories such as during the peri-extubation period.",readers
+driver2023,robins,awareness,3.3,PN,D1,4,591 Patients without follow-up data,adjudicator
+driver2023,robins,awareness,3.4,NA,,,,adjudicator
+driver2023,robins,awareness,3.5,NA,,,,readers
+driver2023,robins,awareness,3.6,NA,,,,readers
+driver2023,robins,awareness,3.7,NA,,,,readers
+driver2023,robins,awareness,3.8,NA,,,,readers
+driver2023,robins,awareness,4.1,PY,D1,4,"1,477 Adult patients with prospective intubation data",readers
+driver2023,robins,awareness,4.2,N,D1,4,591 Patients without follow-up data,readers
+driver2023,robins,awareness,4.3,N,D1,3,"Multiple imputations with predictive mean matching were performed to estimate missing shock index values, which were used only in this model.",readers
+driver2023,robins,awareness,4.4,PY,D1,3,"Of 1,937 patients intubated during the study period, data were available for 886 patients (Fig 1), representing the primary cohort for this analysis.",adjudicator
+driver2023,robins,awareness,4.5,PY,D1,10,"This group, likely characterized by shorter times from extubation to discharge, might have had higher levels of mental status and have been more likely to recall awareness of events during intubation and mechanical ventilation.",adjudicator
+driver2023,robins,awareness,4.6,SN,D1,10,This would bias the results toward a lower proportion recall of awareness of paralysis than actually occurred.,adjudicator
+driver2023,robins,awareness,4.7,NA,,,,adjudicator
+driver2023,robins,awareness,4.8,NA,,,,adjudicator
+driver2023,robins,awareness,4.9,NA,,,,adjudicator
+driver2023,robins,awareness,4.10,NA,,,,readers
+driver2023,robins,awareness,4.11,N,D1,10,"This group, likely characterized by shorter times from extubation to discharge, might have had higher levels of mental status and have been more likely to recall awareness of events during intubation and mechanical ventilation.",readers
+driver2023,robins,awareness,5.1,PN,D1,3,"Patients’ responses were recorded verbatim, and transcriptions were presented to physician adjudicators.",readers
+driver2023,robins,awareness,5.2,Y,D1,3,"three trained, independent experts reviewed their responses and important clinical information, including preintubation mental status, analgosedation and neuromuscular blocking agents administered, and their doses.",readers
+driver2023,robins,awareness,5.3,WY,D1,10,"First, adjudicating recall of awareness is inherently subjective.",readers
+driver2023,robins,awareness,6.1,NI,,,,readers
+driver2023,robins,awareness,6.2,PN,D2,1,"We intended to perform a second analysis that included only patients with definite awareness of paralysis, but there were too few patients to build a robust model (5 patients).",adjudicator
+driver2023,robins,awareness,6.3,PN,D1,4,"The sensitivity analysis of the primary outcome, using an alternate deﬁnition of depressed mental status, had nearly identical results as the main analysis (e-Table 1).",adjudicator
+driver2023,robins,awareness,6.4,PN,D1,1,A total of 886 patients were analyzed.,adjudicator
+fuller2022,robins,awareness,B1,Y,D1,6,"To examine potential variables associated with AWP, a multivariable
+logistic regression model was used.",readers
+fuller2022,robins,awareness,B2,NA,,,,readers
+fuller2022,robins,awareness,B3,N,D1,5,"To distinguish between AWP and appropriate recall of memories, the ICU
+memory tool was combined with the Brice questionnaire during the assessment for AWP.",readers
+fuller2022,robins,awareness,1.1,SN,D1,6,"SOFA score); 2) ED exposure to rocuronium (during intubation or post-intubation period);
+3) depth of ED sedation (deep versus light); and 4) age.",readers
+fuller2022,robins,awareness,1.2,NA,,,,readers
+fuller2022,robins,awareness,1.3,NA,,,,readers
+fuller2022,robins,awareness,1.4,N,,,,readers
+fuller2022,robins,awareness,2.1,N,D1,6,ED exposure to rocuronium (during intubation or post-intubation period),readers
+fuller2022,robins,awareness,2.2,PN,D2,1,One dose ketamine (50 mg) and rocuronium (100 mg) after intubation,adjudicator
+fuller2022,robins,awareness,2.3,N,D1,6,2) ED exposure to rocuronium (during intubation or post-intubation period),adjudicator
+fuller2022,robins,awareness,2.4,PN,D1,5,"Research Electronic Data Capture (REDCap) tools were used to collate and manage data,
+which were abstracted from the electronic medical record [28, 29].",readers
+fuller2022,robins,awareness,2.5,Y,D2,1,"Succinylcholine 
+150 mg
+110
+Fentanyl, propofol, and midazolam infusions
+
+One dose ketamine (50 mg) and rocuronium (100 mg) after intubation",readers
+fuller2022,robins,awareness,3.1,PY,D1,5,"a memory of wakeful paralysis, which could have occurred after losing consciousness (i.e.
+waking up while under paralysis) or before unconsciousness (i.e. memory of paralysis
+during intubation).",readers
+fuller2022,robins,awareness,3.2,PN,D1,5,"a memory of wakeful paralysis, which could have occurred after losing consciousness (i.e.
+waking up while under paralysis) or before unconsciousness (i.e. memory of paralysis
+during intubation).",readers
+fuller2022,robins,awareness,3.3,Y,D1,4,death or transition to comfort measures within 24 hours,readers
+fuller2022,robins,awareness,3.4,PY,D1,4,death or transition to comfort measures within 24 hours,adjudicator
+fuller2022,robins,awareness,3.5,PY,D1,7,"In addition, AWP patients were less
+severely ill (i.e. lower SOFA score and need for vasopressors).",adjudicator
+fuller2022,robins,awareness,3.6,N,,,,adjudicator
+fuller2022,robins,awareness,3.7,N,D2,1,"(e) Describe any sensitivity analyses
+NA",adjudicator
+fuller2022,robins,awareness,3.8,PN,,,,adjudicator
+fuller2022,robins,awareness,4.1,PY,D1,4,"Patients with missing data regarding the
+receipt of neuromuscular blockers (n= 16, majority intubated at transferring EDs) were
+included in the analysis.",adjudicator
+fuller2022,robins,awareness,4.2,N,D1,9,"Recognizing that patients must survive to extubation
+to be assessed for AWP, for the primary analysis we elected to include those patients that
+died in the hospital in the denominator.",readers
+fuller2022,robins,awareness,4.3,NI,,,,readers
+fuller2022,robins,awareness,4.4,N,D1,4,"Patients with missing data regarding the
+receipt of neuromuscular blockers (n= 16, majority intubated at transferring EDs) were
+included in the analysis.",readers
+fuller2022,robins,awareness,4.5,NA,,,,readers
+fuller2022,robins,awareness,4.6,NA,,,,readers
+fuller2022,robins,awareness,4.7,Y,D1,9,"Recognizing that patients must survive to extubation
+to be assessed for AWP, for the primary analysis we elected to include those patients that
+died in the hospital in the denominator.",readers
+fuller2022,robins,awareness,4.8,PN,D1,9,"Recognizing that patients must survive to extubation
+to be assessed for AWP",readers
+fuller2022,robins,awareness,4.9,NA,,,,readers
+fuller2022,robins,awareness,4.10,NA,,,,readers
+fuller2022,robins,awareness,4.11,NA,,,,readers
+fuller2022,robins,awareness,5.1,PN,D1,5,"The modified Brice questionnaire was used to evaluate
+for AWP",adjudicator
+fuller2022,robins,awareness,5.2,Y,D1,9,"reviewers were not blinded to
+data regarding neuromuscular blockers and sedation",readers
+fuller2022,robins,awareness,5.3,SY,D2,1,"the reviewers are instructed to consider such things as details and consistency of the reported memories, along with pertinent clinical information, such as type or dose of neuromuscular blocking agent.",adjudicator
+fuller2022,robins,awareness,6.1,NI,,,,readers
+fuller2022,robins,awareness,6.2,NI,,,,adjudicator
+fuller2022,robins,awareness,6.3,NI,,,,adjudicator
+fuller2022,robins,awareness,6.4,PN,D1,6,"One thousand three hundred and fifty-six patients were screened and 388 were included as
+the final study population (Figure 1).",adjudicator
+groth2018,robins,malignant_hyperthermia,B1,N,D1,2,Data are reported using descriptive statistics,readers
+groth2018,robins,malignant_hyperthermia,B2,PY,,,,readers
+groth2018,robins,malignant_hyperthermia,B3,PN,D1,2,Medical records of all eligible patients were reviewed and a 24-h data collection surrounding the ﬁrst intubation was completed.,readers
+laurin2000,robins,bradycardia_arrhythmia,B1,N,,,,readers
+laurin2000,robins,bradycardia_arrhythmia,B2,Y,D1,5,All patients with suspected hyperkalemia received rocuronium.,readers
+laurin2000,robins,bradycardia_arrhythmia,B3,N,D1,2,"All patients intubated in the ED had continuous monitoring of cardiac rhythm, blood pressure, and pulse oximetry.",readers
+li2021,robins,anaphylaxis,B1,N,D1,3,A 2-tailed unpaired t test was performed for numerical and ordinal data and the Fischer exact test was performed for descriptive data.,adjudicator
+li2021,robins,anaphylaxis,B2,PN,D1,3,"There were no differences in the demographical, clinical, and anesthetic conditions between the 2 groups (P>0.05 for all parameters).",adjudicator
+li2021,robins,anaphylaxis,B3,PN,D1,3,Intubationrelated complications were evaluated by physicians with a minimum of 3 years of clinical experience within the first 15 min after intubation.,adjudicator
+li2021,robins,anaphylaxis,1.1,SN,D1,3,A 2-tailed unpaired t test was performed for numerical and ordinal data and the Fischer exact test was performed for descriptive data.,adjudicator
+li2021,robins,anaphylaxis,1.2,NA,,,,adjudicator
+li2021,robins,anaphylaxis,1.3,NA,,,,adjudicator
+li2021,robins,anaphylaxis,1.4,N,,,,adjudicator
+li2021,robins,anaphylaxis,2.1,Y,D1,4,Intravenous bolus injection of 1 mg/kg succinycholine (n=141),adjudicator
+li2021,robins,anaphylaxis,2.2,NA,,,,adjudicator
+li2021,robins,anaphylaxis,2.3,NA,,,,adjudicator
+li2021,robins,anaphylaxis,2.4,PN,D1,2,"In the RM group (n=126), patients received an intravenous bolus injection of 1.2 mg/kg of rocuronium",adjudicator
+li2021,robins,anaphylaxis,2.5,PN,D1,4,Intravenous bolus injection of 1.2 mg/kg rocuronium (n=126),adjudicator
+li2021,robins,anaphylaxis,3.1,PY,D1,4,Patients who underwent a rapid sequence induction context performed in the emergency room (n=267),adjudicator
+li2021,robins,anaphylaxis,3.2,PN,D1,7,Table 5. Intubation-related complications within the first 15 min after intubation.,adjudicator
+li2021,robins,anaphylaxis,3.3,PN,D1,2,Patients with a history of cardiac arrest or allergy to succinylcholine or rocuronium and female patients with pregnancy were excluded.,adjudicator
+li2021,robins,anaphylaxis,3.4,NA,,,,adjudicator
+li2021,robins,anaphylaxis,3.5,NA,,,,adjudicator
+li2021,robins,anaphylaxis,3.6,NA,,,,adjudicator
+li2021,robins,anaphylaxis,3.7,NA,,,,adjudicator
+li2021,robins,anaphylaxis,3.8,NA,,,,adjudicator
+li2021,robins,anaphylaxis,4.1,PY,D1,4,Patients who underwent a rapid sequence induction context performed in the emergency room (n=267),adjudicator
+li2021,robins,anaphylaxis,4.2,PY,D1,7,Patients included in analysis 141 126,adjudicator
+li2021,robins,anaphylaxis,4.3,PY,D1,5,Patients included in analysis 141 126,adjudicator
+li2021,robins,anaphylaxis,4.4,NA,,,,adjudicator
+li2021,robins,anaphylaxis,4.5,NA,,,,adjudicator
+li2021,robins,anaphylaxis,4.6,NA,,,,adjudicator
+li2021,robins,anaphylaxis,4.7,NA,,,,adjudicator
+li2021,robins,anaphylaxis,4.8,NA,,,,adjudicator
+li2021,robins,anaphylaxis,4.9,NA,,,,adjudicator
+li2021,robins,anaphylaxis,4.10,NA,,,,adjudicator
+li2021,robins,anaphylaxis,4.11,NA,,,,adjudicator
+li2021,robins,anaphylaxis,5.1,PN,D1,3,Intubationrelated complications were evaluated by physicians with a minimum of 3 years of clinical experience within the first 15 min after intubation.,adjudicator
+li2021,robins,anaphylaxis,5.2,PY,D1,9,The present study was not a double-blind randomized trial.,adjudicator
+li2021,robins,anaphylaxis,5.3,WY,D1,3,"severe arrhythmia (ventricular tachycardia or ventricular fibrillation), and allergic reaction, were collected.",adjudicator
+li2021,robins,anaphylaxis,6.1,NI,,,,adjudicator
+li2021,robins,anaphylaxis,6.2,NI,,,,adjudicator
+li2021,robins,anaphylaxis,6.3,PN,D1,7,Data are presented as frequency (percentage). The Fischer exact test was performed for statistical analysis.,adjudicator
+li2021,robins,anaphylaxis,6.4,NI,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,B1,N,D1,3,A 2-tailed unpaired t test was performed for numerical and ordinal data and the Fischer exact test was performed for descriptive data.,adjudicator
+li2021,robins,bradycardia_arrhythmia,B2,PN,D1,3,"There were no differences in the demographical, clinical, and anesthetic conditions between the 2 groups (P>0.05 for all parameters).",adjudicator
+li2021,robins,bradycardia_arrhythmia,B3,N,D1,3,"severe arrhythmia (ventricular tachycardia or ventricular fibrillation), and allergic reaction, were collected.",adjudicator
+li2021,robins,bradycardia_arrhythmia,1.1,SN,D1,3,A 2-tailed unpaired t test was performed for numerical and ordinal data and the Fischer exact test was performed for descriptive data.,adjudicator
+li2021,robins,bradycardia_arrhythmia,1.2,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,1.3,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,1.4,N,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,2.1,Y,D1,4,Intravenous bolus injection of 1 mg/kg succinycholine (n=141),adjudicator
+li2021,robins,bradycardia_arrhythmia,2.2,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,2.3,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,2.4,PN,D1,2,"In the RM group (n=126), patients received an intravenous bolus injection of 1.2 mg/kg of rocuronium",adjudicator
+li2021,robins,bradycardia_arrhythmia,2.5,PN,D1,4,Intravenous bolus injection of 1.2 mg/kg rocuronium (n=126),adjudicator
+li2021,robins,bradycardia_arrhythmia,3.1,PY,D1,4,Patients who underwent a rapid sequence induction context performed in the emergency room (n=267),adjudicator
+li2021,robins,bradycardia_arrhythmia,3.2,PN,D1,7,Table 5. Intubation-related complications within the first 15 min after intubation.,adjudicator
+li2021,robins,bradycardia_arrhythmia,3.3,PN,D1,2,Patients with a history of cardiac arrest or allergy to succinylcholine or rocuronium and female patients with pregnancy were excluded.,adjudicator
+li2021,robins,bradycardia_arrhythmia,3.4,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,3.5,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,3.6,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,3.7,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,3.8,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,4.1,PY,D1,4,Patients who underwent a rapid sequence induction context performed in the emergency room (n=267),adjudicator
+li2021,robins,bradycardia_arrhythmia,4.2,PY,D1,7,Patients included in analysis 141 126,adjudicator
+li2021,robins,bradycardia_arrhythmia,4.3,PY,D1,5,Patients included in analysis 141 126,adjudicator
+li2021,robins,bradycardia_arrhythmia,4.4,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,4.5,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,4.6,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,4.7,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,4.8,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,4.9,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,4.10,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,4.11,NA,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,5.1,PN,D1,3,Intubationrelated complications were evaluated by physicians with a minimum of 3 years of clinical experience within the first 15 min after intubation.,adjudicator
+li2021,robins,bradycardia_arrhythmia,5.2,PY,D1,9,The present study was not a double-blind randomized trial.,adjudicator
+li2021,robins,bradycardia_arrhythmia,5.3,PN,D1,3,"severe arrhythmia (ventricular tachycardia or ventricular fibrillation), and allergic reaction, were collected.",adjudicator
+li2021,robins,bradycardia_arrhythmia,6.1,NI,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,6.2,NI,,,,adjudicator
+li2021,robins,bradycardia_arrhythmia,6.3,PN,D1,7,Data are presented as frequency (percentage). The Fischer exact test was performed for statistical analysis.,adjudicator
+li2021,robins,bradycardia_arrhythmia,6.4,NI,,,,adjudicator
+li2021,robins,cardiac_arrest,B1,N,D1,3,A 2-tailed unpaired t test was performed for numerical and ordinal data and the Fischer exact test was performed for descriptive data.,adjudicator
+li2021,robins,cardiac_arrest,B2,PN,D1,3,"There were no differences in the demographical, clinical, and anesthetic conditions between the 2 groups (P>0.05 for all parameters).",adjudicator
+li2021,robins,cardiac_arrest,B3,N,D1,3,"Data of reported complications related to intubation, including cardiac arrest",adjudicator
+li2021,robins,cardiac_arrest,1.1,SN,D1,3,A 2-tailed unpaired t test was performed for numerical and ordinal data and the Fischer exact test was performed for descriptive data.,adjudicator
+li2021,robins,cardiac_arrest,1.2,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,1.3,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,1.4,N,,,,adjudicator
+li2021,robins,cardiac_arrest,2.1,Y,D1,4,Intravenous bolus injection of 1 mg/kg succinycholine (n=141),adjudicator
+li2021,robins,cardiac_arrest,2.2,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,2.3,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,2.4,PN,D1,2,"In the RM group (n=126), patients received an intravenous bolus injection of 1.2 mg/kg of rocuronium",adjudicator
+li2021,robins,cardiac_arrest,2.5,PN,D1,4,Intravenous bolus injection of 1.2 mg/kg rocuronium (n=126),adjudicator
+li2021,robins,cardiac_arrest,3.1,PY,D1,4,Patients who underwent a rapid sequence induction context performed in the emergency room (n=267),adjudicator
+li2021,robins,cardiac_arrest,3.2,PN,D1,7,Table 5. Intubation-related complications within the first 15 min after intubation.,adjudicator
+li2021,robins,cardiac_arrest,3.3,PN,D1,2,Patients with a history of cardiac arrest or allergy to succinylcholine or rocuronium and female patients with pregnancy were excluded.,adjudicator
+li2021,robins,cardiac_arrest,3.4,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,3.5,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,3.6,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,3.7,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,3.8,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,4.1,PY,D1,4,Patients who underwent a rapid sequence induction context performed in the emergency room (n=267),adjudicator
+li2021,robins,cardiac_arrest,4.2,PY,D1,7,Patients included in analysis 141 126,adjudicator
+li2021,robins,cardiac_arrest,4.3,PY,D1,5,Patients included in analysis 141 126,adjudicator
+li2021,robins,cardiac_arrest,4.4,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,4.5,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,4.6,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,4.7,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,4.8,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,4.9,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,4.10,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,4.11,NA,,,,adjudicator
+li2021,robins,cardiac_arrest,5.1,PN,D1,3,Intubationrelated complications were evaluated by physicians with a minimum of 3 years of clinical experience within the first 15 min after intubation.,adjudicator
+li2021,robins,cardiac_arrest,5.2,PY,D1,9,The present study was not a double-blind randomized trial.,adjudicator
+li2021,robins,cardiac_arrest,5.3,PN,D1,3,"Data of reported complications related to intubation, including cardiac arrest",adjudicator
+li2021,robins,cardiac_arrest,6.1,NI,,,,adjudicator
+li2021,robins,cardiac_arrest,6.2,PN,D1,7,Table 5. Intubation-related complications within the first 15 min after intubation.,adjudicator
+li2021,robins,cardiac_arrest,6.3,PN,D1,7,Data are presented as frequency (percentage). The Fischer exact test was performed for statistical analysis.,adjudicator
+li2021,robins,cardiac_arrest,6.4,NI,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,B1,PN,D1,5,"In addition, our study population had an episode of malignant hyperthermia and, of interest, it was in the rocuronium group.",adjudicator
+oconnell2026,robins,malignant_hyperthermia,B2,PY,D1,6,"Certain patient populations—including those with hyperkalemia, traumatic brain injury, intracranial hemorrhage, known intracranial hypertension, intraocular pressure, renal failure, malignant hyperthermia risk, Guillain-Barré syndrome, spinal cord injury, or burns > 24 hours old— represent contraindications to succinylcholine.",adjudicator
+oconnell2026,robins,malignant_hyperthermia,B3,PN,D1,2,"Using International Classification of Diseases, 10th Rev, Clinical Modification (ICD-10-CM) diagnosis codes, Current Procedural Terminology (CPT) codes, and RxNorm medication codes as search criteria",adjudicator
+oconnell2026,robins,malignant_hyperthermia,1.1,SN,D1,6,"Certain patient populations—including those with hyperkalemia, traumatic brain injury, intracranial hemorrhage, known intracranial hypertension, intraocular pressure, renal failure, malignant hyperthermia risk, Guillain-Barré syndrome, spinal cord injury, or burns > 24 hours old— represent contraindications to succinylcholine.",adjudicator
+oconnell2026,robins,malignant_hyperthermia,1.2,NA,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,1.3,NA,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,1.4,N,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,2.1,Y,D1,3,"The following billing codes were required to meet inclusion criteria (index event): intubation, endotracheal, emergency procedure (UMLS:CPT:31500); etomidate (NLM:RXNORM:4177); and succinylcholine for Cohort 1 (NLM:RXNORM:10154), or rocuronium for Cohort 2 (NLM:RXNORM:68139).",adjudicator
+oconnell2026,robins,malignant_hyperthermia,2.2,NA,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,2.3,NA,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,2.4,PN,D1,7,"Medication Administration Record-linked RxNorm paralytic definitions within one day before or after, and documentation of an induction agent administered during the same encounter",adjudicator
+oconnell2026,robins,malignant_hyperthermia,2.5,PN,D1,7,"identification of RSI exposure within the TriNetX platform demonstrates good positive predictive value, high specificity, and reasonable sensitivity.",adjudicator
+oconnell2026,robins,malignant_hyperthermia,3.1,PY,D1,5,When evaluating the same-day outcomes for the patients,adjudicator
+oconnell2026,robins,malignant_hyperthermia,3.2,PN,D1,5,When evaluating the same-day outcomes for the patients,adjudicator
+oconnell2026,robins,malignant_hyperthermia,3.3,PN,D1,1,Adults ≥ 18 years of age who underwent intubation on the same day as an ED visit and received succinylcholine or rocuronium with the hypnotic anesthetic etomidate were included.,adjudicator
+oconnell2026,robins,malignant_hyperthermia,3.4,NA,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,3.5,NA,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,3.6,NA,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,3.7,NA,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,3.8,NA,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,4.1,Y,D1,3,"Before propensity matching, the analysis found 30,189 adult patient-intubation encounters with etomidate and succinylcholine (n = 15,514) or etomidate and rocuronium (n = 14,675).",adjudicator
+oconnell2026,robins,malignant_hyperthermia,4.2,NI,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,4.3,NI,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,4.4,PY,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,4.5,NI,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,4.6,NI,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,4.7,NA,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,4.8,NA,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,4.9,NA,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,4.10,NA,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,4.11,N,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,5.1,PN,D1,3,"Once the cohorts were established, we compared outcomes within the TriNetX database.",adjudicator
+oconnell2026,robins,malignant_hyperthermia,5.2,PY,D1,2,"This retrospective, propensity-matched study used de-identified medical records from 61 large healthcare organizations within the United States Collaborative Network of TriNetX.",adjudicator
+oconnell2026,robins,malignant_hyperthermia,5.3,SY,D1,2,succinylcholine can rarely induce malignant hyperthermia,adjudicator
+oconnell2026,robins,malignant_hyperthermia,6.1,NI,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,6.2,NI,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,6.3,NI,,,,adjudicator
+oconnell2026,robins,malignant_hyperthermia,6.4,NI,,,,adjudicator
+simmer2026,robins,cardiac_arrest,B1,N,D1,3,"Six
+out of the seven arrests within 1 h of RSI were in the rocuronium
+group (1.9 %), and one was in the succinylcholine group (0.8 %, p =
+0.758)",adjudicator
+simmer2026,robins,cardiac_arrest,B2,PY,D1,9,"More patients in the
+rocuronium group received IV calcium pre-RSI which may reﬂect clinicians' observation of waveform changes, potentially inﬂuencing both calcium administration and choice of paralytic",adjudicator
+simmer2026,robins,cardiac_arrest,B3,N,D1,2,"Any patient encounter that included an ICD-10 code for cardiac
+arrest was reviewed to ﬁnd documented information regarding circumstances of the arrest, timing of intubation in relation to cardiac arrest, as
+well as outcome of the resuscitation",adjudicator
+simmer2026,robins,cardiac_arrest,1.1,SN,D1,2,Data were analyzed with descriptive statistics and chi-squared tests,adjudicator
+simmer2026,robins,cardiac_arrest,1.2,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,1.3,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,1.4,PY,D1,8,"For example, there was clear selection bias towards rocuronium in dialysis-dependent ESRD patients",adjudicator
+simmer2026,robins,cardiac_arrest,2.1,Y,D1,2,"Patients aged 18 years and older, who had initial serum potassium
+(K) > 5.5 mmol/L, and who required RSI with either rocuronium or succinylcholine were included",adjudicator
+simmer2026,robins,cardiac_arrest,2.2,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,2.3,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,2.4,PN,D1,2,"Information regarding medications was obtained from the medication administration record (MAR), dispensing logs from automated dispensing cabinets, as well as querying ED physician and nursing
+documentation",adjudicator
+simmer2026,robins,cardiac_arrest,2.5,PN,D1,2,"Patients were excluded if they did not receive a paralytic agent, if it was unclear which paralytic they received",adjudicator
+simmer2026,robins,cardiac_arrest,3.1,Y,D1,2,"Secondary outcome was cardiac arrest within 1 h of
+paralytic administration",adjudicator
+simmer2026,robins,cardiac_arrest,3.2,PN,D1,2,"Secondary outcome was cardiac arrest within 1 h of
+paralytic administration",adjudicator
+simmer2026,robins,cardiac_arrest,3.3,PN,D1,2,"we therefore assumed that labs
+were drawn at the time of establishing IV access, prior to administration
+of IV paralytic medications",adjudicator
+simmer2026,robins,cardiac_arrest,3.4,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,3.5,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,3.6,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,3.7,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,3.8,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,4.1,PY,D1,3,"Thirteen encounters were excluded,
+leaving 434 available for evaluation",adjudicator
+simmer2026,robins,cardiac_arrest,4.2,PY,D1,3,"Six
+out of the seven arrests within 1 h of RSI were in the rocuronium
+group (1.9 %), and one was in the succinylcholine group (0.8 %, p =
+0.758)",adjudicator
+simmer2026,robins,cardiac_arrest,4.3,PY,D1,2,Data were analyzed with descriptive statistics and chi-squared tests,adjudicator
+simmer2026,robins,cardiac_arrest,4.4,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,4.5,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,4.6,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,4.7,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,4.8,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,4.9,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,4.10,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,4.11,NA,,,,adjudicator
+simmer2026,robins,cardiac_arrest,5.1,PN,D1,2,"This process utilized a standard protocol agreed
+upon by all team members and involved examining documentation
+for details of patients' hospital course and identiﬁcation of any adverse
+events",adjudicator
+simmer2026,robins,cardiac_arrest,5.2,PY,D1,2,"We performed a standardized manual chart
+review on encounters meeting inclusion criteria for details of intubation
+and adverse events",adjudicator
+simmer2026,robins,cardiac_arrest,5.3,WY,D1,2,"Any patient encounter that included an ICD-10 code for cardiac
+arrest was reviewed to ﬁnd documented information regarding circumstances of the arrest, timing of intubation in relation to cardiac arrest, as
+well as outcome of the resuscitation",adjudicator
+simmer2026,robins,cardiac_arrest,6.1,NI,,,,adjudicator
+simmer2026,robins,cardiac_arrest,6.2,NI,,,,adjudicator
+simmer2026,robins,cardiac_arrest,6.3,PN,D1,3,"With these analyses, we failed to ﬁnd a statistically
+signiﬁcant difference between groups regarding primary and secondary
+outcomes. These data are summarized in Tables 2–4",adjudicator
+simmer2026,robins,cardiac_arrest,6.4,PN,D1,3,"One additional analysis excluded patients who had dialysis-dependent ESRD (Table 2). The
+second additional analysis excluded patients who received IV calcium
+prior to RSI (Table 3)",adjudicator
+wang2024,robins,cardiac_arrest,B1,N,D1,6,"Te primary endpoint and other categorical data were
+evaluated using two-tailed chi-square test.",adjudicator
+wang2024,robins,cardiac_arrest,B2,PN,D1,6,"Patient baseline characteristics and comorbidities were
+similar between the patients who received rocuronium and
+those who received succinylcholine (Table 1).",adjudicator
+wang2024,robins,cardiac_arrest,B3,PN,D1,2,"Safety endpoints included change in heart rate,
+blood pressure, hyperkalemia requiring intervention, and
+development of complications including cardiac arrest,",adjudicator
+wang2024,robins,cardiac_arrest,1.1,SN,D1,6,"A logistic regression was performed to
+compare patients who were intubated on frst attempt vs.
+patients who required multiple intubation attempts to
+control for confounders that may have impacted FAIS.",adjudicator
+wang2024,robins,cardiac_arrest,1.2,NA,,,,adjudicator
+wang2024,robins,cardiac_arrest,1.3,NA,,,,adjudicator
+wang2024,robins,cardiac_arrest,1.4,N,,,,adjudicator
+wang2024,robins,cardiac_arrest,2.1,Y,D1,2,"Patients were divided based on whether they received
+rocuronium or succinylcholine for RSI.",adjudicator
+wang2024,robins,cardiac_arrest,2.2,NA,,,,adjudicator
+wang2024,robins,cardiac_arrest,2.3,NA,,,,adjudicator
+wang2024,robins,cardiac_arrest,2.4,PN,D1,2,"Patient electronic medical records were pulled
+based on receipt of succinylcholine or rocuronium in the
+BWH ED",adjudicator
+wang2024,robins,cardiac_arrest,2.5,PN,D1,2,"Patients were included if they received either succinylcholine or rocuronium
+for RSI in the ED.",adjudicator
+wang2024,robins,cardiac_arrest,3.1,PY,D1,2,"Patients were included if they received either succinylcholine or rocuronium
+for RSI in the ED.",adjudicator
+wang2024,robins,cardiac_arrest,3.2,PN,,,,adjudicator
+wang2024,robins,cardiac_arrest,3.3,PY,D1,2,"Patients were excluded if they were under
+18 years of age, pregnant, received multiple paralytics for
+intubation",adjudicator
+wang2024,robins,cardiac_arrest,3.4,PY,D1,1,"Succinylcholine has historically been the preferred paralytic
+due to its rapid onset of action (less than one minute), short
+duration of four to six minutes",adjudicator
+wang2024,robins,cardiac_arrest,3.5,PY,D1,6,"patients that lacked the presence of
+a difcult airway were signifcantly more likely to achieve
+FAIS",adjudicator
+wang2024,robins,cardiac_arrest,3.6,N,,,,adjudicator
+wang2024,robins,cardiac_arrest,3.7,N,,,,adjudicator
+wang2024,robins,cardiac_arrest,3.8,PN,D1,3,"18: received both rocuronium and
+succinylcholine",adjudicator
+wang2024,robins,cardiac_arrest,4.1,Y,D1,2,"Patient electronic medical records were pulled
+based on receipt of succinylcholine or rocuronium in the
+BWH ED",adjudicator
+wang2024,robins,cardiac_arrest,4.2,PN,D1,3,"38: incomplete documentation (no intubation
+note)",adjudicator
+wang2024,robins,cardiac_arrest,4.3,PY,D1,6,"signifcant diference in the incidence of hyperkalemia prior
+to intubation (72 (16.1%) vs. 26 (14.2%)",adjudicator
+wang2024,robins,cardiac_arrest,4.4,Y,D1,2,"or there was no intubation note in
+the chart.",adjudicator
+wang2024,robins,cardiac_arrest,4.5,NI,,,,adjudicator
+wang2024,robins,cardiac_arrest,4.6,WN,D1,3,"38: incomplete documentation (no intubation
+note)",adjudicator
+wang2024,robins,cardiac_arrest,4.7,NA,,,,adjudicator
+wang2024,robins,cardiac_arrest,4.8,NA,,,,adjudicator
+wang2024,robins,cardiac_arrest,4.9,NA,,,,adjudicator
+wang2024,robins,cardiac_arrest,4.10,NA,,,,adjudicator
+wang2024,robins,cardiac_arrest,4.11,N,,,,adjudicator
+wang2024,robins,cardiac_arrest,5.1,PN,D1,2,"Charts were retrospectively reviewed exclusively by the
+primary author from January 2016 to August 2020",adjudicator
+wang2024,robins,cardiac_arrest,5.2,PY,D1,2,"Patient electronic medical records were pulled
+based on receipt of succinylcholine or rocuronium in the
+BWH ED, and one encounter was assessed per record.
+Charts were retrospectively reviewed exclusively by the
+primary author",adjudicator
+wang2024,robins,cardiac_arrest,5.3,PN,D1,2,"development of complications including cardiac arrest,",adjudicator
+wang2024,robins,cardiac_arrest,6.1,NI,,,,adjudicator
+wang2024,robins,cardiac_arrest,6.2,PN,D1,2,"Safety endpoints included change in heart rate,
+blood pressure, hyperkalemia requiring intervention, and
+development of complications including cardiac arrest,",adjudicator
+wang2024,robins,cardiac_arrest,6.3,PN,D1,6,"Te primary endpoint and other categorical data were
+evaluated using two-tailed chi-square test.",adjudicator
+wang2024,robins,cardiac_arrest,6.4,N,D1,6,"113 charts were excluded, resulting in a total of 631 charts for
+analysis (448 patients who received rocuronium and 183
+patients who received succinylcholine)",adjudicator
+wang2024,robins,malignant_hyperthermia,B1,N,D1,6,"Te primary endpoint and other categorical data were
+evaluated using two-tailed chi-square test.",adjudicator
+wang2024,robins,malignant_hyperthermia,B2,PN,D1,8,"In our study, there were no diferences in contraindications
+to succinylcholine use between patients who received
+rocuronium and those who received succinylcholine.",adjudicator
+wang2024,robins,malignant_hyperthermia,B3,PN,D1,5,Development of malignant hyperthermia†,adjudicator
+wang2024,robins,malignant_hyperthermia,1.1,SN,D1,6,"A logistic regression was performed to
+compare patients who were intubated on frst attempt vs.
+patients who required multiple intubation attempts to
+control for confounders that may have impacted FAIS.",adjudicator
+wang2024,robins,malignant_hyperthermia,1.2,NA,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,1.3,NA,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,1.4,N,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,2.1,Y,D1,2,"Patients were divided based on whether they received
+rocuronium or succinylcholine for RSI.",adjudicator
+wang2024,robins,malignant_hyperthermia,2.2,NA,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,2.3,NA,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,2.4,PN,D1,2,"Patient electronic medical records were pulled
+based on receipt of succinylcholine or rocuronium in the
+BWH ED",adjudicator
+wang2024,robins,malignant_hyperthermia,2.5,PN,D1,2,"Patients were included if they received either succinylcholine or rocuronium
+for RSI in the ED.",adjudicator
+wang2024,robins,malignant_hyperthermia,3.1,PY,D1,2,"Patients were included if they received either succinylcholine or rocuronium
+for RSI in the ED.",adjudicator
+wang2024,robins,malignant_hyperthermia,3.2,PN,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,3.3,PY,D1,2,"Patients were excluded if they were under
+18 years of age, pregnant, received multiple paralytics for
+intubation",adjudicator
+wang2024,robins,malignant_hyperthermia,3.4,PY,D1,1,"Succinylcholine has historically been the preferred paralytic
+due to its rapid onset of action (less than one minute), short
+duration of four to six minutes",adjudicator
+wang2024,robins,malignant_hyperthermia,3.5,PN,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,3.6,NA,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,3.7,NA,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,3.8,NA,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,4.1,Y,D1,2,"Patient electronic medical records were pulled
+based on receipt of succinylcholine or rocuronium in the
+BWH ED",adjudicator
+wang2024,robins,malignant_hyperthermia,4.2,PN,D1,3,"38: incomplete documentation (no intubation
+note)",adjudicator
+wang2024,robins,malignant_hyperthermia,4.3,PY,D1,6,"Patients
+were evaluated for presence of difcult airway as determined
+by the provider and documented in the intubation note,
+difcult airway predictors, and contraindications to succinylcholine",adjudicator
+wang2024,robins,malignant_hyperthermia,4.4,Y,D1,2,"or there was no intubation note in
+the chart.",adjudicator
+wang2024,robins,malignant_hyperthermia,4.5,PN,D1,3,"38: incomplete documentation (no intubation
+note)",adjudicator
+wang2024,robins,malignant_hyperthermia,4.6,NA,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,4.7,NA,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,4.8,NA,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,4.9,NA,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,4.10,NA,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,4.11,NA,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,5.1,PN,D1,2,"Charts were retrospectively reviewed exclusively by the
+primary author from January 2016 to August 2020",adjudicator
+wang2024,robins,malignant_hyperthermia,5.2,PY,D1,2,"Patient electronic medical records were pulled
+based on receipt of succinylcholine or rocuronium in the
+BWH ED, and one encounter was assessed per record.
+Charts were retrospectively reviewed exclusively by the
+primary author",adjudicator
+wang2024,robins,malignant_hyperthermia,5.3,WY,D1,2,"Succinylcholine is also contraindicated in patients who have a personal or family
+history of malignant hyperthermia [6].",adjudicator
+wang2024,robins,malignant_hyperthermia,6.1,NI,,,,adjudicator
+wang2024,robins,malignant_hyperthermia,6.2,PN,D1,5,Development of malignant hyperthermia†,adjudicator
+wang2024,robins,malignant_hyperthermia,6.3,PN,D1,6,"Te primary endpoint and other categorical data were
+evaluated using two-tailed chi-square test.",adjudicator
+wang2024,robins,malignant_hyperthermia,6.4,N,D1,6,"113 charts were excluded, resulting in a total of 631 charts for
+analysis (448 patients who received rocuronium and 183
+patients who received succinylcholine)",adjudicator

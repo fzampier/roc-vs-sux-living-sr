@@ -1,0 +1,94 @@
+analysis                                       brms     grid   diff  crude roc vs sux
+first_attempt_success:primary                 0.798    0.796  0.003  0.7629 vs 0.8042
+first_attempt_success:sens1                   0.841    0.838  0.003  0.8012 vs 0.8333
+first_attempt_success:sens3                   0.796    0.797 -0.001  0.7645 vs 0.8051
+first_attempt_success:sens5_hn025             0.793    0.792  0.001  0.7629 vs 0.8042
+first_attempt_success:sens5_hn1               0.805    0.800  0.005  0.7629 vs 0.8042
+first_attempt_success:sens5_turner            0.797    0.798 -0.001  0.7629 vs 0.8042
+first_attempt_success:sens6                   0.790    0.792 -0.003  0.7629 vs 0.8042
+first_attempt_success:sens9                   0.763    0.762  0.001  0.7439 vs 0.7925
+first_attempt_success:dose_ge1                0.763    0.762  0.001  0.7439 vs 0.7925
+first_attempt_success:dose_lt1                0.875    0.876 -0.001  0.8209 vs 0.8400
+first_attempt_success:setting_icu             0.875    0.876 -0.001  0.8209 vs 0.8400
+first_attempt_success:setting_prehospital     0.763    0.762  0.001  0.7439 vs 0.7925
+first_attempt_success:trial_larsen2005        1.975    1.975  0.000  0.9804 vs 0.9533
+first_attempt_success:trial_sluga2005         0.829    0.823  0.006  0.9444 vs 0.9556
+mortality:primary                             1.194    1.196 -0.002  0.4080 vs 0.3650
+mortality:sens6                               1.200    1.200 -0.000  0.4080 vs 0.3650
+cardiac_arrest:primary                        1.280    1.275  0.005  0.0320 vs 0.0233
+cardiac_arrest:sens3                          1.263    1.276 -0.013  0.0321 vs 0.0233
+cardiac_arrest:sens5_hn025                    1.320    1.320 -0.001  0.0320 vs 0.0233
+cardiac_arrest:sens5_hn1                      1.210    1.230 -0.020  0.0320 vs 0.0233
+cardiac_arrest:sens5_turner                   1.322    1.322 -0.001  0.0320 vs 0.0233
+cardiac_arrest:sens6                          1.294    1.296 -0.002  0.0320 vs 0.0233
+cardiac_arrest:sens9                          1.681    1.685 -0.003  0.0360 vs 0.0211
+cardiac_arrest:dose_ge1                       1.681    1.685 -0.003  0.0360 vs 0.0211
+cardiac_arrest:dose_lt1                       0.694    0.703 -0.008  0.0199 vs 0.0300
+cardiac_arrest:setting_icu                    0.694    0.703 -0.008  0.0199 vs 0.0300
+cardiac_arrest:setting_prehospital            1.681    1.685 -0.003  0.0360 vs 0.0211
+severe_hypoxaemia:primary                     0.999    1.005 -0.007  0.1026 vs 0.1020
+severe_hypoxaemia:sens6                       1.003    1.006 -0.003  0.1026 vs 0.1020
+any_hypoxaemia:primary                        0.889    0.892 -0.003  0.1510 vs 0.1648
+any_hypoxaemia:sens1                          0.962    0.961  0.000  0.1459 vs 0.1539
+any_hypoxaemia:sens3                          0.888    0.885  0.003  0.1503 vs 0.1650
+any_hypoxaemia:sens4_absolute                 0.914    0.917 -0.004  0.0914 vs 0.0989
+any_hypoxaemia:sens4_relative                 0.864    0.864 -0.000  0.3385 vs 0.3724
+any_hypoxaemia:sens5_hn025                    0.891    0.892 -0.000  0.1510 vs 0.1648
+any_hypoxaemia:sens5_hn1                      0.894    0.893  0.001  0.1510 vs 0.1648
+any_hypoxaemia:sens5_turner                   0.898    0.892  0.005  0.1510 vs 0.1648
+any_hypoxaemia:sens6                          0.890    0.890  0.000  0.1510 vs 0.1648
+any_hypoxaemia:sens9                          0.914    0.917 -0.004  0.0914 vs 0.0989
+any_hypoxaemia:dose_ge1                       0.914    0.917 -0.004  0.0914 vs 0.0989
+any_hypoxaemia:dose_lt1                       0.864    0.864 -0.000  0.3385 vs 0.3724
+any_hypoxaemia:setting_icu                    0.864    0.864 -0.000  0.3385 vs 0.3724
+any_hypoxaemia:setting_prehospital            0.914    0.917 -0.004  0.0914 vs 0.0989
+any_hypoxaemia:trial_sluga2005                1.747    1.752 -0.005  0.1000 vs 0.0556
+hypotension:primary                           0.833    0.836 -0.003  0.1587 vs 0.1789
+hypotension:sens1                             0.865    0.863  0.002  0.1596 vs 0.1777
+hypotension:sens3                             0.837    0.837  0.000  0.1591 vs 0.1791
+hypotension:sens5_hn025                       0.831    0.835 -0.003  0.1587 vs 0.1789
+hypotension:sens5_hn1                         0.835    0.839 -0.005  0.1587 vs 0.1789
+hypotension:sens5_turner                      0.836    0.836  0.000  0.1587 vs 0.1789
+hypotension:sens6                             0.831    0.830  0.001  0.1587 vs 0.1789
+hypotension:sens9                             0.615    0.613  0.001  0.0637 vs 0.1006
+hypotension:dose_ge1                          0.615    0.613  0.001  0.0637 vs 0.1006
+hypotension:dose_lt1                          1.114    1.118 -0.004  0.4478 vs 0.4200
+hypotension:setting_icu                       1.114    1.118 -0.004  0.4478 vs 0.4200
+hypotension:setting_prehospital               0.615    0.613  0.001  0.0637 vs 0.1006
+hypotension:trial_larsen2005                  0.987    0.989 -0.002  0.1667 vs 0.1682
+bradycardia_arrhythmia:primary                0.531    0.530  0.001  0.0172 vs 0.0343
+bradycardia_arrhythmia:sens1                  0.509    0.511 -0.003  0.0153 vs 0.0314
+bradycardia_arrhythmia:sens3                  0.502    0.498  0.004  0.0160 vs 0.0343
+bradycardia_arrhythmia:sens5_hn025            0.521    0.521 -0.001  0.0172 vs 0.0343
+bradycardia_arrhythmia:sens5_hn1              0.540    0.544 -0.004  0.0172 vs 0.0343
+bradycardia_arrhythmia:sens5_turner           0.535    0.532  0.003  0.0172 vs 0.0343
+bradycardia_arrhythmia:sens6                  0.501    0.501 -0.000  0.0172 vs 0.0343
+bradycardia_arrhythmia:sens9                  0.512    0.510  0.001  0.0212 vs 0.0421
+bradycardia_arrhythmia:dose_ge1               0.512    0.510  0.001  0.0212 vs 0.0421
+bradycardia_arrhythmia:dose_lt1               0.672    0.674 -0.002  0.0050 vs 0.0100
+bradycardia_arrhythmia:setting_icu            0.672    0.674 -0.002  0.0050 vs 0.0100
+bradycardia_arrhythmia:setting_prehospital    0.512    0.510  0.001  0.0212 vs 0.0421
+bradycardia_arrhythmia:trial_larsen2005       0.559    0.558  0.002  0.0000 vs 0.0093
+aspiration:primary                            0.866    0.880 -0.014  0.0271 vs 0.0306
+aspiration:sens3                              0.875    0.881 -0.006  0.0271 vs 0.0306
+aspiration:sens5_hn025                        0.872    0.883 -0.011  0.0271 vs 0.0306
+aspiration:sens5_hn1                          0.876    0.879 -0.003  0.0271 vs 0.0306
+aspiration:sens5_turner                       0.877    0.879 -0.002  0.0271 vs 0.0306
+aspiration:sens6                              0.873    0.872  0.001  0.0271 vs 0.0306
+aspiration:sens9                              0.916    0.913  0.003  0.0310 vs 0.0340
+aspiration:dose_ge1                           0.916    0.913  0.003  0.0310 vs 0.0340
+aspiration:dose_lt1                           0.808    0.793  0.015  0.0149 vs 0.0200
+aspiration:setting_icu                        0.808    0.793  0.015  0.0149 vs 0.0200
+aspiration:setting_prehospital                0.916    0.913  0.003  0.0310 vs 0.0340
+failed_intubation_rescue:primary              2.175    2.169  0.006  0.0135 vs 0.0049 zero:marsch2011
+failed_intubation_rescue:sens1                1.977    1.981 -0.003  0.0109 vs 0.0039 zero:larsen2005,marsch2011,sluga2005
+failed_intubation_rescue:sens3                2.154    2.175 -0.021  0.0136 vs 0.0049 zero:marsch2011
+failed_intubation_rescue:sens5_hn025          2.257    2.252  0.005  0.0135 vs 0.0049 zero:marsch2011
+failed_intubation_rescue:sens5_hn1            2.005    2.025 -0.020  0.0135 vs 0.0049 zero:marsch2011
+failed_intubation_rescue:sens5_turner         2.157    2.167 -0.010  0.0135 vs 0.0049 zero:marsch2011
+failed_intubation_rescue:sens6                2.494    2.515 -0.022  0.0135 vs 0.0049 zero:marsch2011
+failed_intubation_rescue:sens9                2.442    2.430  0.012  0.0179 vs 0.0065
+failed_intubation_rescue:dose_ge1             2.442    2.430  0.012  0.0179 vs 0.0065
+failed_intubation_rescue:setting_prehospital    2.442    2.430  0.012  0.0179 vs 0.0065
+
+flags: none

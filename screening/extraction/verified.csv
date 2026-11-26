@@ -1,0 +1,1013 @@
+study,path,extracted,check,verified,note,source
+curasmur,airway/laryngoscope,Direct laryngoscopy with single-use Macintosh metallic blades (size 3 and 4); no video laryngoscope (D1 p.9),correct,Direct laryngoscopy with single-use Macintosh metallic blades (size 3 and 4); no video laryngoscope (D1 p.9),,sheet
+curasmur,airway/operator_experience,All physicians had at least 2 years of practice; individual years of practice and intubations per year not reported (D1 p.9),correct,All physicians had at least 2 years of practice; individual years of practice and intubations per year not reported (D1 p.9),,sheet
+curasmur,airway/operator_profession,Senior physicians of physician-staffed mobile ICUs: emergency medicine (more than 90% of cases) or anesthesiology (the registration also allowed nurse anaesthetists),correct,Senior physicians of physician-staffed mobile ICUs: emergency medicine (more than 90% of cases) or anesthesiology (the registration also allowed nurse anaesthetists),,sheet
+curasmur,airway/opioid,"No opioid listed among agents given for intubation (Table 1); post-intubation analgesia (Table 3), rocuronium vs succinylcholine: sufentanil 491/610 vs 513/616 (median total dose 15.0 vs 20.0 μg); fentanyl 50/610 vs 48/614 (100.0 vs 100.0 μg)",correct,"No opioid listed among agents given for intubation (Table 1); post-intubation analgesia (Table 3), rocuronium vs succinylcholine: sufentanil 491/610 vs 513/616 (median total dose 15.0 vs 20.0 μg); fentanyl 50/610 vs 48/614 (100.0 vs 100.0 μg)",,sheet
+curasmur,airway/other_cointerventions,"Sellick maneuver recommended but optional; intubation recommended 60 s after the paralytic; stylet, gum elastic bougie, ILMA or cricothyrotomy as alternative techniques per French difficult-airway guidelines; hypotension treated with crystalloids and ephedrine (continuous catecholamines if prolonged); post-intubation sedation with benzodiazepine or propofol plus opioids",correct,"Sellick maneuver recommended but optional; intubation recommended 60 s after the paralytic; stylet, gum elastic bougie, ILMA or cricothyrotomy as alternative techniques per French difficult-airway guidelines; hypotension treated with crystalloids and ephedrine (continuous catecholamines if prolonged); post-intubation sedation with benzodiazepine or propofol plus opioids",,sheet
+curasmur,airway/preoxygenation,"3 minutes with a high-concentration non-rebreathing face mask, oxygen flow at least 10 L/min",correct,"3 minutes with a high-concentration non-rebreathing face mask, oxygen flow at least 10 L/min",,sheet
+curasmur,airway/sugammadex,"Available in the rocuronium arm, recommended only if intubation and ventilation by alternative techniques both failed; given to 2 patients (1 after a single failed attempt, outside the algorithm)",correct,"Available in the rocuronium arm, recommended only if intubation and ventilation by alternative techniques both failed; given to 2 patients (1 after a single failed attempt, outside the algorithm)",,sheet
+curasmur,arms/rocuronium_1.2/age_mean,57.2,correct,57.2,,sheet
+curasmur,arms/rocuronium_1.2/age_sd,18.7,correct,18.7,,sheet
+curasmur,arms/rocuronium_1.2/agent,rocuronium,correct,rocuronium,,sheet
+curasmur,arms/rocuronium_1.2/dose,"1.2 mg/kg intravenous bolus, by estimated weight",correct,"1.2 mg/kg intravenous bolus, by estimated weight",,sheet
+curasmur,arms/rocuronium_1.2/dose_mg_per_kg,1.2,correct,1.2,,sheet
+curasmur,arms/rocuronium_1.2/haemodynamics,"Heart rate mean 99.4 (SD 28.4) beats/min; systolic BP <90 mm Hg 47 (7.7%), >140 mm Hg 258 (42.3%); diastolic BP <50 mm Hg 43 (7.0%), >90 mm Hg 193 (31.6%)",correct,"Heart rate mean 99.4 (SD 28.4) beats/min; systolic BP <90 mm Hg 47 (7.7%), >140 mm Hg 258 (42.3%); diastolic BP <50 mm Hg 43 (7.0%), >90 mm Hg 193 (31.6%)",,sheet
+curasmur,arms/rocuronium_1.2/indication,Coma due to neurological disease 313 (51.3%); coma due to self-poisoning 107 (17.5%); acute respiratory failure 101 (16.6%); trauma 51 (8.4%); shock 8 (1.3%); other 30 (4.9%),correct,Coma due to neurological disease 313 (51.3%); coma due to self-poisoning 107 (17.5%); acute respiratory failure 101 (16.6%); trauma 51 (8.4%); shock 8 (1.3%); other 30 (4.9%),,sheet
+curasmur,arms/rocuronium_1.2/induction_agent,"Protocol: etomidate 0.3 mg/kg or ketamine 2 mg/kg, propofol or thiopental allowed. Given: etomidate 536 (87.9%), median total dose 30 mg (IQR 20-40); ketamine 38/609 (6.2%), 150 mg (67-190); thiopental (Pentothal) 21/609 (3.4%), 350 mg (200-400); propofol 21 (3.4%), 60 mg (40-150); combined administration 6",correct,"Protocol: etomidate 0.3 mg/kg or ketamine 2 mg/kg, propofol or thiopental allowed. Given: etomidate 536 (87.9%), median total dose 30 mg (IQR 20-40); ketamine 38/609 (6.2%), 150 mg (67-190); thiopental (Pentothal) 21/609 (3.4%), 350 mg (200-400); propofol 21 (3.4%), 60 mg (40-150); combined administration 6",,sheet
+curasmur,arms/rocuronium_1.2/male_n,370,correct,370,,sheet
+curasmur,arms/rocuronium_1.2/n_analysed_itt,613,correct,613,,sheet
+curasmur,arms/rocuronium_1.2/n_analysed_pp,610,correct,610,,sheet
+curasmur,arms/rocuronium_1.2/n_randomised,624,correct,624,,sheet
+curasmur,arms/rocuronium_1.2/severity,Glasgow Coma Scale median 6.0 (IQR 3.0-8.0); no other severity score reported,correct,Glasgow Coma Scale median 6.0 (IQR 3.0-8.0); no other severity score reported,,sheet
+curasmur,arms/succinylcholine_1/age_mean,54.6,correct,54.6,,sheet
+curasmur,arms/succinylcholine_1/age_sd,19.1,correct,19.1,,sheet
+curasmur,arms/succinylcholine_1/agent,succinylcholine,correct,succinylcholine,,sheet
+curasmur,arms/succinylcholine_1/dose,"1 mg/kg intravenous bolus, by estimated weight",correct,"1 mg/kg intravenous bolus, by estimated weight",,sheet
+curasmur,arms/succinylcholine_1/dose_mg_per_kg,1,correct,1,,sheet
+curasmur,arms/succinylcholine_1/haemodynamics,"Heart rate mean 95.6 (SD 27.2) beats/min; systolic BP <90 mm Hg 37 (6.0%), >140 mm Hg 227 (36.9%); diastolic BP <50 mm Hg 35 (5.7%), >90 mm Hg 168 (27.3%)",correct,"Heart rate mean 95.6 (SD 27.2) beats/min; systolic BP <90 mm Hg 37 (6.0%), >140 mm Hg 227 (36.9%); diastolic BP <50 mm Hg 35 (5.7%), >90 mm Hg 168 (27.3%)",,sheet
+curasmur,arms/succinylcholine_1/indication,Coma due to neurological disease 304 (49.4%); coma due to self-poisoning 124 (20.1%); acute respiratory failure 71 (11.5%); trauma 52 (8.4%); shock 9 (1.5%); other 56 (9.1%),correct,Coma due to neurological disease 304 (49.4%); coma due to self-poisoning 124 (20.1%); acute respiratory failure 71 (11.5%); trauma 52 (8.4%); shock 9 (1.5%); other 56 (9.1%),,sheet
+curasmur,arms/succinylcholine_1/induction_agent,"Protocol: etomidate 0.3 mg/kg or ketamine 2 mg/kg, propofol or thiopental allowed. Given: etomidate 543 (88.1%), median total dose 30 mg (IQR 20-40); ketamine 34 (5.5%), 200 mg (125-250); thiopental (Pentothal) 19/615 (3.1%), 325 mg (250-400); propofol 21 (3.4%), 150 mg (80-160); combined administration 1",correct,"Protocol: etomidate 0.3 mg/kg or ketamine 2 mg/kg, propofol or thiopental allowed. Given: etomidate 543 (88.1%), median total dose 30 mg (IQR 20-40); ketamine 34 (5.5%), 200 mg (125-250); thiopental (Pentothal) 19/615 (3.1%), 325 mg (250-400); propofol 21 (3.4%), 150 mg (80-160); combined administration 1",,sheet
+curasmur,arms/succinylcholine_1/male_n,366,correct,366,,sheet
+curasmur,arms/succinylcholine_1/n_analysed_itt,617,correct,617,,sheet
+curasmur,arms/succinylcholine_1/n_analysed_pp,616,correct,616,,sheet
+curasmur,arms/succinylcholine_1/n_randomised,624,correct,624,,sheet
+curasmur,arms/succinylcholine_1/severity,Glasgow Coma Scale median 6.0 (IQR 3.0-8.0); no other severity score reported,correct,Glasgow Coma Scale median 6.0 (IQR 3.0-8.0); no other severity score reported,,sheet
+curasmur,other_measures/intubating_conditions,"Copenhagen score (per protocol), rocuronium vs succinylcholine: excellent 327/580 vs 313/584; good 206/580 vs 222/584; poor 47/580 vs 49/584",correct,"Copenhagen score (per protocol), rocuronium vs succinylcholine: excellent 327/580 vs 313/584; good 206/580 vs 222/584; poor 47/580 vs 49/584",,sheet
+curasmur,other_measures/number_of_attempts,"Post hoc (per protocol), rocuronium vs succinylcholine: mean (SD) 1.4 (0.8) vs 1.3 (0.6); 2 attempts 110/609 vs 96/615; 3 attempts 34/609 vs 27/615; 4 or more 10/609 vs 3/615",correct,"Post hoc (per protocol), rocuronium vs succinylcholine: mean (SD) 1.4 (0.8) vs 1.3 (0.6); 2 attempts 110/609 vs 96/615; 3 attempts 34/609 vs 27/615; 4 or more 10/609 vs 3/615",,sheet
+curasmur,outcomes/anaphylaxis/definition,Allergic reaction (prespecified early intubation-related complication; anaphylaxis not defined separately; no results given),correct,Allergic reaction (prespecified early intubation-related complication; anaphylaxis not defined separately; no results given),,sheet
+curasmur,outcomes/anaphylaxis/status,measured_not_reported,correct,measured_not_reported,,sheet
+curasmur,outcomes/anaphylaxis/time_window,First 15 minutes after intubation,correct,First 15 minutes after intubation,,sheet
+curasmur,outcomes/any_hypoxaemia/definition,New oxygen desaturation: any oxygen saturation reading below 90%,correct,New oxygen desaturation: any oxygen saturation reading below 90%,,sheet
+curasmur,outcomes/any_hypoxaemia/definition_type,absolute,correct,absolute,,sheet
+curasmur,outcomes/any_hypoxaemia/itt/rocuronium_1.2/events,56,correct,56,,sheet
+curasmur,outcomes/any_hypoxaemia/itt/rocuronium_1.2/total,613,correct,613,,sheet
+curasmur,outcomes/any_hypoxaemia/itt/succinylcholine_1/events,61,correct,61,,sheet
+curasmur,outcomes/any_hypoxaemia/itt/succinylcholine_1/total,617,correct,617,,sheet
+curasmur,outcomes/any_hypoxaemia/per_protocol/rocuronium_1.2/events,55,correct,55,,sheet
+curasmur,outcomes/any_hypoxaemia/per_protocol/rocuronium_1.2/total,610,correct,610,,sheet
+curasmur,outcomes/any_hypoxaemia/per_protocol/succinylcholine_1/events,61,correct,61,,sheet
+curasmur,outcomes/any_hypoxaemia/per_protocol/succinylcholine_1/total,616,correct,616,,sheet
+curasmur,outcomes/any_hypoxaemia/status,reported,correct,reported,,sheet
+curasmur,outcomes/any_hypoxaemia/time_window,First 15 minutes after intubation,correct,First 15 minutes after intubation,,sheet
+curasmur,outcomes/aspiration/definition,Pulmonary aspiration visually detected by the physician during laryngoscopy,correct,Pulmonary aspiration visually detected by the physician during laryngoscopy,,sheet
+curasmur,outcomes/aspiration/itt/rocuronium_1.2/events,19,correct,19,,sheet
+curasmur,outcomes/aspiration/itt/rocuronium_1.2/total,612,correct,612,,sheet
+curasmur,outcomes/aspiration/itt/succinylcholine_1/events,21,correct,21,,sheet
+curasmur,outcomes/aspiration/itt/succinylcholine_1/total,617,correct,617,,sheet
+curasmur,outcomes/aspiration/per_protocol/rocuronium_1.2/events,19,correct,19,,sheet
+curasmur,outcomes/aspiration/per_protocol/rocuronium_1.2/total,610,correct,610,,sheet
+curasmur,outcomes/aspiration/per_protocol/succinylcholine_1/events,21,correct,21,,sheet
+curasmur,outcomes/aspiration/per_protocol/succinylcholine_1/total,616,correct,616,,sheet
+curasmur,outcomes/aspiration/status,reported,correct,reported,,sheet
+curasmur,outcomes/aspiration/time_window,First 15 minutes after intubation,correct,First 15 minutes after intubation,,sheet
+curasmur,outcomes/awareness/status,not_reported,correct,not_reported,,sheet
+curasmur,outcomes/bradycardia_arrhythmia/definition,Severe arrhythmia: ventricular tachycardia or ventricular fibrillation (bradycardia not reported),correct,Severe arrhythmia: ventricular tachycardia or ventricular fibrillation (bradycardia not reported),,sheet
+curasmur,outcomes/bradycardia_arrhythmia/itt/rocuronium_1.2/events,13,correct,13,,sheet
+curasmur,outcomes/bradycardia_arrhythmia/itt/rocuronium_1.2/total,612,correct,612,,sheet
+curasmur,outcomes/bradycardia_arrhythmia/itt/succinylcholine_1/events,26,correct,26,,sheet
+curasmur,outcomes/bradycardia_arrhythmia/itt/succinylcholine_1/total,617,correct,617,,sheet
+curasmur,outcomes/bradycardia_arrhythmia/per_protocol/rocuronium_1.2/events,12,correct,12,,sheet
+curasmur,outcomes/bradycardia_arrhythmia/per_protocol/rocuronium_1.2/total,610,correct,610,,sheet
+curasmur,outcomes/bradycardia_arrhythmia/per_protocol/succinylcholine_1/events,26,correct,26,,sheet
+curasmur,outcomes/bradycardia_arrhythmia/per_protocol/succinylcholine_1/total,616,correct,616,,sheet
+curasmur,outcomes/bradycardia_arrhythmia/status,reported,correct,reported,,sheet
+curasmur,outcomes/bradycardia_arrhythmia/time_window,First 15 minutes after intubation,correct,First 15 minutes after intubation,,sheet
+curasmur,outcomes/cardiac_arrest/definition,Delivery of chest compressions for loss of a detectable pulse within 15 minutes after intubation (definition from the post hoc cardiac arrest analysis of this trial),correct,Delivery of chest compressions for loss of a detectable pulse within 15 minutes after intubation (definition from the post hoc cardiac arrest analysis of this trial),,sheet
+curasmur,outcomes/cardiac_arrest/itt/rocuronium_1.2/events,22,correct,22,,sheet
+curasmur,outcomes/cardiac_arrest/itt/rocuronium_1.2/total,611,correct,611,,sheet
+curasmur,outcomes/cardiac_arrest/itt/succinylcholine_1/events,13,correct,13,,sheet
+curasmur,outcomes/cardiac_arrest/itt/succinylcholine_1/total,616,correct,616,,sheet
+curasmur,outcomes/cardiac_arrest/per_protocol/rocuronium_1.2/events,22,correct,22,,sheet
+curasmur,outcomes/cardiac_arrest/per_protocol/rocuronium_1.2/total,609,correct,609,,sheet
+curasmur,outcomes/cardiac_arrest/per_protocol/succinylcholine_1/events,13,correct,13,,sheet
+curasmur,outcomes/cardiac_arrest/per_protocol/succinylcholine_1/total,615,correct,615,,sheet
+curasmur,outcomes/cardiac_arrest/status,reported,correct,reported,,sheet
+curasmur,outcomes/cardiac_arrest/time_window,First 15 minutes after intubation,correct,First 15 minutes after intubation,,sheet
+curasmur,outcomes/failed_intubation_rescue/definition,"Intubation failure under direct laryngoscopy out of hospital (post hoc); of the 15 patients, 12 had an intubating laryngeal mask airway, 1 cricothyrotomy and 2 face-mask ventilation only, so 2 had no rescue airway",correct,"Intubation failure under direct laryngoscopy out of hospital (post hoc); of the 15 patients, 12 had an intubating laryngeal mask airway, 1 cricothyrotomy and 2 face-mask ventilation only, so 2 had no rescue airway","6 were intubated blindly with ILMA; 6 more ventilated via ILMA and then intubated at the hospital; 1 patient had cric, 2 patients ventilated with face mask",sheet
+curasmur,outcomes/failed_intubation_rescue/itt/rocuronium_1.2/events,11,correct,11,,sheet
+curasmur,outcomes/failed_intubation_rescue/itt/rocuronium_1.2/total,613,correct,613,,sheet
+curasmur,outcomes/failed_intubation_rescue/itt/succinylcholine_1/events,4,correct,4,,sheet
+curasmur,outcomes/failed_intubation_rescue/itt/succinylcholine_1/total,617,correct,617,,sheet
+curasmur,outcomes/failed_intubation_rescue/per_protocol/rocuronium_1.2/events,11,correct,11,,sheet
+curasmur,outcomes/failed_intubation_rescue/per_protocol/rocuronium_1.2/total,610,correct,610,,sheet
+curasmur,outcomes/failed_intubation_rescue/per_protocol/succinylcholine_1/events,4,correct,4,,sheet
+curasmur,outcomes/failed_intubation_rescue/per_protocol/succinylcholine_1/total,616,correct,616,,sheet
+curasmur,outcomes/failed_intubation_rescue/status,reported,correct,reported,,sheet
+curasmur,outcomes/failed_intubation_rescue/time_window,Out-of-hospital care period,correct,Out-of-hospital care period,,sheet
+curasmur,outcomes/first_attempt_success/definition,Successful first-attempt orotracheal intubation assessed by the physician and confirmed by a capnography curve consistent over 3 respiratory cycles,correct,Successful first-attempt orotracheal intubation assessed by the physician and confirmed by a capnography curve consistent over 3 respiratory cycles,,sheet
+curasmur,outcomes/first_attempt_success/itt/rocuronium_1.2/events,456,correct,456,,sheet
+curasmur,outcomes/first_attempt_success/itt/rocuronium_1.2/total,613,correct,613,,sheet
+curasmur,outcomes/first_attempt_success/itt/succinylcholine_1/events,489,correct,489,,sheet
+curasmur,outcomes/first_attempt_success/itt/succinylcholine_1/total,617,correct,617,,sheet
+curasmur,outcomes/first_attempt_success/per_protocol/rocuronium_1.2/events,455,correct,455,,sheet
+curasmur,outcomes/first_attempt_success/per_protocol/rocuronium_1.2/total,610,correct,610,,sheet
+curasmur,outcomes/first_attempt_success/per_protocol/succinylcholine_1/events,489,correct,489,,sheet
+curasmur,outcomes/first_attempt_success/per_protocol/succinylcholine_1/total,616,correct,616,,sheet
+curasmur,outcomes/first_attempt_success/status,reported,correct,reported,,sheet
+curasmur,outcomes/first_attempt_success/time_window,First intubation attempt during out-of-hospital RSI; registered time frame between 1 and 3 hours after inclusion,correct,First intubation attempt during out-of-hospital RSI; registered time frame between 1 and 3 hours after inclusion,,sheet
+curasmur,outcomes/hyperkalaemia/status,not_reported,correct,not_reported,,sheet
+curasmur,outcomes/hypotension/definition,New episode of arterial systolic pressure below 90 mm Hg,correct,New episode of arterial systolic pressure below 90 mm Hg,,sheet
+curasmur,outcomes/hypotension/itt/rocuronium_1.2/events,39,correct,39,,sheet
+curasmur,outcomes/hypotension/itt/rocuronium_1.2/total,612,correct,612,,sheet
+curasmur,outcomes/hypotension/itt/succinylcholine_1/events,62,correct,62,,sheet
+curasmur,outcomes/hypotension/itt/succinylcholine_1/total,616,correct,616,,sheet
+curasmur,outcomes/hypotension/per_protocol/rocuronium_1.2/events,39,correct,39,,sheet
+curasmur,outcomes/hypotension/per_protocol/rocuronium_1.2/total,610,correct,610,,sheet
+curasmur,outcomes/hypotension/per_protocol/succinylcholine_1/events,62,correct,62,,sheet
+curasmur,outcomes/hypotension/per_protocol/succinylcholine_1/total,615,correct,615,,sheet
+curasmur,outcomes/hypotension/status,reported,correct,reported,,sheet
+curasmur,outcomes/hypotension/time_window,First 15 minutes after intubation,correct,First 15 minutes after intubation,,sheet
+curasmur,outcomes/malignant_hyperthermia/status,not_reported,correct,not_reported,,sheet
+curasmur,outcomes/mortality/definition,Death during prehospital (out-of-hospital) care (post hoc outcome),correct,Death during prehospital (out-of-hospital) care (post hoc outcome),,sheet
+curasmur,outcomes/mortality/itt/rocuronium_1.2/events,6,correct,6,,sheet
+curasmur,outcomes/mortality/itt/rocuronium_1.2/total,610,correct,610,,sheet
+curasmur,outcomes/mortality/itt/succinylcholine_1/events,3,correct,3,,sheet
+curasmur,outcomes/mortality/itt/succinylcholine_1/total,616,correct,616,,sheet
+curasmur,outcomes/mortality/per_protocol/rocuronium_1.2/events,6,correct,6,,sheet
+curasmur,outcomes/mortality/per_protocol/rocuronium_1.2/total,608,correct,608,,sheet
+curasmur,outcomes/mortality/per_protocol/succinylcholine_1/events,3,correct,3,,sheet
+curasmur,outcomes/mortality/per_protocol/succinylcholine_1/total,615,correct,615,,sheet
+curasmur,outcomes/mortality/status,reported,correct,reported,,sheet
+curasmur,outcomes/mortality/time_window,"Out-of-hospital care, until hospital admission (no later time point reported)",correct,"Out-of-hospital care, until hospital admission (no later time point reported)",,sheet
+curasmur,outcomes/severe_hypoxaemia/status,not_reported,correct,not_reported,Hypoxemia episodes just defined as <90%,sheet
+curasmur,study/countries,France,correct,France,,sheet
+curasmur,study/design,individual,correct,individual,,sheet
+curasmur,study/exclusion_criteria,"Age under 18; pregnancy; contraindication to rocuronium (known allergy), succinylcholine (personal or family history of malignant hyperthermia, known allergy, congenital muscular dystrophy, myasthenia, specific hyperkalemia, recent open eye surgery, congenital plasma pseudocholinesterase deficit) or sugammadex; under guardianship; no health insurance; cardiac arrest (stated with the inclusion criteria)",correct,"Age under 18; pregnancy; contraindication to rocuronium (known allergy), succinylcholine (personal or family history of malignant hyperthermia, known allergy, congenital muscular dystrophy, myasthenia, specific hyperkalemia, recent open eye surgery, congenital plasma pseudocholinesterase deficit) or sugammadex; under guardianship; no health insurance; cardiac arrest (stated with the inclusion criteria)",,sheet
+curasmur,study/inclusion_criteria,"All consecutive out-of-hospital adults needing emergency tracheal intubation as judged by the emergency physician; any condition (trauma, dyspnea, coma, overdose, shock) except cardiac arrest",correct,"All consecutive out-of-hospital adults needing emergency tracheal intubation as judged by the emergency physician; any condition (trauma, dyspnea, coma, overdose, shock) except cardiac arrest",,sheet
+curasmur,study/recruitment_end,2016-08,correct,2016-08,,sheet
+curasmur,study/recruitment_start,2014-01,correct,2014-01,,sheet
+curasmur,study/registration_ids,NCT02000674; 2013-001438-16,correct,NCT02000674; 2013-001438-16,,sheet
+curasmur,study/setting,prehospital,correct,prehospital,,sheet
+curasmur,study/sites,17,correct,17,,sheet
+larsen2005,airway/laryngoscope,Direct laryngoscopy with a MacIntosh blade number 3,correct,Direct laryngoscopy with a MacIntosh blade number 3,,sheet
+larsen2005,airway/operator_experience,Senior anaesthesiologist (a senior member of the study group); years or number of intubations not reported,correct,Senior anaesthesiologist (a senior member of the study group); years or number of intubations not reported,,sheet
+larsen2005,airway/operator_profession,Anaesthesiologist,correct,Anaesthesiologist,,sheet
+larsen2005,airway/opioid,"Alfentanil 10–20 µg/kg at induction, immediately before the relaxant (Table 1 median 15 µg/kg succinylcholine, 16 µg/kg rocuronium); intramuscular morphine premedication also offered 30 min before induction (18–55 yr 10 mg, 56–70 yr 5 mg, >70 yr 2.5 mg)",wrong,"Alfentanil 10–20 µg/kg at induction, followed by propofol and then immediately by the relaxant (Table 1 median 15 µg/kg succinylcholine, 16 µg/kg rocuronium); intramuscular morphine premedication also offered 30 min before induction (18–55 yr 10 mg, 56–70 yr 5 mg, >70 yr 2.5 mg)",,sheet
+larsen2005,airway/other_cointerventions,"Cricoid pressure immediately after drug injection; supine sniffing position (head elevated about 10 cm on a pillow); 7.5 mm tube (women) or 8.5 mm tube (men), all with a plastic-covered metallic stylet; gastric contents aspirated by tube before induction in patients with intestinal obstruction (11 succinylcholine, 5 rocuronium); dentures removed before intubation except one patient per group",correct,"Cricoid pressure immediately after drug injection; supine sniffing position (head elevated about 10 cm on a pillow); 7.5 mm tube (women) or 8.5 mm tube (men), all with a plastic-covered metallic stylet; gastric contents aspirated by tube before induction in patients with intestinal obstruction (11 succinylcholine, 5 rocuronium); dentures removed before intubation except one patient per group",,sheet
+larsen2005,airway/preoxygenation,100% oxygen for 3 min via the anaesthetic breathing circuit and a facemask,correct,100% oxygen for 3 min via the anaesthetic breathing circuit and a facemask,,sheet
+larsen2005,arms/rocuronium_0.6/age_median,48,correct,48,,sheet
+larsen2005,arms/rocuronium_0.6/agent,rocuronium,correct,rocuronium,,sheet
+larsen2005,arms/rocuronium_0.6/dose,"0.6 mg/kg over 5 s (Table 1 median 0.6 mg/kg, 2.5–97.5 percentiles 0.55–0.64)",correct,"0.6 mg/kg over 5 s (Table 1 median 0.6 mg/kg, 2.5–97.5 percentiles 0.55–0.64)",,sheet
+larsen2005,arms/rocuronium_0.6/dose_mg_per_kg,0.6,correct,0.6,,sheet
+larsen2005,arms/rocuronium_0.6/haemodynamics,"Before induction (Table 4, labelled mean (IQR) [2.5–97.5 percentile]): HR 84 (76–95) [60–119]; mean BP 98 (88–108) [74–122]",correct,"Before induction (Table 4, labelled mean (IQR) [2.5–97.5 percentile]): HR 84 (76–95) [60–119]; mean BP 98 (88–108) [74–122]",,sheet
+larsen2005,arms/rocuronium_0.6/indication,"Emergency abdominal or gynaecological surgery with increased aspiration risk: acute appendicitis 57, intestinal obstruction 17, exploratory laparotomy 6, acute cholecystitis 10, other acute gastro-surgery 8, extrauterine pregnancy 3, other acute gynaecological surgery 1",correct,"Emergency abdominal or gynaecological surgery with increased aspiration risk: acute appendicitis 57, intestinal obstruction 17, exploratory laparotomy 6, acute cholecystitis 10, other acute gastro-surgery 8, extrauterine pregnancy 3, other acute gynaecological surgery 1",,sheet
+larsen2005,arms/rocuronium_0.6/induction_agent,"Propofol 2–3 mg/kg (Table 1 median 2.5 mg/kg, 2.5–97.5 percentiles 2.0–3.0), given after alfentanil",correct,"Propofol 2–3 mg/kg (Table 1 median 2.5 mg/kg, 2.5–97.5 percentiles 2.0–3.0), given after alfentanil",,sheet
+larsen2005,arms/rocuronium_0.6/male_n,41,correct,41,,sheet
+larsen2005,arms/rocuronium_0.6/n_analysed_itt,102,correct,102,,sheet
+larsen2005,arms/rocuronium_0.6/severity,ASA class I/II/III: 51/39/12,correct,ASA class I/II/III: 51/39/12,,sheet
+larsen2005,arms/rocuronium_0.6/vasopressor_n,,correct,,,sheet
+larsen2005,arms/succinylcholine_1/age_median,43,correct,43,,sheet
+larsen2005,arms/succinylcholine_1/agent,succinylcholine,correct,succinylcholine,,sheet
+larsen2005,arms/succinylcholine_1/dose,"1.0 mg/kg over 5 s (Table 1 median 1.0 mg/kg, 2.5–97.5 percentiles 1.0–1.2)",correct,"1.0 mg/kg over 5 s (Table 1 median 1.0 mg/kg, 2.5–97.5 percentiles 1.0–1.2)",,sheet
+larsen2005,arms/succinylcholine_1/dose_mg_per_kg,1,correct,1,,sheet
+larsen2005,arms/succinylcholine_1/haemodynamics,"Before induction (Table 4, labelled mean (IQR) [2.5–97.5 percentile]): HR 84 (74–94) [57–119]; mean BP 95 (88–104) [76–125]",correct,"Before induction (Table 4, labelled mean (IQR) [2.5–97.5 percentile]): HR 84 (74–94) [57–119]; mean BP 95 (88–104) [76–125]",,sheet
+larsen2005,arms/succinylcholine_1/indication,"Emergency abdominal or gynaecological surgery with increased aspiration risk: acute appendicitis 60, intestinal obstruction 17, exploratory laparotomy 9, acute cholecystitis 11, other acute gastro-surgery 2, extrauterine pregnancy 5, other acute gynaecological surgery 3",correct,"Emergency abdominal or gynaecological surgery with increased aspiration risk: acute appendicitis 60, intestinal obstruction 17, exploratory laparotomy 9, acute cholecystitis 11, other acute gastro-surgery 2, extrauterine pregnancy 5, other acute gynaecological surgery 3",,sheet
+larsen2005,arms/succinylcholine_1/induction_agent,"Propofol 2–3 mg/kg (Table 1 median 2.5 mg/kg, 2.5–97.5 percentiles 2.0–3.2), given after alfentanil",correct,"Propofol 2–3 mg/kg (Table 1 median 2.5 mg/kg, 2.5–97.5 percentiles 2.0–3.2), given after alfentanil",,sheet
+larsen2005,arms/succinylcholine_1/male_n,41,correct,41,,sheet
+larsen2005,arms/succinylcholine_1/n_analysed_itt,107,correct,107,,sheet
+larsen2005,arms/succinylcholine_1/severity,ASA class I/II/III: 62/29/16,correct,ASA class I/II/III: 62/29/16,,sheet
+larsen2005,arms/succinylcholine_1/vasopressor_n,,correct,,,sheet
+larsen2005,other_measures/intubating_conditions,"Clinically acceptable: succinylcholine 100/107 (93.5%; excellent 67, good 33) vs rocuronium 98/102 (96.1%; excellent 52, good 46); not acceptable: poor 2 vs 2, first attempt failed 5 vs 2; Fisher P = 0.59; coughing at intubation 12 vs 29",correct,"Clinically acceptable: succinylcholine 100/107 (93.5%; excellent 67, good 33) vs rocuronium 98/102 (96.1%; excellent 52, good 46); not acceptable: poor 2 vs 2, first attempt failed 5 vs 2; Fisher P = 0.59; coughing at intubation 12 vs 29",,sheet
+larsen2005,other_measures/number_of_attempts,"First attempt failed (not completed within 30 s): succinylcholine 5/107 vs rocuronium 2/102; all of these intubated at the second, third or fourth attempt (counts per attempt not reported)",correct,"First attempt failed (not completed within 30 s): succinylcholine 5/107 vs rocuronium 2/102; all of these intubated at the second, third or fourth attempt (counts per attempt not reported)",,sheet
+larsen2005,other_measures/time_to_intubation,,correct,,,sheet
+larsen2005,outcomes/anaphylaxis/status,not_reported,correct,not_reported,,sheet
+larsen2005,outcomes/any_hypoxaemia/status,not_reported,correct,not_reported,,sheet
+larsen2005,outcomes/aspiration/status,not_reported,correct,not_reported,,sheet
+larsen2005,outcomes/awareness/definition,"Patient-reported signs of awareness, specifically screened for at a postoperative visit the next day",correct,"Patient-reported signs of awareness, specifically screened for at a postoperative visit the next day",,sheet
+larsen2005,outcomes/awareness/itt/rocuronium_0.6/events,0,correct,0,,sheet
+larsen2005,outcomes/awareness/itt/rocuronium_0.6/total,102,correct,102,,sheet
+larsen2005,outcomes/awareness/itt/succinylcholine_1/events,0,correct,0,,sheet
+larsen2005,outcomes/awareness/itt/succinylcholine_1/total,107,correct,107,,sheet
+larsen2005,outcomes/awareness/status,reported,correct,reported,,sheet
+larsen2005,outcomes/awareness/time_window,Postoperative visit after 24 h,correct,Postoperative visit after 24 h,,sheet
+larsen2005,outcomes/bradycardia_arrhythmia/definition,"Dysrhythmia requiring treatment (the one case: persistent atrial fibrillation, ventricular rate 118-132, treated with verapamil and sotalol)",correct,"Dysrhythmia requiring treatment (the one case: persistent atrial fibrillation, ventricular rate 118-132, treated with verapamil and sotalol)",,sheet
+larsen2005,outcomes/bradycardia_arrhythmia/itt/rocuronium_0.6/events,0,correct,0,,sheet
+larsen2005,outcomes/bradycardia_arrhythmia/itt/rocuronium_0.6/total,102,correct,102,,sheet
+larsen2005,outcomes/bradycardia_arrhythmia/itt/succinylcholine_1/events,1,correct,1,,sheet
+larsen2005,outcomes/bradycardia_arrhythmia/itt/succinylcholine_1/total,107,correct,107,,sheet
+larsen2005,outcomes/bradycardia_arrhythmia/status,reported,correct,reported,,sheet
+larsen2005,outcomes/bradycardia_arrhythmia/time_window,"After induction of anaesthesia, within the haemodynamic study period (until 2 min after tracheal intubation)",wrong,After induction of anaesthesia (end of the window not stated),,sheet
+larsen2005,outcomes/cardiac_arrest/status,not_reported,correct,not_reported,,sheet
+larsen2005,outcomes/failed_intubation_rescue/definition,"Failed tracheal intubation; none occurred: all patients were intubated, first-attempt failures (5 succinylcholine, 2 rocuronium) at the second to fourth attempt; no rescue airway mentioned",correct,"Failed tracheal intubation; none occurred: all patients were intubated, first-attempt failures (5 succinylcholine, 2 rocuronium) at the second to fourth attempt; no rescue airway mentioned",,sheet
+larsen2005,outcomes/failed_intubation_rescue/status,reported,correct,reported,,sheet
+larsen2005,outcomes/failed_intubation_rescue/time_window,"Intubation episode, up to the fourth attempt",correct,"Intubation episode, up to the fourth attempt",,sheet
+larsen2005,outcomes/first_attempt_success/definition,Tracheal intubation completed within 30 s at the first attempt (not completed within 30 s graded as failed),correct,Tracheal intubation completed within 30 s at the first attempt (not completed within 30 s graded as failed),,sheet
+larsen2005,outcomes/first_attempt_success/itt/rocuronium_0.6/events,100,correct,100,,sheet
+larsen2005,outcomes/first_attempt_success/itt/rocuronium_0.6/total,102,correct,102,,sheet
+larsen2005,outcomes/first_attempt_success/itt/succinylcholine_1/events,102,correct,102,,sheet
+larsen2005,outcomes/first_attempt_success/itt/succinylcholine_1/total,107,correct,107,,sheet
+larsen2005,outcomes/first_attempt_success/status,reported,correct,reported,,sheet
+larsen2005,outcomes/first_attempt_success/time_window,"First attempt: laryngoscopy from 50 s after the relaxant, aiming at intubation exactly 60 s after injection, limited to 30 s",correct,"First attempt: laryngoscopy from 50 s after the relaxant, aiming at intubation exactly 60 s after injection, limited to 30 s",,sheet
+larsen2005,outcomes/hyperkalaemia/status,not_reported,correct,not_reported,,sheet
+larsen2005,outcomes/hypotension/definition,"Decrease in BP treated with ephedrine, volume and/or Trendelenburg's position (no numerical threshold given)",correct,"Decrease in BP treated with ephedrine, volume and/or Trendelenburg's position (no numerical threshold given)",,sheet
+larsen2005,outcomes/hypotension/itt/rocuronium_0.6/events,17,correct,17,,sheet
+larsen2005,outcomes/hypotension/itt/rocuronium_0.6/total,102,correct,102,,sheet
+larsen2005,outcomes/hypotension/itt/succinylcholine_1/events,18,correct,18,,sheet
+larsen2005,outcomes/hypotension/itt/succinylcholine_1/total,107,correct,107,,sheet
+larsen2005,outcomes/hypotension/status,reported,correct,reported,,sheet
+larsen2005,outcomes/hypotension/time_window,From induction of anaesthesia to 2 min after tracheal intubation (BP measurement period),correct,From induction of anaesthesia to 2 min after tracheal intubation (BP measurement period),,sheet
+larsen2005,outcomes/malignant_hyperthermia/status,not_reported,correct,not_reported,,sheet
+larsen2005,outcomes/mortality/status,not_reported,correct,not_reported,,sheet
+larsen2005,outcomes/severe_hypoxaemia/status,not_reported,correct,not_reported,,sheet
+larsen2005,study/countries,Denmark,correct,Denmark,,sheet
+larsen2005,study/design,individual,correct,individual,,sheet
+larsen2005,study/exclusion_criteria,"Pregnancy; contraindications to succinylcholine; predisposition to malignant hyperthermia; known atypical plasma cholinesterase; head or neck anatomy indicating difficult intubation; rheumatoid arthritis of the cervical spine; neuromuscular disease or medication influencing neuromuscular transmission; Mallampati 4, or Mallampati 3 with atlanto-occipital extension angle below 50 degrees",correct,"Pregnancy; contraindications to succinylcholine; predisposition to malignant hyperthermia; known atypical plasma cholinesterase; head or neck anatomy indicating difficult intubation; rheumatoid arthritis of the cervical spine; neuromuscular disease or medication influencing neuromuscular transmission; Mallampati 4, or Mallampati 3 with atlanto-occipital extension angle below 50 degrees",,sheet
+larsen2005,study/inclusion_criteria,Age older than 17 yr; ASA I–III; emergency abdominal or gynaecological surgery needing rapid sequence induction with succinylcholine because of increased risk of pulmonary aspiration of gastric content,correct,Age older than 17 yr; ASA I–III; emergency abdominal or gynaecological surgery needing rapid sequence induction with succinylcholine because of increased risk of pulmonary aspiration of gastric content,,sheet
+larsen2005,study/setting,emergency_surgery,correct,emergency_surgery,,sheet
+larsen2005,study/sites,2,correct,2,,sheet
+larsen2005,outcomes/awareness/per_protocol/rocuronium_0.6/events,,correct,,Page 4 - none of the patients reported any signs of awareness. Should be 0 events.,sheet
+larsen2005,outcomes/awareness/per_protocol/rocuronium_0.6/total,,correct,,,sheet
+larsen2005,outcomes/awareness/per_protocol/succinylcholine_1/events,,correct,,Page 4 - none of the patients reported any signs of awareness. Should be 0 events.,sheet
+larsen2005,outcomes/awareness/per_protocol/succinylcholine_1/total,,correct,,,sheet
+larsen2005,outcomes/bradycardia_arrhythmia/per_protocol/rocuronium_0.6/events,,correct,,,sheet
+larsen2005,outcomes/bradycardia_arrhythmia/per_protocol/rocuronium_0.6/total,,correct,,,sheet
+larsen2005,outcomes/bradycardia_arrhythmia/per_protocol/succinylcholine_1/events,,correct,,"No reported bradycardia, but one patient had dysrhythmias requiring treatment.",sheet
+larsen2005,outcomes/bradycardia_arrhythmia/per_protocol/succinylcholine_1/total,,correct,,,sheet
+larsen2005,outcomes/failed_intubation_rescue/per_protocol/rocuronium_0.6/events,,correct,,"In the text, no one had failed intubation rescue",sheet
+larsen2005,outcomes/failed_intubation_rescue/per_protocol/rocuronium_0.6/total,,correct,,,sheet
+larsen2005,outcomes/failed_intubation_rescue/per_protocol/succinylcholine_1/events,,correct,,"In the text, no one had failed intubation rescue",sheet
+larsen2005,outcomes/failed_intubation_rescue/per_protocol/succinylcholine_1/total,,correct,,,sheet
+larsen2005,outcomes/first_attempt_success/per_protocol/rocuronium_0.6/events,,correct,,First attempt success ==> 102 - patients failed tracheal intubation is 2,sheet
+larsen2005,outcomes/first_attempt_success/per_protocol/rocuronium_0.6/total,,correct,,,sheet
+larsen2005,outcomes/first_attempt_success/per_protocol/succinylcholine_1/events,,correct,,First attempt success ==> 107 - patients failed tracheal intubation is 5,sheet
+larsen2005,outcomes/first_attempt_success/per_protocol/succinylcholine_1/total,,correct,,,sheet
+larsen2005,outcomes/hypotension/per_protocol/rocuronium_0.6/events,,correct,,"In the text, 17 patients required treatment of hypotension (page 4)",sheet
+larsen2005,outcomes/hypotension/per_protocol/rocuronium_0.6/total,,correct,,,sheet
+larsen2005,outcomes/hypotension/per_protocol/succinylcholine_1/events,,correct,,"In the text, 18 patients required treatment of hypotension (page 4)",sheet
+larsen2005,outcomes/hypotension/per_protocol/succinylcholine_1/total,,correct,,,sheet
+marsch2011,airway/laryngoscope,Macintosh size 3 blade.,correct,Macintosh size 3 blade.,,sheet
+marsch2011,airway/operator_experience,Board certified in anaesthesia and board certified (or in the last year of training) in critical care; described as experienced operators,correct,Board certified in anaesthesia and board certified (or in the last year of training) in critical care; described as experienced operators,,sheet
+marsch2011,airway/operator_profession,Study physicians (dual-trained in anaesthesia and critical care) performed or supervised the intubations,correct,Study physicians (dual-trained in anaesthesia and critical care) performed or supervised the intubations,,sheet
+marsch2011,airway/opioid,Fentanyl 1 μg/kg intravenously at the beginning of the three-minute pre-oxygenation period,correct,Fentanyl 1 μg/kg intravenously at the beginning of the three-minute pre-oxygenation period,,sheet
+marsch2011,airway/other_cointerventions,"Pre-intubation checklist (Additional file 1); head-of-bed position, cricoid pressure and management of difficulties at the study physician's discretion; cardiovascular optimisation with fluids and catecholamine infusion encouraged, time permitting; light sedation for NIV continued until induction; laryngoscopy started after fasciculations ceased or after 45 sec",correct,"Pre-intubation checklist (Additional file 1); head-of-bed position, cricoid pressure and management of difficulties at the study physician's discretion; cardiovascular optimisation with fluids and catecholamine infusion encouraged, time permitting; light sedation for NIV continued until induction; laryngoscopy started after fasciculations ceased or after 45 sec",,sheet
+marsch2011,airway/preoxygenation,"Three minutes; patients on non-invasive ventilation continued NIV with 100% oxygen (NIV before intubation: succinylcholine 93/200, rocuronium 85/201, Table 3); all others bag-mask device with high-flow oxygen",wrong,"Three minutes; the protocol encouraged patients on non-invasive ventilation to continue NIV with 100% oxygen as preoxygenation (NIV before intubation: succinylcholine 93/200, rocuronium 85/201, Table 3); all others bag-mask device with high-flow oxygen",,sheet
+marsch2011,arms/rocuronium_0.6/age_mean,63,correct,63,,sheet
+marsch2011,arms/rocuronium_0.6/age_sd,14,correct,14,,sheet
+marsch2011,arms/rocuronium_0.6/agent,rocuronium,correct,rocuronium,,sheet
+marsch2011,arms/rocuronium_0.6/dose,0.6 mg/kg intravenously,correct,0.6 mg/kg intravenously,,sheet
+marsch2011,arms/rocuronium_0.6/dose_mg_per_kg,0.6,correct,0.6,,sheet
+marsch2011,arms/rocuronium_0.6/indication,Respiratory failure 130 (65%); neurology 50 (25%); shock 21 (10%).,correct,Respiratory failure 130 (65%); neurology 50 (25%); shock 21 (10%).,,sheet
+marsch2011,arms/rocuronium_0.6/induction_agent,"Propofol 1 mg/kg in 94 (47%); etomidate 0.2 mg/kg in 107 (53%) (etomidate if MAP < 80 mmHg and/or catecholamine infusion, propofol otherwise; doses from methods, p.2)",correct,"Propofol 1 mg/kg in 94 (47%); etomidate 0.2 mg/kg in 107 (53%) (etomidate if MAP < 80 mmHg and/or catecholamine infusion, propofol otherwise; doses from methods, p.2)",,sheet
+marsch2011,arms/rocuronium_0.6/male_n,112,correct,112,,sheet
+marsch2011,arms/rocuronium_0.6/n_analysed_itt,201,correct,201,,sheet
+marsch2011,arms/rocuronium_0.6/n_randomised,210,correct,210,,sheet
+marsch2011,arms/rocuronium_0.6/severity,APACHE II 22 ± 7 (mean ± SD; 24 hours preceding intubation),correct,APACHE II 22 ± 7 (mean ± SD; 24 hours preceding intubation),,sheet
+marsch2011,arms/succinylcholine_1/age_mean,60,correct,60,,sheet
+marsch2011,arms/succinylcholine_1/age_sd,16,correct,16,,sheet
+marsch2011,arms/succinylcholine_1/agent,succinylcholine,correct,succinylcholine,,sheet
+marsch2011,arms/succinylcholine_1/dose,1.0 mg/kg intravenously,correct,1.0 mg/kg intravenously,,sheet
+marsch2011,arms/succinylcholine_1/dose_mg_per_kg,1,correct,1,,sheet
+marsch2011,arms/succinylcholine_1/indication,Respiratory failure 134 (67%); neurology 42 (21%); shock 24 (12%).,correct,Respiratory failure 134 (67%); neurology 42 (21%); shock 24 (12%).,,sheet
+marsch2011,arms/succinylcholine_1/induction_agent,"Propofol 1 mg/kg in 101 (50%); etomidate 0.2 mg/kg in 99 (50%) (etomidate if MAP < 80 mmHg and/or catecholamine infusion, propofol otherwise; doses from methods, p.2)",correct,"Propofol 1 mg/kg in 101 (50%); etomidate 0.2 mg/kg in 99 (50%) (etomidate if MAP < 80 mmHg and/or catecholamine infusion, propofol otherwise; doses from methods, p.2)",,sheet
+marsch2011,arms/succinylcholine_1/male_n,114,correct,114,,sheet
+marsch2011,arms/succinylcholine_1/n_analysed_itt,200,correct,200,,sheet
+marsch2011,arms/succinylcholine_1/n_randomised,210,correct,210,,sheet
+marsch2011,arms/succinylcholine_1/severity,APACHE II 21 ± 7 (mean ± SD; 24 hours preceding intubation),correct,APACHE II 21 ± 7 (mean ± SD; 24 hours preceding intubation),,sheet
+marsch2011,other_measures/intubating_conditions,"Numerical score (3-9), mean ± SD: succinylcholine 8.3 ± 0.8 vs rocuronium 8.2 ± 0.9 (P = 0.7); sub-scores laryngoscopy 2.75 ± 0.45 vs 2.75 ± 0.46, vocal cords 2.61 ± 0.52 vs 2.67 ± 0.56, response to intubation 2.97 ± 0.20 vs 2.86 ± 0.36 (P = 0.001); excellent/good/poor shown only in Figure 4 (no significant difference)",correct,"Numerical score (3-9), mean ± SD: succinylcholine 8.3 ± 0.8 vs rocuronium 8.2 ± 0.9 (P = 0.7); sub-scores laryngoscopy 2.75 ± 0.45 vs 2.75 ± 0.46, vocal cords 2.61 ± 0.52 vs 2.67 ± 0.56, response to intubation 2.97 ± 0.20 vs 2.86 ± 0.36 (P = 0.001); excellent/good/poor shown only in Figure 4 (no significant difference)",,sheet
+marsch2011,other_measures/number_of_attempts,"More than one attempt (failed first attempt): succinylcholine 32/200 vs rocuronium 36/201 (P = 0.4 in results; abstract gives P = 1.0); all 401: first attempt 333, second 57, third 9, fourth 2 (not by arm)",correct,"More than one attempt (failed first attempt): succinylcholine 32/200 vs rocuronium 36/201 (P = 0.4 in results; abstract gives P = 1.0); all 401: first attempt 333, second 57, third 9, fourth 2 (not by arm)",,sheet
+marsch2011,other_measures/time_to_intubation,"Duration of intubation sequence (induction-agent injection to first end-tidal CO2), mean ± SD: succinylcholine 81 ± 38 sec vs rocuronium 95 ± 48 sec (P = 0.002); not intubated within 90 sec: 50/200 vs 67/201 (P = 0.048)",correct,"Duration of intubation sequence (induction-agent injection to first end-tidal CO2), mean ± SD: succinylcholine 81 ± 38 sec vs rocuronium 95 ± 48 sec (P = 0.002); not intubated within 90 sec: 50/200 vs 67/201 (P = 0.048)",,sheet
+marsch2011,outcomes/anaphylaxis/status,not_reported,correct,not_reported,,sheet
+marsch2011,outcomes/any_hypoxaemia/definition,"Oxygen desaturation: a decrease in oxygen saturation of ≥5%, assessed by continuous pulse oximetry (primary outcome)",correct,"Oxygen desaturation: a decrease in oxygen saturation of ≥5%, assessed by continuous pulse oximetry (primary outcome)",,sheet
+marsch2011,outcomes/any_hypoxaemia/definition_type,relative,correct,relative,,sheet
+marsch2011,outcomes/any_hypoxaemia/itt/rocuronium_0.6/events,66,correct,66,,sheet
+marsch2011,outcomes/any_hypoxaemia/itt/rocuronium_0.6/total,195,correct,195,,sheet
+marsch2011,outcomes/any_hypoxaemia/itt/succinylcholine_1/events,73,correct,73,,sheet
+marsch2011,outcomes/any_hypoxaemia/itt/succinylcholine_1/total,196,correct,196,,sheet
+marsch2011,outcomes/any_hypoxaemia/status,reported,correct,reported,,sheet
+marsch2011,outcomes/any_hypoxaemia/time_window,At any time between the start of the induction sequence and two minutes after completion of the intubation,correct,At any time between the start of the induction sequence and two minutes after completion of the intubation,,sheet
+marsch2011,outcomes/aspiration/definition,"Blood, gastric content or foreign body visible below the vocal cords during laryngoscopy",correct,"Blood, gastric content or foreign body visible below the vocal cords during laryngoscopy",,sheet
+marsch2011,outcomes/aspiration/itt/rocuronium_0.6/events,3,correct,3,,sheet
+marsch2011,outcomes/aspiration/itt/rocuronium_0.6/total,201,correct,201,,sheet
+marsch2011,outcomes/aspiration/itt/succinylcholine_1/events,4,correct,4,,sheet
+marsch2011,outcomes/aspiration/itt/succinylcholine_1/total,200,correct,200,,sheet
+marsch2011,outcomes/aspiration/status,reported,correct,reported,,sheet
+marsch2011,outcomes/aspiration/time_window,During laryngoscopy,correct,During laryngoscopy,,sheet
+marsch2011,outcomes/awareness/status,not_reported,correct,not_reported,,sheet
+marsch2011,outcomes/bradycardia_arrhythmia/definition,"Ventricular fibrillation, reported as a cardiac-arrest rhythm in Table 4; bradycardia and other arrhythmias not reported (pulseless electrical activity and asystole, the other arrest rhythms, are not arrhythmias counted here)",correct,"Ventricular fibrillation, reported as a cardiac-arrest rhythm in Table 4; bradycardia and other arrhythmias not reported (pulseless electrical activity and asystole, the other arrest rhythms, are not arrhythmias counted here)",Why is PEA and asystole not considered an arrhythmia?,sheet
+marsch2011,outcomes/bradycardia_arrhythmia/itt/rocuronium_0.6/events,1,correct,1,,sheet
+marsch2011,outcomes/bradycardia_arrhythmia/itt/rocuronium_0.6/total,201,correct,201,,sheet
+marsch2011,outcomes/bradycardia_arrhythmia/itt/succinylcholine_1/events,2,correct,2,,sheet
+marsch2011,outcomes/bradycardia_arrhythmia/itt/succinylcholine_1/total,200,correct,200,,sheet
+marsch2011,outcomes/bradycardia_arrhythmia/status,reported,correct,reported,,sheet
+marsch2011,outcomes/bradycardia_arrhythmia/time_window,"From the start of the induction sequence to five minutes after completion of the intubation (the window the methods give for haemodynamic consequences of intubation, which the results report in Table 4)",correct,"From the start of the induction sequence to five minutes after completion of the intubation (the window the methods give for haemodynamic consequences of intubation, which the results report in Table 4)",,sheet
+marsch2011,outcomes/cardiac_arrest/definition,"Cardiac arrest as a complication of the emergent intubation (Table 4), by rhythm: ventricular fibrillation, pulseless electrical activity or asystole; no further definition given",correct,"Cardiac arrest as a complication of the emergent intubation (Table 4), by rhythm: ventricular fibrillation, pulseless electrical activity or asystole; no further definition given",,sheet
+marsch2011,outcomes/cardiac_arrest/itt/rocuronium_0.6/events,4,correct,4,,sheet
+marsch2011,outcomes/cardiac_arrest/itt/rocuronium_0.6/total,201,correct,201,,sheet
+marsch2011,outcomes/cardiac_arrest/itt/succinylcholine_1/events,6,correct,6,,sheet
+marsch2011,outcomes/cardiac_arrest/itt/succinylcholine_1/total,200,correct,200,,sheet
+marsch2011,outcomes/cardiac_arrest/status,reported,correct,reported,,sheet
+marsch2011,outcomes/cardiac_arrest/time_window,"From the start of the induction sequence to five minutes after completion of the intubation (the window the methods give for haemodynamic consequences of intubation, which the results report in Table 4)",correct,"From the start of the induction sequence to five minutes after completion of the intubation (the window the methods give for haemodynamic consequences of intubation, which the results report in Table 4)",,sheet
+marsch2011,outcomes/failed_intubation_rescue/status,not_reported,wrong,reported,,sheet
+marsch2011,outcomes/first_attempt_success/definition,"Intubation accomplished at the first attempt; a failed first intubation attempt is reported as more than one intubation attempt required (D1; the registration's definition, which also counts an attempt not completed within 90 sec, does not match D1's counts)",correct,"Intubation accomplished at the first attempt; a failed first intubation attempt is reported as more than one intubation attempt required (D1; the registration's definition, which also counts an attempt not completed within 90 sec, does not match D1's counts)",,sheet
+marsch2011,outcomes/first_attempt_success/itt/rocuronium_0.6/events,165,correct,165,,sheet
+marsch2011,outcomes/first_attempt_success/itt/rocuronium_0.6/total,201,correct,201,,sheet
+marsch2011,outcomes/first_attempt_success/itt/succinylcholine_1/events,168,correct,168,,sheet
+marsch2011,outcomes/first_attempt_success/itt/succinylcholine_1/total,200,correct,200,,sheet
+marsch2011,outcomes/first_attempt_success/status,reported,correct,reported,,sheet
+marsch2011,outcomes/first_attempt_success/time_window,,correct,,,sheet
+marsch2011,outcomes/hyperkalaemia/status,not_reported,correct,not_reported,,sheet
+marsch2011,outcomes/hypotension/definition,Need of a vasopressor after intubation: an intravenous bolus of a vasopressor or an increase in the infusion rate of a running catecholamine infusion (no blood-pressure threshold),correct,Need of a vasopressor after intubation: an intravenous bolus of a vasopressor or an increase in the infusion rate of a running catecholamine infusion (no blood-pressure threshold),,sheet
+marsch2011,outcomes/hypotension/itt/rocuronium_0.6/events,90,correct,90,,sheet
+marsch2011,outcomes/hypotension/itt/rocuronium_0.6/total,201,correct,201,,sheet
+marsch2011,outcomes/hypotension/itt/succinylcholine_1/events,84,correct,84,,sheet
+marsch2011,outcomes/hypotension/itt/succinylcholine_1/total,200,correct,200,,sheet
+marsch2011,outcomes/hypotension/status,reported,correct,reported,,sheet
+marsch2011,outcomes/hypotension/time_window,From the start of the induction sequence to five minutes after completion of the intubation (haemodynamic consequences of intubation),correct,From the start of the induction sequence to five minutes after completion of the intubation (haemodynamic consequences of intubation),,sheet
+marsch2011,outcomes/malignant_hyperthermia/status,not_reported,correct,not_reported,,sheet
+marsch2011,outcomes/mortality/definition,28-day mortality,correct,28-day mortality,,sheet
+marsch2011,outcomes/mortality/itt/rocuronium_0.6/events,82,correct,82,,sheet
+marsch2011,outcomes/mortality/itt/rocuronium_0.6/total,201,correct,201,,sheet
+marsch2011,outcomes/mortality/itt/succinylcholine_1/events,73,correct,73,,sheet
+marsch2011,outcomes/mortality/itt/succinylcholine_1/total,200,correct,200,,sheet
+marsch2011,outcomes/mortality/status,reported,correct,reported,,sheet
+marsch2011,outcomes/mortality/time_window,28 days,correct,28 days,,sheet
+marsch2011,outcomes/severe_hypoxaemia/definition,Severe oxygen desaturation: a decrease in oxygen saturation of ≥5% leading to a saturation value of ≤80% (SpO2 threshold 80%),correct,Severe oxygen desaturation: a decrease in oxygen saturation of ≥5% leading to a saturation value of ≤80% (SpO2 threshold 80%),,sheet
+marsch2011,outcomes/severe_hypoxaemia/itt/rocuronium_0.6/events,20,correct,20,,sheet
+marsch2011,outcomes/severe_hypoxaemia/itt/rocuronium_0.6/total,195,correct,195,,sheet
+marsch2011,outcomes/severe_hypoxaemia/itt/succinylcholine_1/events,20,correct,20,,sheet
+marsch2011,outcomes/severe_hypoxaemia/itt/succinylcholine_1/total,196,correct,196,,sheet
+marsch2011,outcomes/severe_hypoxaemia/status,reported,correct,reported,,sheet
+marsch2011,outcomes/severe_hypoxaemia/time_window,At any time between the start of the induction sequence and two minutes after completion of the intubation (as for the primary desaturation outcome),correct,At any time between the start of the induction sequence and two minutes after completion of the intubation (as for the primary desaturation outcome),,sheet
+marsch2011,study/countries,Switzerland,correct,Switzerland,,sheet
+marsch2011,study/design,individual,correct,individual,,sheet
+marsch2011,study/exclusion_criteria,"Contraindications to succinylcholine (hyperkalaemia, neuromuscular disease, muscle denervation, tetraplegia, long-term immobilisation, extensive muscle trauma, burns, family history of malignant hyperthermia); allergy to rocuronium; pregnancy; known or anticipated difficult intubation warranting awake fibreoptic intubation; no qualified study physician available to intubate",correct,"Contraindications to succinylcholine (hyperkalaemia, neuromuscular disease, muscle denervation, tetraplegia, long-term immobilisation, extensive muscle trauma, burns, family history of malignant hyperthermia); allergy to rocuronium; pregnancy; known or anticipated difficult intubation warranting awake fibreoptic intubation; no qualified study physician available to intubate",,sheet
+marsch2011,study/inclusion_criteria,"Adults (age ≥ 18 years) in the medical and surgical ICUs requiring emergent endotracheal intubation with RSI, as decided by the staff physician in charge; each patient included only once",correct,"Adults (age ≥ 18 years) in the medical and surgical ICUs requiring emergent endotracheal intubation with RSI, as decided by the staff physician in charge; each patient included only once",,sheet
+marsch2011,study/recruitment_end,2010-06,correct,2010-06,,sheet
+marsch2011,study/recruitment_start,2006-08,correct,2006-08,,sheet
+marsch2011,study/registration_ids,NCT00355368,correct,NCT00355368,,sheet
+marsch2011,study/setting,icu,correct,icu,,sheet
+marsch2011,study/sites,1,correct,1,,sheet
+sluga2005,airway/laryngoscope,Macintosh size 3 blade,correct,Macintosh size 3 blade,,sheet
+sluga2005,airway/operator_experience,"experienced staff anesthesiologists (three operators, none with a personal preference for either drug)",correct,"experienced staff anesthesiologists (three operators, none with a personal preference for either drug)",,sheet
+sluga2005,airway/operator_profession,"staff anesthesiologist (one of three), assisted by a registered anesthetic nurse and a scrub nurse",correct,"staff anesthesiologist (one of three), assisted by a registered anesthetic nurse and a scrub nurse",,sheet
+sluga2005,airway/opioid,"fentanyl 2 µg/kg at induction, both arms",correct,"fentanyl 2 µg/kg at induction, both arms",,sheet
+sluga2005,airway/other_cointerventions,"cricoid pressure; no premedication; laryngoscopy started at cessation of fasciculations or of motor response to ulnar single-twitch stimulation, or at 50 s, whichever earlier",correct,"cricoid pressure; no premedication; laryngoscopy started at cessation of fasciculations or of motor response to ulnar single-twitch stimulation, or at 50 s, whichever earlier",,sheet
+sluga2005,airway/preoxygenation,oxygen for 3 min before induction (method not stated),correct,oxygen for 3 min before induction (method not stated),,sheet
+sluga2005,arms/rocuronium_0.6/age_mean,49,correct,49,,sheet
+sluga2005,arms/rocuronium_0.6/age_sd,21,correct,21,,sheet
+sluga2005,arms/rocuronium_0.6/agent,rocuronium,correct,rocuronium,,sheet
+sluga2005,arms/rocuronium_0.6/dose,0.6 mg/kg,correct,0.6 mg/kg,,sheet
+sluga2005,arms/rocuronium_0.6/dose_mg_per_kg,0.6,correct,0.6,,sheet
+sluga2005,arms/rocuronium_0.6/indication,"rapid sequence induction for emergent surgery under general anesthesia, mainly trauma and laparotomies (reported for the whole cohort, not by arm)",correct,"rapid sequence induction for emergent surgery under general anesthesia, mainly trauma and laparotomies (reported for the whole cohort, not by arm)",,sheet
+sluga2005,arms/rocuronium_0.6/induction_agent,propofol 1.5 mg/kg (with fentanyl 2 µg/kg),correct,propofol 1.5 mg/kg (with fentanyl 2 µg/kg),,sheet
+sluga2005,arms/rocuronium_0.6/male_n,36,correct,36,,sheet
+sluga2005,arms/rocuronium_0.6/n_analysed_itt,90,correct,90,,sheet
+sluga2005,arms/rocuronium_0.6/n_randomised,90,correct,90,,sheet
+sluga2005,arms/rocuronium_0.6/severity,ASA physical status I/II/III/IV: 14/48/28/0,correct,ASA physical status I/II/III/IV: 14/48/28/0,,sheet
+sluga2005,arms/succinylcholine_1/age_mean,43,correct,43,,sheet
+sluga2005,arms/succinylcholine_1/age_sd,18,correct,18,,sheet
+sluga2005,arms/succinylcholine_1/agent,succinylcholine,correct,succinylcholine,,sheet
+sluga2005,arms/succinylcholine_1/dose,1.0 mg/kg,correct,1.0 mg/kg,,sheet
+sluga2005,arms/succinylcholine_1/dose_mg_per_kg,1,correct,1,,sheet
+sluga2005,arms/succinylcholine_1/indication,"rapid sequence induction for emergent surgery under general anesthesia, mainly trauma and laparotomies (reported for the whole cohort, not by arm)",correct,"rapid sequence induction for emergent surgery under general anesthesia, mainly trauma and laparotomies (reported for the whole cohort, not by arm)",,sheet
+sluga2005,arms/succinylcholine_1/induction_agent,propofol 1.5 mg/kg (with fentanyl 2 µg/kg),correct,propofol 1.5 mg/kg (with fentanyl 2 µg/kg),,sheet
+sluga2005,arms/succinylcholine_1/male_n,39,correct,39,,sheet
+sluga2005,arms/succinylcholine_1/n_analysed_itt,90,correct,90,,sheet
+sluga2005,arms/succinylcholine_1/n_randomised,90,correct,90,,sheet
+sluga2005,arms/succinylcholine_1/severity,ASA physical status I/II/III/IV: 14/50/24/2,correct,ASA physical status I/II/III/IV: 14/50/24/2,,sheet
+sluga2005,other_measures/intubating_conditions,"9-point score (3-9), succinylcholine vs rocuronium: 8.6 ± 1.1 vs 8.0 ± 1.5 (P < 0.001); poor conditions 7 vs 12 (P = 0.33); excellent conditions more frequent with succinylcholine (Fig. 3)",correct,"9-point score (3-9), succinylcholine vs rocuronium: 8.6 ± 1.1 vs 8.0 ± 1.5 (P < 0.001); poor conditions 7 vs 12 (P = 0.33); excellent conditions more frequent with succinylcholine (Fig. 3)",,sheet
+sluga2005,other_measures/number_of_attempts,first-attempt intubation 86/90 succinylcholine vs 85/90 rocuronium (P = 1.0); the remaining 9 (4 vs 5) intubated at the second attempt,correct,first-attempt intubation 86/90 succinylcholine vs 85/90 rocuronium (P = 1.0); the remaining 9 (4 vs 5) intubated at the second attempt,,sheet
+sluga2005,other_measures/time_to_intubation,median time from start of propofol to first end-tidal CO2 after intubation: succinylcholine 95 s vs rocuronium 130 s (P < 0.0001),correct,median time from start of propofol to first end-tidal CO2 after intubation: succinylcholine 95 s vs rocuronium 130 s (P < 0.0001),,sheet
+sluga2005,outcomes/anaphylaxis/status,not_reported,correct,not_reported,,sheet
+sluga2005,outcomes/any_hypoxaemia/definition,SpO2 ≤90% or a fall in SpO2 of ≥5%,wrong,Saturation ≤90% or a decrease in saturation of ≥5% (measurement method not stated),,sheet
+sluga2005,outcomes/any_hypoxaemia/definition_type,other,correct,other,,sheet
+sluga2005,outcomes/any_hypoxaemia/itt/rocuronium_0.6/events,9,correct,9,,sheet
+sluga2005,outcomes/any_hypoxaemia/itt/rocuronium_0.6/total,90,correct,90,,sheet
+sluga2005,outcomes/any_hypoxaemia/itt/succinylcholine_1/events,5,correct,5,,sheet
+sluga2005,outcomes/any_hypoxaemia/itt/succinylcholine_1/total,90,correct,90,,sheet
+sluga2005,outcomes/any_hypoxaemia/status,reported,correct,reported,,sheet
+sluga2005,outcomes/any_hypoxaemia/time_window,from the start of the induction sequence to 3 min after completion of intubation,correct,from the start of the induction sequence to 3 min after completion of intubation,,sheet
+sluga2005,outcomes/aspiration/status,not_reported,correct,not_reported,the paper does not list this as an outcome,sheet
+sluga2005,outcomes/awareness/status,not_reported,correct,not_reported,the paper does not list this as an outcome,sheet
+sluga2005,outcomes/bradycardia_arrhythmia/status,not_reported,correct,not_reported,the paper does not list this as an outcome,sheet
+sluga2005,outcomes/cardiac_arrest/status,not_reported,correct,not_reported,the paper does not list this as an outcome,sheet
+sluga2005,outcomes/failed_intubation_rescue/itt/rocuronium_0.6/events,0,correct,0,,sheet
+sluga2005,outcomes/failed_intubation_rescue/itt/rocuronium_0.6/total,90,correct,90,,sheet
+sluga2005,outcomes/failed_intubation_rescue/itt/succinylcholine_1/events,0,correct,0,,sheet
+sluga2005,outcomes/failed_intubation_rescue/itt/succinylcholine_1/total,90,correct,90,,sheet
+sluga2005,outcomes/failed_intubation_rescue/status,reported,correct,reported,,sheet
+sluga2005,outcomes/failed_intubation_rescue/time_window,up to the second intubation attempt,correct,up to the second intubation attempt,,sheet
+sluga2005,outcomes/first_attempt_success/definition,tracheal intubation at the first attempt (not further defined),correct,tracheal intubation at the first attempt (not further defined),,sheet
+sluga2005,outcomes/first_attempt_success/itt/rocuronium_0.6/events,85,correct,85,,sheet
+sluga2005,outcomes/first_attempt_success/itt/rocuronium_0.6/total,90,correct,90,,sheet
+sluga2005,outcomes/first_attempt_success/itt/succinylcholine_1/events,86,correct,86,,sheet
+sluga2005,outcomes/first_attempt_success/itt/succinylcholine_1/total,90,correct,90,,sheet
+sluga2005,outcomes/first_attempt_success/status,reported,correct,reported,,sheet
+sluga2005,outcomes/first_attempt_success/time_window,the first intubation attempt,correct,the first intubation attempt,,sheet
+sluga2005,outcomes/hyperkalaemia/status,not_reported,correct,not_reported,,sheet
+sluga2005,outcomes/hypotension/status,not_reported,correct,not_reported,,sheet
+sluga2005,outcomes/malignant_hyperthermia/status,not_reported,correct,not_reported,,sheet
+sluga2005,outcomes/mortality/status,not_reported,correct,not_reported,,sheet
+sluga2005,outcomes/severe_hypoxaemia/status,not_reported,correct,not_reported,,sheet
+sluga2005,study/countries,Switzerland,correct,Switzerland,,sheet
+sluga2005,study/design,individual,correct,individual,,sheet
+sluga2005,study/exclusion_criteria,hyperkalemia; neurologic disorders; burns; family history of malignant hyperthermia; cesarean delivery; complications during birth before delivery; known or anticipated difficult intubation warranting awake fiberoptic intubation; contraindication to propofol (e.g. shock); allergy to rocuronium,correct,hyperkalemia; neurologic disorders; burns; family history of malignant hyperthermia; cesarean delivery; complications during birth before delivery; known or anticipated difficult intubation warranting awake fiberoptic intubation; contraindication to propofol (e.g. shock); allergy to rocuronium,,sheet
+sluga2005,study/inclusion_criteria,adults (age ≥18 yr) undergoing emergent surgery under general anesthesia,correct,adults (age ≥18 yr) undergoing emergent surgery under general anesthesia,,sheet
+sluga2005,study/setting,emergency_surgery,correct,emergency_surgery,,sheet
+sluga2005,study/sites,1,correct,1,,sheet
+fuller2022,airway/opioid,"Fentanyl after intubation (post-intubation phase, whole cohort): 331/388 (85.3%); cumulative dose median 400 mcg (IQR 200-750), 5.0 mcg/kg (IQR 2.0-9.1). No opioid reported among the RSI drugs.",correct,"Fentanyl after intubation (post-intubation phase, whole cohort): 331/388 (85.3%); cumulative dose median 400 mcg (IQR 200-750), 5.0 mcg/kg (IQR 2.0-9.1). No opioid reported among the RSI drugs.",,sheet
+fuller2022,airway/other_cointerventions,"Post-intubation ED sedation (whole cohort, Table 2): propofol 304/388 (78.4%), midazolam 96 (24.7%), ketamine 41 (10.6%), dexmedetomidine 37 (9.5%), lorazepam 20 (5.2%); deep sedation (RASS -3 to -5 or SAS 1-3) 194 (50.0%). Patients were enrolled in the ED-SED Pilot Trial, a before-and-after trial implementing ED-based targeted sedation after intubation.",correct,"Post-intubation ED sedation (whole cohort, Table 2): propofol 304/388 (78.4%), midazolam 96 (24.7%), ketamine 41 (10.6%), dexmedetomidine 37 (9.5%), lorazepam 20 (5.2%); deep sedation (RASS -3 to -5 or SAS 1-3) 194 (50.0%). Patients were enrolled in the ED-SED Pilot Trial, a before-and-after trial implementing ED-based targeted sedation after intubation.",,sheet
+fuller2022,groups/rocuronium/dose,"At RSI (217 patients): median 100 mg (IQR 100-100), 1.17 mg/kg (IQR 1.00-1.39). Additional post-RSI bolus (16 patients; Table 2, page 20): median 100 mg (IQR 53-100), 0.87 mg/kg (IQR 0.63-1.08).",correct,"At RSI (217 patients): median 100 mg (IQR 100-100), 1.17 mg/kg (IQR 1.00-1.39). Additional post-RSI bolus (16 patients; Table 2, page 20): median 100 mg (IQR 53-100), 0.87 mg/kg (IQR 0.63-1.08).",,sheet
+fuller2022,groups/rocuronium/n,230,wrong,217,,sheet
+fuller2022,groups/succinylcholine/dose,"At RSI (155 patients): median 100 mg (IQR 100-120), 1.32 mg/kg (IQR 1.12-1.51).",correct,"At RSI (155 patients): median 100 mg (IQR 100-120), 1.32 mg/kg (IQR 1.12-1.51).",,sheet
+fuller2022,groups/succinylcholine/n,155,correct,155,,sheet
+fuller2022,outcomes/anaphylaxis/status,not_reported,correct,not_reported,,sheet
+fuller2022,outcomes/awareness/adjusted/ci_high,37.58,correct,37.58,,sheet
+fuller2022,outcomes/awareness/adjusted/ci_low,1.39,correct,1.39,,sheet
+fuller2022,outcomes/awareness/adjusted/covariates,illness severity (SOFA score); depth of ED sedation (deep versus light); age (exposure: ED rocuronium during intubation or post-intubation period),correct,illness severity (SOFA score); depth of ED sedation (deep versus light); age (exposure: ED rocuronium during intubation or post-intubation period),,sheet
+fuller2022,outcomes/awareness/adjusted/direction,roc_vs_sux,correct,roc_vs_sux,"FGZ 2026-10-25: the aOR 7.22 is for exposure to rocuronium in the ED vs none (D1 p7), a comparator that is mostly but not only succinylcholine; kept as roc vs sux and flagged",sheet
+fuller2022,outcomes/awareness/adjusted/estimate,7.22,correct,7.22,,sheet
+fuller2022,outcomes/awareness/adjusted/measure,OR,correct,OR,,sheet
+fuller2022,outcomes/awareness/adjusted/method,multivariable logistic regression with Firth's bias-reducing penalized likelihood,correct,multivariable logistic regression with Firth's bias-reducing penalized likelihood,,sheet
+fuller2022,outcomes/awareness/counts/rocuronium/events,10,correct,10,,sheet
+fuller2022,outcomes/awareness/counts/rocuronium/total,217,correct,217,,sheet
+fuller2022,outcomes/awareness/counts/succinylcholine/events,3,correct,3,,sheet
+fuller2022,outcomes/awareness/counts/succinylcholine/total,155,correct,155,,sheet
+fuller2022,outcomes/awareness/definition,"possible or definite awareness with paralysis: reported memory of wakeful paralysis after losing consciousness or before unconsciousness (paralysis during intubation), assessed with the modified Brice questionnaire and ICU Memory Tool, adjudicated by agreement of at least 2 of 3 independent reviewers",correct,"possible or definite awareness with paralysis: reported memory of wakeful paralysis after losing consciousness or before unconsciousness (paralysis during intubation), assessed with the modified Brice questionnaire and ICU Memory Tool, adjudicated by agreement of at least 2 of 3 independent reviewers",,sheet
+fuller2022,outcomes/awareness/status,reported,correct,reported,,sheet
+fuller2022,outcomes/awareness/time_window,"assessed after extubation, before hospital discharge or by telephone follow-up after discharge",correct,"assessed after extubation, before hospital discharge or by telephone follow-up after discharge",,sheet
+fuller2022,outcomes/awareness/unadjusted/ci_high,67.15,correct,67.15,,sheet
+fuller2022,outcomes/awareness/unadjusted/ci_low,1.11,correct,1.11,,sheet
+fuller2022,outcomes/awareness/unadjusted/direction,roc_vs_sux,correct,roc_vs_sux,"FGZ 2026-10-25: the OR 8.64 compares rocuronium with no rocuronium in the ED (12/230 vs 1/158, D1 p7), a comparator that is mostly but not only succinylcholine; kept as roc vs sux and flagged",sheet
+fuller2022,outcomes/awareness/unadjusted/estimate,8.64,correct,8.64,,sheet
+fuller2022,outcomes/awareness/unadjusted/measure,OR,correct,OR,,sheet
+fuller2022,outcomes/bradycardia_arrhythmia/status,not_reported,correct,not_reported,,sheet
+fuller2022,outcomes/cardiac_arrest/status,not_reported,correct,not_reported,,sheet
+fuller2022,outcomes/hyperkalaemia/status,not_reported,correct,not_reported,,sheet
+fuller2022,outcomes/malignant_hyperthermia/status,not_reported,correct,not_reported,,sheet
+fuller2022,study/comparator_composition,"Analysed contrast is any ED rocuronium exposure, at RSI or as a post-intubation bolus (n=230), vs no ED rocuronium (n=158); not a head-to-head rocuronium vs succinylcholine comparison. At RSI, 217 received rocuronium and 155 succinylcholine (Table 2); 16 received a post-RSI rocuronium bolus, and some succinylcholine-RSI patients later received rocuronium (D2 eTable 2); 16 patients with missing neuromuscular-blocker data were included.",correct,"Analysed contrast is any ED rocuronium exposure, at RSI or as a post-intubation bolus (n=230), vs no ED rocuronium (n=158); not a head-to-head rocuronium vs succinylcholine comparison. At RSI, 217 received rocuronium and 155 succinylcholine (Table 2); 16 received a post-RSI rocuronium bolus, and some succinylcholine-RSI patients later received rocuronium (D2 eTable 2); 16 patients with missing neuromuscular-blocker data were included.",,sheet
+fuller2022,study/countries,"United States (country not named; sites not named; author and institution addresses in MO, IA and NJ)",wrong,"United States (country not named; sites not named; author and institution addresses in MO, IA, NJ, WA and MN)",,sheet
+fuller2022,study/data_source,"ED-SED Pilot Trial (ClinicalTrials.gov NCT04410783), a multicentre prospective before-and-after pilot trial of ED-based targeted sedation; data abstracted from the electronic medical record into REDCap.",correct,"ED-SED Pilot Trial (ClinicalTrials.gov NCT04410783), a multicentre prospective before-and-after pilot trial of ED-based targeted sedation; data abstracted from the electronic medical record into REDCap.",,sheet
+fuller2022,study/design,secondary_analysis_of_trial,correct,secondary_analysis_of_trial,,sheet
+fuller2022,study/exclusion_criteria,"Acute neurologic injury (acute ischemic stroke, intracranial hemorrhage, traumatic brain injury, sudden cardiac arrest, status epilepticus, fulminant hepatic failure, drug overdose); death or transition to comfort measures within 24 hours; transfer from the ED directly to the OR; transfer to another hospital; chronic/home mechanical ventilation.",correct,"Acute neurologic injury (acute ischemic stroke, intracranial hemorrhage, traumatic brain injury, sudden cardiac arrest, status epilepticus, fulminant hepatic failure, drug overdose); death or transition to comfort measures within 24 hours; transfer from the ED directly to the OR; transfer to another hospital; chronic/home mechanical ventilation.",,sheet
+fuller2022,study/inclusion_criteria,"Consecutive mechanically ventilated ED patients aged >=18 years, ventilated in the ED via an endotracheal tube, who received a neuromuscular blocker (during RSI or the post-intubation phase); 16 patients with missing data on neuromuscular-blocker receipt (mostly intubated at transferring EDs) were also included.",correct,"Consecutive mechanically ventilated ED patients aged >=18 years, ventilated in the ED via an endotracheal tube, who received a neuromuscular blocker (during RSI or the post-intubation phase); 16 patients with missing data on neuromuscular-blocker receipt (mostly intubated at transferring EDs) were also included.",,sheet
+fuller2022,study/recruitment_end,2021-08,correct,2021-08,,sheet
+fuller2022,study/recruitment_start,2020-09,correct,2020-09,,sheet
+fuller2022,study/setting,emergency_department,correct,emergency_department,,sheet
+fuller2022,study/sites,3,correct,3,,sheet
+laurin2000,airway/operator_experience,EM residents (three-year residency programme) or attending physicians; individual experience not reported,correct,EM residents (three-year residency programme) or attending physicians; individual experience not reported,,sheet
+laurin2000,airway/operator_profession,Emergency medicine physicians (EM residents or attendings) for nearly all ED intubations,correct,Emergency medicine physicians (EM residents or attendings) for nearly all ED intubations,,sheet
+laurin2000,airway/opioid,Fentanyl as the sedative agent in 1 of 521 RSI patients (group not reported); no other opioid reported,correct,Fentanyl as the sedative agent in 1 of 521 RSI patients (group not reported); no other opioid reported,,sheet
+laurin2000,airway/other_cointerventions,"Cricoid pressure in all patients; in-line cervical stabilisation in patients at risk of cervical spine injury; vecuronium for continued paralysis after intubation; continuous cardiac rhythm, blood pressure and pulse oximetry monitoring",correct,"Cricoid pressure in all patients; in-line cervical stabilisation in patients at risk of cervical spine injury; vecuronium for continued paralysis after intubation; continuous cardiac rhythm, blood pressure and pulse oximetry monitoring",,sheet
+laurin2000,airway/preoxygenation,"Whenever possible, nonrebreather face mask, or assisted bag-valve-mask ventilation if spontaneous respiratory effort was inadequate or hypoxia was present",correct,"Whenever possible, nonrebreather face mask, or assisted bag-valve-mask ventilation if spontaneous respiratory effort was inadequate or hypoxia was present",,sheet
+laurin2000,groups/rocuronium/dose,Average 1.0 mg/kg (protocol dose 1.0 mg/kg),correct,Average 1.0 mg/kg (protocol dose 1.0 mg/kg),,sheet
+laurin2000,groups/rocuronium/n,138,correct,138,,sheet
+laurin2000,groups/succinylcholine/dose,Average 1.7 mg/kg,correct,Average 1.7 mg/kg,,sheet
+laurin2000,groups/succinylcholine/n,382,correct,382,,sheet
+laurin2000,outcomes/anaphylaxis/status,not_reported,correct,not_reported,,sheet
+laurin2000,outcomes/awareness/status,not_reported,correct,not_reported,,sheet
+laurin2000,outcomes/bradycardia_arrhythmia/counts/rocuronium/events,2,correct,2,,sheet
+laurin2000,outcomes/bradycardia_arrhythmia/counts/rocuronium/total,138,correct,138,,sheet
+laurin2000,outcomes/bradycardia_arrhythmia/counts/succinylcholine/events,2,correct,2,,sheet
+laurin2000,outcomes/bradycardia_arrhythmia/counts/succinylcholine/total,382,correct,382,,sheet
+laurin2000,outcomes/bradycardia_arrhythmia/definition,Not formally defined; complications during intubation recorded on the data form: sinus bradycardia or widening of the QRS complex,correct,Not formally defined; complications during intubation recorded on the data form: sinus bradycardia or widening of the QRS complex,,sheet
+laurin2000,outcomes/bradycardia_arrhythmia/status,reported,correct,reported,,sheet
+laurin2000,outcomes/bradycardia_arrhythmia/time_window,During intubation,correct,During intubation,,sheet
+laurin2000,outcomes/cardiac_arrest/status,not_reported,correct,not_reported,,sheet
+laurin2000,outcomes/hyperkalaemia/counts/rocuronium/events,,correct,,,sheet
+laurin2000,outcomes/hyperkalaemia/counts/rocuronium/total,,correct,,,sheet
+laurin2000,outcomes/hyperkalaemia/counts/succinylcholine/events,,correct,,,sheet
+laurin2000,outcomes/hyperkalaemia/counts/succinylcholine/total,,correct,,,sheet
+laurin2000,outcomes/hyperkalaemia/definition,Serum potassium higher than 5.0 meq/L,correct,Serum potassium higher than 5.0 meq/L,,sheet
+laurin2000,outcomes/hyperkalaemia/status,measured_not_reported,correct,measured_not_reported,"FGZ 2026-10-25: D1 p4 reports 4 patients with non-haemolysed K > 5.0 in blood drawn after succinylcholine (no denominator, no post-rocuronium figure); the DeepSeek reader note that potassium was not re-measured after the agents is wrong",sheet
+laurin2000,outcomes/hyperkalaemia/time_window,At the time of intubation (sample drawn before or after the NMBA); only pre-intubation levels analysed,correct,At the time of intubation (sample drawn before or after the NMBA); only pre-intubation levels analysed,,sheet
+laurin2000,outcomes/malignant_hyperthermia/status,not_reported,correct,not_reported,,sheet
+laurin2000,study/comparator_composition,"ED patients intubated by RSI in 1998, grouped by the NMBA chosen by the physician (not mandated): succinylcholine (382), the first choice for most intubations; rocuronium (138), given for agreed indications (known or suspected hyperkalaemia, no available history, chronic neuromuscular disease, raised intracranial pressure, crush injury, nonacute burns, globe injury, avoiding a second succinylcholine dose) or other reasons in 4",wrong,"ED patients intubated by RSI in 1998, grouped by the NMBA chosen by the physician (not mandated): succinylcholine (382), the first choice for most intubations; rocuronium (138), given for agreed indications (known or suspected hyperkalaemia, no available history, chronic neuromuscular disease, raised intracranial pressure, crush injury, nonacute burns, globe injury, avoiding a second succinylcholine dose) in 129, other reasons in 4 and no documented indication in 5",,sheet
+laurin2000,study/countries,United States,correct,United States,,sheet
+laurin2000,study/data_source,"Prospective single-centre ED cohort: structured data collection form completed by the intubator immediately after each intubation, cross-referenced to professional billing records",correct,"Prospective single-centre ED cohort: structured data collection form completed by the intubator immediately after each intubation, cross-referenced to professional billing records",,sheet
+laurin2000,study/design,prospective_cohort,correct,prospective_cohort,,sheet
+laurin2000,study/inclusion_criteria,Every patient intubated in the ED from 1 January to 31 December 1998 (no age limit); the comparison covers those who underwent RSI with succinylcholine or rocuronium,correct,Every patient intubated in the ED from 1 January to 31 December 1998 (no age limit); the comparison covers those who underwent RSI with succinylcholine or rocuronium,,sheet
+laurin2000,study/recruitment_end,1998-12,correct,1998-12,,sheet
+laurin2000,study/recruitment_start,1998-01,correct,1998-01,,sheet
+laurin2000,study/setting,emergency_department,correct,emergency_department,,sheet
+laurin2000,study/site_names,"University of California, Davis, Medical Center, Sacramento, CA",correct,"University of California, Davis, Medical Center, Sacramento, CA",,sheet
+laurin2000,study/sites,1,correct,1,,sheet
+simmer2026,airway/other_cointerventions,"IV calcium before RSI: rocuronium 90/310 (29%), succinylcholine 5/124 (4%); 95/434 (21.9%) overall",correct,"IV calcium before RSI: rocuronium 90/310 (29%), succinylcholine 5/124 (4%); 95/434 (21.9%) overall",,sheet
+simmer2026,groups/rocuronium/age_iqr_high,75,correct,75,,sheet
+simmer2026,groups/rocuronium/age_iqr_low,52,correct,52,,sheet
+simmer2026,groups/rocuronium/age_mean,62,correct,62,,sheet
+simmer2026,groups/rocuronium/age_median,63,correct,63,,sheet
+simmer2026,groups/rocuronium/age_sd,16.6,correct,16.6,,sheet
+simmer2026,groups/rocuronium/haemodynamics,"blood pressure and heart rate not reported; continuous vasopressors before RSI (proxy for hypotension): none 275 (88.7%), 1 agent 29 (9.4%), 2 agents 6 (1.9%)",correct,"blood pressure and heart rate not reported; continuous vasopressors before RSI (proxy for hypotension): none 275 (88.7%), 1 agent 29 (9.4%), 2 agents 6 (1.9%)",,sheet
+simmer2026,groups/rocuronium/indication,"reason for intubation not reported; all hyperkalaemic (initial K >5.5 mmol/L); trauma activation 11 (3.5%), sepsis diagnosis 87 (28.1%)",correct,"reason for intubation not reported; all hyperkalaemic (initial K >5.5 mmol/L); trauma activation 11 (3.5%), sepsis diagnosis 87 (28.1%)",,sheet
+simmer2026,groups/rocuronium/induction_agent,"etomidate 266 (85.8%), ketamine 36 (11.6%), propofol 5 (1.6%), lorazepam 2 (0.6%), midazolam 1 (0.3%), none 0",correct,"etomidate 266 (85.8%), ketamine 36 (11.6%), propofol 5 (1.6%), lorazepam 2 (0.6%), midazolam 1 (0.3%), none 0",,sheet
+simmer2026,groups/rocuronium/male_n,160,correct,160,,sheet
+simmer2026,groups/rocuronium/n,310,correct,310,,sheet
+simmer2026,groups/rocuronium/severity,"initial serum potassium mean 6.4 (SD 0.7) mmol/L, median 6.2 [IQR 5.8, 6.8]",correct,"initial serum potassium mean 6.4 (SD 0.7) mmol/L, median 6.2 [IQR 5.8, 6.8]",,sheet
+simmer2026,groups/rocuronium/vasopressor_n,35,correct,35,,sheet
+simmer2026,groups/succinylcholine/age_iqr_high,75,correct,75,,sheet
+simmer2026,groups/succinylcholine/age_iqr_low,54.8,correct,54.8,,sheet
+simmer2026,groups/succinylcholine/age_mean,63.7,correct,63.7,,sheet
+simmer2026,groups/succinylcholine/age_median,65.5,correct,65.5,,sheet
+simmer2026,groups/succinylcholine/age_sd,16.5,correct,16.5,,sheet
+simmer2026,groups/succinylcholine/haemodynamics,"blood pressure and heart rate not reported; continuous vasopressors before RSI (proxy for hypotension): none 121 (97.6%), 1 agent 3 (2.4%), 2 agents 0",correct,"blood pressure and heart rate not reported; continuous vasopressors before RSI (proxy for hypotension): none 121 (97.6%), 1 agent 3 (2.4%), 2 agents 0",,sheet
+simmer2026,groups/succinylcholine/indication,"reason for intubation not reported; all hyperkalaemic (initial K >5.5 mmol/L); trauma activation 10 (8.1%), sepsis diagnosis 27 (21.8%)",correct,"reason for intubation not reported; all hyperkalaemic (initial K >5.5 mmol/L); trauma activation 10 (8.1%), sepsis diagnosis 27 (21.8%)",,sheet
+simmer2026,groups/succinylcholine/induction_agent,"etomidate 113 (91.1%), ketamine 5 (4.0%), propofol 2 (1.6%), lorazepam 0, midazolam 0, none 4 (3.2%)",correct,"etomidate 113 (91.1%), ketamine 5 (4.0%), propofol 2 (1.6%), lorazepam 0, midazolam 0, none 4 (3.2%)",,sheet
+simmer2026,groups/succinylcholine/male_n,60,correct,60,,sheet
+simmer2026,groups/succinylcholine/n,124,correct,124,,sheet
+simmer2026,groups/succinylcholine/severity,"initial serum potassium mean 6.2 (SD 0.6) mmol/L, median 6 [IQR 5.7, 6.5]",correct,"initial serum potassium mean 6.2 (SD 0.6) mmol/L, median 6 [IQR 5.7, 6.5]",,sheet
+simmer2026,groups/succinylcholine/vasopressor_n,3,correct,3,,sheet
+simmer2026,outcomes/anaphylaxis/status,not_reported,correct,not_reported,,sheet
+simmer2026,outcomes/awareness/status,not_reported,correct,not_reported,,sheet
+simmer2026,outcomes/bradycardia_arrhythmia/status,not_reported,wrong,reported,,sheet
+simmer2026,outcomes/cardiac_arrest/counts/rocuronium/events,6,correct,6,,sheet
+simmer2026,outcomes/cardiac_arrest/counts/rocuronium/total,310,correct,310,,sheet
+simmer2026,outcomes/cardiac_arrest/counts/succinylcholine/events,1,correct,1,,sheet
+simmer2026,outcomes/cardiac_arrest/counts/succinylcholine/total,124,correct,124,,sheet
+simmer2026,outcomes/cardiac_arrest/definition,"Cardiac arrest within 1 h of paralytic administration, identified from an encounter ICD-10 code for cardiac arrest confirmed by manual chart review of the arrest's circumstances and timing relative to intubation (patients intubated during cardiac arrest excluded)",correct,"Cardiac arrest within 1 h of paralytic administration, identified from an encounter ICD-10 code for cardiac arrest confirmed by manual chart review of the arrest's circumstances and timing relative to intubation (patients intubated during cardiac arrest excluded)",,sheet
+simmer2026,outcomes/cardiac_arrest/status,reported,correct,reported,,sheet
+simmer2026,outcomes/cardiac_arrest/time_window,within 1 h of paralytic administration,correct,within 1 h of paralytic administration,,sheet
+simmer2026,outcomes/hyperkalaemia/status,not_reported,correct,not_reported,,sheet
+simmer2026,outcomes/malignant_hyperthermia/status,not_reported,correct,not_reported,,sheet
+simmer2026,study/comparator_composition,"ED encounters of adults with initial K >5.5 mmol/L who underwent RSI, grouped by the paralytic given: rocuronium (310 encounters) vs succinylcholine (124 encounters)",correct,"ED encounters of adults with initial K >5.5 mmol/L who underwent RSI, grouped by the paralytic given: rocuronium (310 encounters) vs succinylcholine (124 encounters)",,sheet
+simmer2026,study/countries,United States,correct,United States,,sheet
+simmer2026,study/data_source,"electronic medical records of one health system (ICD-10 codes, medication administration record, automated dispensing cabinet logs, ED physician and nursing notes) with standardized manual chart review",correct,"electronic medical records of one health system (ICD-10 codes, medication administration record, automated dispensing cabinet logs, ED physician and nursing notes) with standardized manual chart review",,sheet
+simmer2026,study/design,retrospective_cohort,correct,retrospective_cohort,,sheet
+simmer2026,study/exclusion_criteria,no paralytic agent received; unclear which paralytic was received; intubated during cardiac arrest,correct,no paralytic agent received; unclear which paralytic was received; intubated during cardiac arrest,,sheet
+simmer2026,study/inclusion_criteria,ED patients aged 18 years or older with initial serum potassium >5.5 mmol/L who required RSI with rocuronium or succinylcholine (October 2015 to July 2024),correct,ED patients aged 18 years or older with initial serum potassium >5.5 mmol/L who required RSI with rocuronium or succinylcholine (October 2015 to July 2024),,sheet
+simmer2026,study/recruitment_end,2024-07,correct,2024-07,,sheet
+simmer2026,study/recruitment_start,2015-10,correct,2015-10,,sheet
+simmer2026,study/setting,emergency_department,correct,emergency_department,,sheet
+simmer2026,study/site_names,"hospitals of Christiana Care Health System (Newark, Delaware); individual hospitals not named",correct,"hospitals of Christiana Care Health System (Newark, Delaware); individual hospitals not named",,sheet
+wang2024,airway/laryngoscope,"Direct laryngoscopy: rocuronium 31/448, succinylcholine 17/183; video laryngoscopy: 381/448 vs 155/183; other or unknown: 36/448 vs 11/183",correct,"Direct laryngoscopy: rocuronium 31/448, succinylcholine 17/183; video laryngoscopy: 381/448 vs 155/183; other or unknown: 36/448 vs 11/183",,sheet
+wang2024,airway/operator_experience,"Mostly residents: attending 14/445 vs 9/182, resident 423/445 vs 160/182 (rocuronium vs succinylcholine); residents PGY1 81/423 vs 22/160, PGY2 133/423 vs 47/160, PGY3 169/423 vs 66/160, PGY4 37/423 vs 25/160, unknown 3/423 vs 0/160; fellow 3/445 vs 3/182 (PGY and fellow rows on p.5)",correct,"Mostly residents: attending 14/445 vs 9/182, resident 423/445 vs 160/182 (rocuronium vs succinylcholine); residents PGY1 81/423 vs 22/160, PGY2 133/423 vs 47/160, PGY3 169/423 vs 66/160, PGY4 37/423 vs 25/160, unknown 3/423 vs 0/160; fellow 3/445 vs 3/182 (PGY and fellow rows on p.5)",,sheet
+wang2024,airway/operator_profession,"Specialty: emergency medicine 436/447 vs 171/183, anaesthesia 8/447 vs 12/183, other 3/447 vs 0/183 (rocuronium vs succinylcholine); physicians (attending, resident, fellow) and physician assistants (5/445 vs 10/182, p.5)",correct,"Specialty: emergency medicine 436/447 vs 171/183, anaesthesia 8/447 vs 12/183, other 3/447 vs 0/183 (rocuronium vs succinylcholine); physicians (attending, resident, fellow) and physician assistants (5/445 vs 10/182, p.5)",,sheet
+wang2024,airway/other_cointerventions,Continuous sedation started after the paralytic (reported as a secondary endpoint): median time 0.17 h (IQR 0.08-0.37) with rocuronium vs 0.15 h (0.10-0.32) with succinylcholine,correct,Continuous sedation started after the paralytic (reported as a secondary endpoint): median time 0.17 h (IQR 0.08-0.37) with rocuronium vs 0.15 h (0.10-0.32) with succinylcholine,,sheet
+wang2024,groups/rocuronium/age_mean,59.6,correct,59.6,,sheet
+wang2024,groups/rocuronium/age_sd,18.8,correct,18.8,,sheet
+wang2024,groups/rocuronium/dose,Median 100 mg (IQR 80-100); median weight-based dose 1.22 mg/kg (IQR 1.04-1.45),correct,Median 100 mg (IQR 80-100); median weight-based dose 1.22 mg/kg (IQR 1.04-1.45),,sheet
+wang2024,groups/rocuronium/indication,"Intubation indication: hypoxia 71/448, hypercarbia 35/448, inability to protect airway 279/448, procedural 63/448; category medical 382/448, trauma 66/448",correct,"Intubation indication: hypoxia 71/448, hypercarbia 35/448, inability to protect airway 279/448, procedural 63/448; category medical 382/448, trauma 66/448",,sheet
+wang2024,groups/rocuronium/induction_agent,"Etomidate 384/448 (median 20 mg; 0.24 mg/kg), ketamine 33/448 (median 100 mg; 1.6 mg/kg), midazolam 4/448, propofol 20/448 (median 75 mg), lorazepam 1/448, none 6/448",correct,"Etomidate 384/448 (median 20 mg; 0.24 mg/kg), ketamine 33/448 (median 100 mg; 1.6 mg/kg), midazolam 4/448, propofol 20/448 (median 75 mg), lorazepam 1/448, none 6/448",,sheet
+wang2024,groups/rocuronium/male_n,260,correct,260,,sheet
+wang2024,groups/rocuronium/n,448,correct,448,,sheet
+wang2024,groups/rocuronium/vasopressor_n,46,correct,46,,sheet
+wang2024,groups/succinylcholine/age_mean,58.4,correct,58.4,,sheet
+wang2024,groups/succinylcholine/age_sd,17.9,correct,17.9,,sheet
+wang2024,groups/succinylcholine/dose,Median 100 mg (IQR 100-120); median weight-based dose 1.43 mg/kg (IQR 1.25-1.67),correct,Median 100 mg (IQR 100-120); median weight-based dose 1.43 mg/kg (IQR 1.25-1.67),,sheet
+wang2024,groups/succinylcholine/indication,"Intubation indication: hypoxia 26/183, hypercarbia 6/183, inability to protect airway 121/183, procedural 30/183; category medical 151/183, trauma 32/183",correct,"Intubation indication: hypoxia 26/183, hypercarbia 6/183, inability to protect airway 121/183, procedural 30/183; category medical 151/183, trauma 32/183",,sheet
+wang2024,groups/succinylcholine/induction_agent,"Etomidate 164/183 (median 20 mg; 0.24 mg/kg), ketamine 6/183 (median 100 mg; 1.74 mg/kg), midazolam 0/183, propofol 9/183 (median 110 mg), lorazepam 0/183, none 4/183",correct,"Etomidate 164/183 (median 20 mg; 0.24 mg/kg), ketamine 6/183 (median 100 mg; 1.74 mg/kg), midazolam 0/183, propofol 9/183 (median 110 mg), lorazepam 0/183, none 4/183",,sheet
+wang2024,groups/succinylcholine/male_n,108,correct,108,,sheet
+wang2024,groups/succinylcholine/n,183,correct,183,,sheet
+wang2024,groups/succinylcholine/vasopressor_n,13,correct,13,,sheet
+wang2024,outcomes/anaphylaxis/status,not_reported,correct,not_reported,,sheet
+wang2024,outcomes/awareness/status,not_reported,correct,not_reported,,sheet
+wang2024,outcomes/bradycardia_arrhythmia/status,not_reported,correct,not_reported,,sheet
+wang2024,outcomes/cardiac_arrest/counts/rocuronium/events,15,correct,15,,sheet
+wang2024,outcomes/cardiac_arrest/counts/rocuronium/total,448,correct,448,,sheet
+wang2024,outcomes/cardiac_arrest/counts/succinylcholine/events,7,correct,7,,sheet
+wang2024,outcomes/cardiac_arrest/counts/succinylcholine/total,183,correct,183,,sheet
+wang2024,outcomes/cardiac_arrest/definition,"Cardiac arrest, recorded as a complication (safety endpoint); no further definition",correct,"Cardiac arrest, recorded as a complication (safety endpoint); no further definition",,sheet
+wang2024,outcomes/cardiac_arrest/status,reported,correct,reported,,sheet
+wang2024,outcomes/hyperkalaemia/counts/rocuronium/events,,correct,,,sheet
+wang2024,outcomes/hyperkalaemia/counts/rocuronium/total,,correct,,,sheet
+wang2024,outcomes/hyperkalaemia/counts/succinylcholine/events,,correct,,,sheet
+wang2024,outcomes/hyperkalaemia/counts/succinylcholine/total,,correct,,,sheet
+wang2024,outcomes/hyperkalaemia/definition,Hyperkalemia requiring intervention,correct,Hyperkalemia requiring intervention,,sheet
+wang2024,outcomes/hyperkalaemia/status,measured_not_reported,correct,measured_not_reported,,sheet
+wang2024,outcomes/hyperkalaemia/time_window,,correct,,,sheet
+wang2024,outcomes/malignant_hyperthermia/counts/rocuronium/events,0,correct,0,,sheet
+wang2024,outcomes/malignant_hyperthermia/counts/rocuronium/total,448,correct,448,,sheet
+wang2024,outcomes/malignant_hyperthermia/counts/succinylcholine/events,0,correct,0,,sheet
+wang2024,outcomes/malignant_hyperthermia/counts/succinylcholine/total,183,correct,183,,sheet
+wang2024,outcomes/malignant_hyperthermia/definition,Development of malignant hyperthermia; no further definition,correct,Development of malignant hyperthermia; no further definition,,sheet
+wang2024,outcomes/malignant_hyperthermia/status,reported,correct,reported,,sheet
+wang2024,study/comparator_composition,"Rocuronium: ED patients given rocuronium for RSI; succinylcholine: ED patients given succinylcholine for RSI; patients given more than one paralytic (both agents, or added vecuronium) excluded",correct,"Rocuronium: ED patients given rocuronium for RSI; succinylcholine: ED patients given succinylcholine for RSI; patients given more than one paralytic (both agents, or added vecuronium) excluded",,sheet
+wang2024,study/countries,USA,correct,USA,,sheet
+wang2024,study/data_source,Electronic medical records of the Brigham and Women's Hospital ED; single-centre retrospective chart review (January 2016 to August 2020),correct,Electronic medical records of the Brigham and Women's Hospital ED; single-centre retrospective chart review (January 2016 to August 2020),,sheet
+wang2024,study/design,retrospective_cohort,correct,retrospective_cohort,,sheet
+wang2024,study/exclusion_criteria,"Under 18 years, pregnant, multiple paralytics for intubation, awake flexible-scope intubation, or no intubation note in the chart (the flow diagram also lists intubation outside the ED, duplicates, no paralytic given, not intubated and delayed sequence intubation)",correct,"Under 18 years, pregnant, multiple paralytics for intubation, awake flexible-scope intubation, or no intubation note in the chart (the flow diagram also lists intubation outside the ED, duplicates, no paralytic given, not intubated and delayed sequence intubation)",,sheet
+wang2024,study/inclusion_criteria,"Patients who received succinylcholine or rocuronium for RSI in the ED, January 2016 to August 2020",correct,"Patients who received succinylcholine or rocuronium for RSI in the ED, January 2016 to August 2020",,sheet
+wang2024,study/recruitment_end,2020-08,correct,2020-08,,sheet
+wang2024,study/recruitment_start,2016-01,correct,2016-01,,sheet
+wang2024,study/setting,emergency_department,correct,emergency_department,,sheet
+wang2024,study/site_names,"Brigham and Women's Hospital (BWH) emergency department, Boston, Massachusetts, USA",correct,"Brigham and Women's Hospital (BWH) emergency department, Boston, Massachusetts, USA",,sheet
+wang2024,study/sites,1,correct,1,,sheet
+larsen2005,outcomes/failed_intubation_rescue/itt/rocuronium_0.6/events,,missed,0,"Both readers left itt empty; SF gave the value in the per_protocol row (all patients intubated by laryngoscopy, none needed a rescue airway, p3 and p5); moved to itt, FGZ 2026-10-14",added
+larsen2005,outcomes/failed_intubation_rescue/itt/rocuronium_0.6/total,,missed,102,"Both readers left itt empty; SF gave the value in the per_protocol row (all patients intubated by laryngoscopy, none needed a rescue airway, p3 and p5); moved to itt, FGZ 2026-10-14",added
+larsen2005,outcomes/failed_intubation_rescue/itt/succinylcholine_1/events,,missed,0,"Both readers left itt empty; SF gave the value in the per_protocol row (all patients intubated by laryngoscopy, none needed a rescue airway, p3 and p5); moved to itt, FGZ 2026-10-14",added
+larsen2005,outcomes/failed_intubation_rescue/itt/succinylcholine_1/total,,missed,107,"Both readers left itt empty; SF gave the value in the per_protocol row (all patients intubated by laryngoscopy, none needed a rescue airway, p3 and p5); moved to itt, FGZ 2026-10-14",added
+marsch2011,outcomes/failed_intubation_rescue/definition,,missed,"Failed tracheal intubation needing a rescue airway; none occurred: all 401 intubations were accomplished by the fourth attempt, no rescue airway mentioned","Marsch 2011: all 401 analysed patients intubated by the fourth attempt, no rescue airway reported (D1 p3); FGZ 2026-10-25",added
+marsch2011,outcomes/failed_intubation_rescue/time_window,,missed,"Intubation episode, up to the fourth attempt","Marsch 2011: all 401 analysed patients intubated by the fourth attempt, no rescue airway reported (D1 p3); FGZ 2026-10-25",added
+marsch2011,outcomes/failed_intubation_rescue/itt/rocuronium_0.6/events,,missed,0,"Marsch 2011: all 401 analysed patients intubated by the fourth attempt, no rescue airway reported (D1 p3); FGZ 2026-10-25",added
+marsch2011,outcomes/failed_intubation_rescue/itt/rocuronium_0.6/total,,missed,201,"Marsch 2011: all 401 analysed patients intubated by the fourth attempt, no rescue airway reported (D1 p3); FGZ 2026-10-25",added
+marsch2011,outcomes/failed_intubation_rescue/itt/succinylcholine_1/events,,missed,0,"Marsch 2011: all 401 analysed patients intubated by the fourth attempt, no rescue airway reported (D1 p3); FGZ 2026-10-25",added
+marsch2011,outcomes/failed_intubation_rescue/itt/succinylcholine_1/total,,missed,200,"Marsch 2011: all 401 analysed patients intubated by the fourth attempt, no rescue airway reported (D1 p3); FGZ 2026-10-25",added
+simmer2026,outcomes/bradycardia_arrhythmia/definition,,missed,Required pacing after RSI (rhythm and time window not stated),Simmer 2026 Table 1 'Required pacing after RSI' (D1 p4); FGZ 2026-10-25,added
+simmer2026,outcomes/bradycardia_arrhythmia/counts/rocuronium/events,,missed,2,Simmer 2026 Table 1 'Required pacing after RSI' (D1 p4); FGZ 2026-10-25,added
+simmer2026,outcomes/bradycardia_arrhythmia/counts/rocuronium/total,,missed,310,Simmer 2026 Table 1 'Required pacing after RSI' (D1 p4); FGZ 2026-10-25,added
+simmer2026,outcomes/bradycardia_arrhythmia/counts/succinylcholine/events,,missed,0,Simmer 2026 Table 1 'Required pacing after RSI' (D1 p4); FGZ 2026-10-25,added
+simmer2026,outcomes/bradycardia_arrhythmia/counts/succinylcholine/total,,missed,124,Simmer 2026 Table 1 'Required pacing after RSI' (D1 p4); FGZ 2026-10-25,added
+april2018,airway/laryngoscope,"Direct (table row 'Laryngoscope') or video laryngoscope; video laryngoscope in 65.8% of succinylcholine and 58.9% of rocuronium encounters, direct laryngoscope in 33.6% and 41.1% (device not reported in <1%)",correct,"Direct (table row 'Laryngoscope') or video laryngoscope; video laryngoscope in 65.8% of succinylcholine and 58.9% of rocuronium encounters, direct laryngoscope in 33.6% and 41.1% (device not reported in <1%)",,sheet
+april2018,airway/operator_experience,Succinylcholine vs rocuronium encounters: emergency medicine PGY1 9.8% vs 10.8%; PGY2 27.2% vs 34.3%; PGY3–4 48.6% vs 47.7%; emergency medicine fellow 5.2% vs 1.3%; emergency medicine attending physician 3.4% vs 2.6%; other (nonemergency medicine) 5.8% vs 3.3%,correct,Succinylcholine vs rocuronium encounters: emergency medicine PGY1 9.8% vs 10.8%; PGY2 27.2% vs 34.3%; PGY3–4 48.6% vs 47.7%; emergency medicine fellow 5.2% vs 1.3%; emergency medicine attending physician 3.4% vs 2.6%; other (nonemergency medicine) 5.8% vs 3.3%,,sheet
+april2018,airway/operator_profession,"Emergency medicine residents (PGY1–4), fellows and attending physicians; other (nonemergency medicine) operators in 5.8% of succinylcholine and 3.3% of rocuronium encounters",correct,"Emergency medicine residents (PGY1–4), fellows and attending physicians; other (nonemergency medicine) operators in 5.8% of succinylcholine and 3.3% of rocuronium encounters",,sheet
+april2018,groups/rocuronium/age_mean,54.3,correct,54.3,,sheet
+april2018,groups/rocuronium/age_sd,19.7,correct,19.7,,sheet
+april2018,groups/rocuronium/dose,Mean 1.2 mg/kg; median 1.1 mg/kg.,correct,Mean 1.2 mg/kg; median 1.1 mg/kg.,,sheet
+april2018,groups/rocuronium/indication,"medical 78.7%, traumatic 21.3%",correct,"medical 78.7%, traumatic 21.3%",,sheet
+april2018,groups/rocuronium/induction_agent,"Etomidate 79.0%, ketamine 14.8%, propofol 2.5%, other 1.1% (sedation agent not reported in 2.6%)",correct,"Etomidate 79.0%, ketamine 14.8%, propofol 2.5%, other 1.1% (sedation agent not reported in 2.6%)",,sheet
+april2018,groups/rocuronium/male_n,1175,correct,1175,,sheet
+april2018,groups/rocuronium/n,1800,correct,1800,,sheet
+april2018,groups/rocuronium/severity,"No severity score reported; starting oxygen saturation mean 97.1% (SD 8.3), not reported in 7.4%",correct,"No severity score reported; starting oxygen saturation mean 97.1% (SD 8.3), not reported in 7.4%",,sheet
+april2018,groups/succinylcholine/age_mean,49.8,correct,49.8,,sheet
+april2018,groups/succinylcholine/age_sd,19.8,correct,19.8,,sheet
+april2018,groups/succinylcholine/dose,Mean 1.8 mg/kg; median 1.6 mg/kg.,correct,Mean 1.8 mg/kg; median 1.6 mg/kg.,,sheet
+april2018,groups/succinylcholine/indication,"medical 68.6%, traumatic 30.9%",correct,"medical 68.6%, traumatic 30.9%",,sheet
+april2018,groups/succinylcholine/induction_agent,"Etomidate 84.7%, ketamine 8.4%, propofol 2.7%, other 0.7% (sedation agent not reported in 3.4%)",correct,"Etomidate 84.7%, ketamine 8.4%, propofol 2.7%, other 0.7% (sedation agent not reported in 3.4%)",,sheet
+april2018,groups/succinylcholine/male_n,1556,correct,1556,,sheet
+april2018,groups/succinylcholine/n,2275,correct,2275,,sheet
+april2018,groups/succinylcholine/severity,"No severity score reported; starting oxygen saturation mean 97.1% (SD 9.2), not reported in 7.7%",correct,"No severity score reported; starting oxygen saturation mean 97.1% (SD 9.2), not reported in 7.7%",,sheet
+april2018,outcomes/anaphylaxis/status,not_reported,correct,not_reported,,sheet
+april2018,outcomes/awareness/status,not_reported,correct,not_reported,,sheet
+april2018,outcomes/bradycardia_arrhythmia/counts/rocuronium/events,18,correct,18,,sheet
+april2018,outcomes/bradycardia_arrhythmia/counts/rocuronium/total,1800,correct,1800,,sheet
+april2018,outcomes/bradycardia_arrhythmia/counts/succinylcholine/events,25,correct,25,,sheet
+april2018,outcomes/bradycardia_arrhythmia/counts/succinylcholine/total,2275,correct,2275,,sheet
+april2018,outcomes/bradycardia_arrhythmia/definition,"Dysrhythmias, diagnosed clinically by the intubating provider; not further defined (bradycardia not reported separately)",correct,"Dysrhythmias, diagnosed clinically by the intubating provider; not further defined (bradycardia not reported separately)",,sheet
+april2018,outcomes/bradycardia_arrhythmia/status,reported,correct,reported,,sheet
+april2018,outcomes/bradycardia_arrhythmia/time_window,Peri-intubation,correct,Peri-intubation,,sheet
+april2018,outcomes/cardiac_arrest/counts/rocuronium/events,16,correct,16,,sheet
+april2018,outcomes/cardiac_arrest/counts/rocuronium/total,1800,correct,1800,,sheet
+april2018,outcomes/cardiac_arrest/counts/succinylcholine/events,16,correct,16,,sheet
+april2018,outcomes/cardiac_arrest/counts/succinylcholine/total,2275,correct,2275,,sheet
+april2018,outcomes/cardiac_arrest/definition,"Loss of pulses during or immediately after intubation, diagnosed clinically by the intubating provider",correct,"Loss of pulses during or immediately after intubation, diagnosed clinically by the intubating provider",,sheet
+april2018,outcomes/cardiac_arrest/status,reported,correct,reported,,sheet
+april2018,outcomes/cardiac_arrest/time_window,During or immediately after intubation,correct,During or immediately after intubation,,sheet
+april2018,outcomes/hyperkalaemia/status,not_reported,correct,not_reported,,sheet
+april2018,outcomes/malignant_hyperthermia/counts/rocuronium/events,0,correct,0,The source is wrong even though the number value is correct..,sheet
+april2018,outcomes/malignant_hyperthermia/counts/rocuronium/total,1800,correct,1800,,sheet
+april2018,outcomes/malignant_hyperthermia/counts/succinylcholine/events,0,correct,0,The source is wrong even though the number value is correct..,sheet
+april2018,outcomes/malignant_hyperthermia/counts/succinylcholine/total,2275,correct,2275,,sheet
+april2018,outcomes/malignant_hyperthermia/definition,"Malignant hyperthermia, diagnosed clinically by the intubating provider; not further defined (Table 4 labels this row 'Malignant hypertension')",correct,"Malignant hyperthermia, diagnosed clinically by the intubating provider; not further defined (Table 4 labels this row 'Malignant hypertension')",,sheet
+april2018,outcomes/malignant_hyperthermia/status,reported,correct,reported,,sheet
+april2018,outcomes/malignant_hyperthermia/time_window,Peri-intubation,correct,Peri-intubation,,sheet
+april2018,study/comparator_composition,"Units are intubation encounters. Succinylcholine group: encounters (patients >14 years, 2016) given succinylcholine, any dose, before the first intubation attempt (n=2,275); rocuronium group: encounters given rocuronium, any dose, before the first attempt (n=1,800)",correct,"Units are intubation encounters. Succinylcholine group: encounters (patients >14 years, 2016) given succinylcholine, any dose, before the first intubation attempt (n=2,275); rocuronium group: encounters given rocuronium, any dose, before the first attempt (n=1,800)",,sheet
+april2018,study/countries,"Not named: an 'international network of academic hospitals' (coordinating center Brigham and Women's Hospital, Boston, MA, USA)",correct,"Not named: an 'international network of academic hospitals' (coordinating center Brigham and Women's Hospital, Boston, MA, USA)",,sheet
+april2018,study/data_source,National Emergency Airway Registry (NEAR): prospective multicenter registry of all ED intubations at 22 participating EDs (2016),correct,National Emergency Airway Registry (NEAR): prospective multicenter registry of all ED intubations at 22 participating EDs (2016),,sheet
+april2018,study/design,registry,correct,registry,,sheet
+april2018,study/exclusion_criteria,Missing data or data inconsistencies precluding determination of age (other missing data not an exclusion),correct,Missing data or data inconsistencies precluding determination of age (other missing data not an exclusion),,sheet
+april2018,study/inclusion_criteria,Patients older than 14 years whose data were entered into NEAR from 1 January to 31 December 2016 and who received succinylcholine or rocuronium before the first intubation attempt,correct,Patients older than 14 years whose data were entered into NEAR from 1 January to 31 December 2016 and who received succinylcholine or rocuronium before the first intubation attempt,,sheet
+april2018,study/recruitment_end,2016-12,correct,2016-12,,sheet
+april2018,study/recruitment_start,2016-01,correct,2016-01,,sheet
+april2018,study/setting,emergency_department,correct,emergency_department,,sheet
+april2018,study/sites,22,correct,22,,sheet
+bakhsh2026,airway/laryngoscope,"Direct laryngoscopy (Macintosh or Miller blades) or video laryngoscopy with a hyperangulated blade; video laryngoscopy in 183/201 (91.0%) succinylcholine and 126/141 (89.3%) rocuronium intubations (Table 1, p.4)",correct,"Direct laryngoscopy (Macintosh or Miller blades) or video laryngoscopy with a hyperangulated blade; video laryngoscopy in 183/201 (91.0%) succinylcholine and 126/141 (89.3%) rocuronium intubations (Table 1, p.4)",,sheet
+bakhsh2026,airway/operator_experience,"Experienced operator (at least 50 intubations, defined p.3): 58 (28.8%) of succinylcholine and 42 (29.7%) of rocuronium intubations",correct,"Experienced operator (at least 50 intubations, defined p.3): 58 (28.8%) of succinylcholine and 42 (29.7%) of rocuronium intubations",,sheet
+bakhsh2026,airway/operator_profession,Board-certified emergency physicians and emergency medicine residents; most intubations performed by residents under direct supervision,correct,Board-certified emergency physicians and emergency medicine residents; most intubations performed by residents under direct supervision,,sheet
+bakhsh2026,airway/other_cointerventions,Bag-valve-mask ventilation only if apnoeic or SpO2 <90% after the paralytic; two large-bore IV lines before induction; pre-induction optimisation targeting SBP >100 mmHg and SpO2 >98% when feasible; intubation attempted about 60 s after the paralytic; endotracheal tubes preloaded with a stylet; placement confirmed by capnometry or capnography,correct,Bag-valve-mask ventilation only if apnoeic or SpO2 <90% after the paralytic; two large-bore IV lines before induction; pre-induction optimisation targeting SBP >100 mmHg and SpO2 >98% when feasible; intubation attempted about 60 s after the paralytic; endotracheal tubes preloaded with a stylet; placement confirmed by capnometry or capnography,,sheet
+bakhsh2026,airway/preoxygenation,"Non-rebreather mask at 15 L/min or non-invasive ventilation (NIV preferred for hypoxaemic or hypercapnic respiratory failure); non-rebreather 139 (69.2%) succinylcholine vs 94 (66.7%) rocuronium; NIV 62 (30.8%) vs 47 (33.3%) (Table 1, p.4)",correct,"Non-rebreather mask at 15 L/min or non-invasive ventilation (NIV preferred for hypoxaemic or hypercapnic respiratory failure); non-rebreather 139 (69.2%) succinylcholine vs 94 (66.7%) rocuronium; NIV 62 (30.8%) vs 47 (33.3%) (Table 1, p.4)",,sheet
+bakhsh2026,groups/rocuronium/age_iqr_high,81,correct,81,,sheet
+bakhsh2026,groups/rocuronium/age_iqr_low,54,correct,54,,sheet
+bakhsh2026,groups/rocuronium/age_median,66,correct,66,,sheet
+bakhsh2026,groups/rocuronium/dose,1.2 mg/kg; estimated weight-based dose median 1.2 mg/kg (IQR 1.1–1.3).,correct,1.2 mg/kg; estimated weight-based dose median 1.2 mg/kg (IQR 1.1–1.3).,,sheet
+bakhsh2026,groups/rocuronium/indication,Predominantly respiratory failure: hypoxic respiratory failure 63 (44.6%); hypercapnic respiratory failure 39 (27.6%).,correct,Predominantly respiratory failure: hypoxic respiratory failure 63 (44.6%); hypercapnic respiratory failure 39 (27.6%).,,sheet
+bakhsh2026,groups/rocuronium/induction_agent,"Etomidate (0.3 mg/kg), ketamine (1 mg/kg) or propofol (1 mg/kg), chosen by the attending physician; per-group numbers not reported (induction agent type described as balanced between groups)",correct,"Etomidate (0.3 mg/kg), ketamine (1 mg/kg) or propofol (1 mg/kg), chosen by the attending physician; per-group numbers not reported (induction agent type described as balanced between groups)",,sheet
+bakhsh2026,groups/rocuronium/male_n,82,correct,82,,sheet
+bakhsh2026,groups/rocuronium/n,141,correct,141,,sheet
+bakhsh2026,groups/rocuronium/severity,,correct,,,sheet
+bakhsh2026,groups/rocuronium/vasopressor_n,,correct,,Table 2 shows vasopressor use,sheet
+bakhsh2026,groups/succinylcholine/age_iqr_high,78,correct,78,,sheet
+bakhsh2026,groups/succinylcholine/age_iqr_low,55,correct,55,,sheet
+bakhsh2026,groups/succinylcholine/age_median,64,correct,64,,sheet
+bakhsh2026,groups/succinylcholine/dose,1.5 mg/kg; estimated weight-based dose median 1.5 mg/kg (IQR 1.4–1.6).,correct,1.5 mg/kg; estimated weight-based dose median 1.5 mg/kg (IQR 1.4–1.6).,,sheet
+bakhsh2026,groups/succinylcholine/indication,"Predominantly respiratory failure: hypoxic respiratory failure 82 (41.7% as reported; 82/201 is 40.8%), hypercapnic respiratory failure 60 (29.8%)",correct,"Predominantly respiratory failure: hypoxic respiratory failure 82 (41.7% as reported; 82/201 is 40.8%), hypercapnic respiratory failure 60 (29.8%)",,sheet
+bakhsh2026,groups/succinylcholine/induction_agent,"Etomidate (0.3 mg/kg), ketamine (1 mg/kg) or propofol (1 mg/kg), chosen by the attending physician; per-group numbers not reported (induction agent type described as balanced between groups)",correct,"Etomidate (0.3 mg/kg), ketamine (1 mg/kg) or propofol (1 mg/kg), chosen by the attending physician; per-group numbers not reported (induction agent type described as balanced between groups)",,sheet
+bakhsh2026,groups/succinylcholine/male_n,116,correct,116,,sheet
+bakhsh2026,groups/succinylcholine/n,201,correct,201,,sheet
+bakhsh2026,groups/succinylcholine/severity,,correct,,,sheet
+bakhsh2026,groups/succinylcholine/vasopressor_n,,correct,,Table 2 shows vasopressor use,sheet
+bakhsh2026,outcomes/anaphylaxis/status,not_reported,correct,not_reported,,sheet
+bakhsh2026,outcomes/awareness/status,not_reported,correct,not_reported,,sheet
+bakhsh2026,outcomes/bradycardia_arrhythmia/status,not_reported,correct,not_reported,,sheet
+bakhsh2026,outcomes/cardiac_arrest/counts/rocuronium/events,8,correct,8,,sheet
+bakhsh2026,outcomes/cardiac_arrest/counts/rocuronium/total,141,correct,141,,sheet
+bakhsh2026,outcomes/cardiac_arrest/counts/succinylcholine/events,10,correct,10,,sheet
+bakhsh2026,outcomes/cardiac_arrest/counts/succinylcholine/total,201,correct,201,,sheet
+bakhsh2026,outcomes/cardiac_arrest/definition,post-intubation cardiac arrest (not further defined),correct,post-intubation cardiac arrest (not further defined),,sheet
+bakhsh2026,outcomes/cardiac_arrest/status,reported,correct,reported,,sheet
+bakhsh2026,outcomes/cardiac_arrest/time_window,post-intubation (peri-intubation period); interval not specified,correct,post-intubation (peri-intubation period); interval not specified,,sheet
+bakhsh2026,outcomes/cardiac_arrest/unadjusted/ci_high,4.2,correct,4.2,,sheet
+bakhsh2026,outcomes/cardiac_arrest/unadjusted/ci_low,-5.6,correct,-5.6,,sheet
+bakhsh2026,outcomes/cardiac_arrest/unadjusted/direction,sux_vs_roc,correct,sux_vs_roc,,sheet
+bakhsh2026,outcomes/cardiac_arrest/unadjusted/estimate,-0.7,correct,-0.7,,sheet
+bakhsh2026,outcomes/cardiac_arrest/unadjusted/measure,RD,correct,RD,,sheet
+bakhsh2026,outcomes/hyperkalaemia/status,not_reported,correct,not_reported,,sheet
+bakhsh2026,outcomes/malignant_hyperthermia/status,not_reported,correct,not_reported,,sheet
+bakhsh2026,study/comparator_composition,"Consecutive adults undergoing RSI in the ED, grouped by the NMB agent received: succinylcholine 1.5 mg/kg (n=201; the department's standard) or rocuronium 1.2 mg/kg (n=141); choice clinician-directed, rocuronium used when succinylcholine was avoided for perceived contraindications or precautions (e.g. hyperkalaemia risk)",correct,"Consecutive adults undergoing RSI in the ED, grouped by the NMB agent received: succinylcholine 1.5 mg/kg (n=201; the department's standard) or rocuronium 1.2 mg/kg (n=141); choice clinician-directed, rocuronium used when succinylcholine was avoided for perceived contraindications or precautions (e.g. hyperkalaemia risk)",,sheet
+bakhsh2026,study/countries,Saudi Arabia,correct,Saudi Arabia,,sheet
+bakhsh2026,study/data_source,"Department's local airway quality-improvement database (King Abdulaziz University Hospital ED): standardised paper airway procedure forms completed within 10 min of each attempt, cross-checked against electronic health records",correct,"Department's local airway quality-improvement database (King Abdulaziz University Hospital ED): standardised paper airway procedure forms completed within 10 min of each attempt, cross-checked against electronic health records",,sheet
+bakhsh2026,study/design,retrospective_cohort,correct,retrospective_cohort,,sheet
+bakhsh2026,study/exclusion_criteria,"Age <18 years, pregnancy, intubation during cardiac arrest, awake intubation, incomplete documentation (precluding the primary outcome); of 496 intubations, 56 excluded for missing data, 59 for non-RSI technique without a paralytic and 39 paediatric (p.4)",correct,"Age <18 years, pregnancy, intubation during cardiac arrest, awake intubation, incomplete documentation (precluding the primary outcome); of 496 intubations, 56 excluded for missing data, 59 for non-RSI technique without a paralytic and 39 paediatric (p.4)",,sheet
+bakhsh2026,study/inclusion_criteria,Adults (≥18 years) undergoing RSI in the ED between January 2017 and December 2021 who received succinylcholine (1.5 mg/kg) or rocuronium (1.2 mg/kg) as the NMB agent; consecutive sample,correct,Adults (≥18 years) undergoing RSI in the ED between January 2017 and December 2021 who received succinylcholine (1.5 mg/kg) or rocuronium (1.2 mg/kg) as the NMB agent; consecutive sample,,sheet
+bakhsh2026,study/recruitment_end,2021-12,correct,2021-12,,sheet
+bakhsh2026,study/recruitment_start,2017-01,correct,2017-01,,sheet
+bakhsh2026,study/setting,emergency_department,correct,emergency_department,,sheet
+bakhsh2026,study/site_names,"King Abdulaziz University Hospital, Jeddah",correct,"King Abdulaziz University Hospital, Jeddah",,sheet
+bakhsh2026,study/sites,1,correct,1,,sheet
+billups2019,airway/operator_experience,Identical RSI training for every crew member; certified to intubate and give RSI and post-RSI medications under an approved protocol; annual RSI retraining; all intubations reviewed by peers and the medical director,correct,Identical RSI training for every crew member; certified to intubate and give RSI and post-RSI medications under an approved protocol; annual RSI retraining; all intubations reviewed by peers and the medical director,,sheet
+billups2019,airway/operator_profession,Registered nurse and paramedic (nurse-paramedic critical care transport team),correct,Registered nurse and paramedic (nurse-paramedic critical care transport team),,sheet
+billups2019,airway/opioid,"No opioid in the RSI regimen as defined (etomidate plus paralytic); opioids given after intubation as IV-push sedatives: first sedative fentanyl (32) or morphine (24) after succinylcholine, morphine (20) or fentanyl (13) after rocuronium",wrong,"No opioid in the RSI regimen as defined (etomidate plus paralytic); opioids given after intubation as IV-push sedatives: first sedative fentanyl (32) or morphine (24) after succinylcholine, morphine (20), fentanyl (13) or fentanyl with midazolam (1) after rocuronium",,sheet
+billups2019,airway/other_cointerventions,"Long-acting paralytic (rocuronium or vecuronium) after intubation for transport: succinylcholine 57 (89.1%), rocuronium 25 (65.8%); post-intubation sedation by IV push only (midazolam, lorazepam, fentanyl, morphine), no continuous infusions, no propofol",wrong,"Long-acting paralytic (rocuronium or vecuronium) after intubation for transport: succinylcholine 57 (89.1%), rocuronium 25 (65.8%); post-intubation sedation by IV push (midazolam, lorazepam, fentanyl, morphine); the agency protocol did not include starting continuous infusions; no propofol",,sheet
+billups2019,groups/rocuronium/age_iqr_high,69,correct,69,,sheet
+billups2019,groups/rocuronium/age_iqr_low,48,correct,48,,sheet
+billups2019,groups/rocuronium/age_median,54,correct,54,,sheet
+billups2019,groups/rocuronium/dose,"0.948 mg/kg, mean (SD 0.114); n = 38 with data",correct,"0.948 mg/kg, mean (SD 0.114); n = 38 with data",,sheet
+billups2019,groups/rocuronium/haemodynamics,"Immediately before etomidate: heart rate median 108.0/min (IQR 89.5-120.0), n = 35; systolic blood pressure median 120.5 mm Hg (IQR 101.0-157.0), n = 34",correct,"Immediately before etomidate: heart rate median 108.0/min (IQR 89.5-120.0), n = 35; systolic blood pressure median 120.5 mm Hg (IQR 101.0-157.0), n = 34",,sheet
+billups2019,groups/rocuronium/indication,Trauma 11 (28.9%); the rest medical illness (transport reason classified as trauma or medical by the crew),correct,Trauma 11 (28.9%); the rest medical illness (transport reason classified as trauma or medical by the crew),,sheet
+billups2019,groups/rocuronium/induction_agent,"Etomidate, median 0.29 mg/kg (IQR 0.26-0.30)",correct,"Etomidate, median 0.29 mg/kg (IQR 0.26-0.30)",,sheet
+billups2019,groups/rocuronium/male_n,21,correct,21,,sheet
+billups2019,groups/rocuronium/n,38,correct,38,,sheet
+billups2019,groups/rocuronium/severity,"Glasgow Coma Scale immediately before etomidate, median 10.5 (IQR 6.3-14.0), n = 34",correct,"Glasgow Coma Scale immediately before etomidate, median 10.5 (IQR 6.3-14.0), n = 34",,sheet
+billups2019,groups/succinylcholine/age_iqr_high,70.3,correct,70.3,,sheet
+billups2019,groups/succinylcholine/age_iqr_low,31,correct,31,,sheet
+billups2019,groups/succinylcholine/age_median,51.5,correct,51.5,,sheet
+billups2019,groups/succinylcholine/dose,"1.496 mg/kg, mean (SD 0.094); n = 63 with data",correct,"1.496 mg/kg, mean (SD 0.094); n = 63 with data",,sheet
+billups2019,groups/succinylcholine/haemodynamics,"Immediately before etomidate: heart rate median 109.5/min (IQR 88.0-120.0), n = 58; systolic blood pressure median 128.5 mm Hg (IQR 112.0-149.0), n = 54",correct,"Immediately before etomidate: heart rate median 109.5/min (IQR 88.0-120.0), n = 58; systolic blood pressure median 128.5 mm Hg (IQR 112.0-149.0), n = 54",,sheet
+billups2019,groups/succinylcholine/indication,Trauma 40 (62.5%); the rest medical illness (transport reason classified as trauma or medical by the crew),correct,Trauma 40 (62.5%); the rest medical illness (transport reason classified as trauma or medical by the crew),,sheet
+billups2019,groups/succinylcholine/induction_agent,"Etomidate, median 0.30 mg/kg (IQR 0.28-0.31)",correct,"Etomidate, median 0.30 mg/kg (IQR 0.28-0.31)",,sheet
+billups2019,groups/succinylcholine/male_n,39,correct,39,,sheet
+billups2019,groups/succinylcholine/n,64,correct,64,,sheet
+billups2019,groups/succinylcholine/severity,"Glasgow Coma Scale immediately before etomidate, median 9.0 (IQR 6.0-14.0), n = 51",correct,"Glasgow Coma Scale immediately before etomidate, median 9.0 (IQR 6.0-14.0), n = 51",,sheet
+billups2019,outcomes/anaphylaxis/status,not_reported,correct,not_reported,,sheet
+billups2019,outcomes/awareness/counts/rocuronium/events,33,correct,33,,sheet
+billups2019,outcomes/awareness/counts/rocuronium/total,38,correct,38,,sheet
+billups2019,outcomes/awareness/counts/succinylcholine/events,0,correct,0,,sheet
+billups2019,outcomes/awareness/counts/succinylcholine/total,64,correct,64,,sheet
+billups2019,outcomes/awareness/definition,"Inferred risk of wakeful paralysis: patients who may have been paralyzed without sedation, judged from the timing of the first post-etomidate sedative against each drug's average duration of effect (etomidate 4 min, succinylcholine 5 min, rocuronium 76 min); awareness or recall not assessed",correct,"Inferred risk of wakeful paralysis: patients who may have been paralyzed without sedation, judged from the timing of the first post-etomidate sedative against each drug's average duration of effect (etomidate 4 min, succinylcholine 5 min, rocuronium 76 min); awareness or recall not assessed",,sheet
+billups2019,outcomes/awareness/status,reported,correct,reported,,sheet
+billups2019,outcomes/awareness/time_window,"From etomidate administration to the first post-etomidate sedative, or to transition of care if no sedative was given",correct,"From etomidate administration to the first post-etomidate sedative, or to transition of care if no sedative was given",,sheet
+billups2019,outcomes/bradycardia_arrhythmia/status,not_reported,correct,not_reported,,sheet
+billups2019,outcomes/cardiac_arrest/counts/rocuronium/total,,correct,,,sheet
+billups2019,outcomes/cardiac_arrest/counts/succinylcholine/total,,correct,,,sheet
+billups2019,outcomes/cardiac_arrest/definition,"Cardiac arrest requiring advanced cardiac life support; the only definition given, as part of the study's 'significant event' (with profound hypotension, SBP < 60 mm Hg), used as an exclusion criterion",correct,"Cardiac arrest requiring advanced cardiac life support; the only definition given, as part of the study's 'significant event' (with profound hypotension, SBP < 60 mm Hg), used as an exclusion criterion",,sheet
+billups2019,outcomes/cardiac_arrest/status,measured_not_reported,correct,measured_not_reported,,sheet
+billups2019,outcomes/cardiac_arrest/time_window,After etomidate administration (end of window not stated),correct,After etomidate administration (end of window not stated),,sheet
+billups2019,outcomes/hyperkalaemia/status,not_reported,correct,not_reported,,sheet
+billups2019,outcomes/malignant_hyperthermia/status,not_reported,correct,not_reported,,sheet
+billups2019,study/comparator_composition,"Rocuronium: patients given etomidate and rocuronium for RSI by transport agency personnel (all 57 available records 2010-2016 reviewed, 38 included); succinylcholine: patients given etomidate and succinylcholine for RSI by transport personnel (records randomly selected until the target was reached: 109 of 407 reviewed, 64 included)",correct,"Rocuronium: patients given etomidate and rocuronium for RSI by transport agency personnel (all 57 available records 2010-2016 reviewed, 38 included); succinylcholine: patients given etomidate and succinylcholine for RSI by transport personnel (records randomly selected until the target was reached: 109 of 407 reviewed, 64 included)",,sheet
+billups2019,study/countries,United States (Ohio),correct,United States (Ohio),,sheet
+billups2019,study/data_source,MedFlight transport agency database (electronic transport records uploaded from handheld devices),correct,MedFlight transport agency database (electronic transport records uploaded from handheld devices),,sheet
+billups2019,study/design,retrospective_cohort,correct,retrospective_cohort,,sheet
+billups2019,study/exclusion_criteria,Age under 18 years; pregnant or incarcerated at transport; intubated before transport agency personnel arrived; defasciculating paralytic before RSI; no paralytic with RSI; no sedation after etomidate because of a significant event (cardiac arrest needing ACLS or SBP < 60 mm Hg); missing primary-outcome data,correct,Age under 18 years; pregnant or incarcerated at transport; intubated before transport agency personnel arrived; defasciculating paralytic before RSI; no paralytic with RSI; no sedation after etomidate because of a significant event (cardiac arrest needing ACLS or SBP < 60 mm Hg); missing primary-outcome data,,sheet
+billups2019,study/inclusion_criteria,Patients transported by the agency (January 2010 to December 2016) who were given etomidate with succinylcholine or etomidate with rocuronium by transport agency personnel and were subsequently intubated,correct,Patients transported by the agency (January 2010 to December 2016) who were given etomidate with succinylcholine or etomidate with rocuronium by transport agency personnel and were subsequently intubated,,sheet
+billups2019,study/recruitment_end,2016-12,correct,2016-12,,sheet
+billups2019,study/recruitment_start,2010-01,correct,2010-01,,sheet
+billups2019,study/setting,prehospital,correct,prehospital,,sheet
+billups2019,study/site_names,"MedFlight of Ohio (Columbus, OH), a critical care air and ground transport agency serving central Ohio",correct,"MedFlight of Ohio (Columbus, OH), a critical care air and ground transport agency serving central Ohio",,sheet
+billups2019,study/sites,1,correct,1,,sheet
+demasi2025,airway/laryngoscope,Video or direct laryngoscope: DEVICE trial patients were randomised to video versus direct laryngoscopy; laryngoscope type by group not reported,correct,Video or direct laryngoscope: DEVICE trial patients were randomised to video versus direct laryngoscopy; laryngoscope type by group not reported,,sheet
+demasi2025,airway/operator_experience,"Operator's prior intubations, median (IQR): 50 (30-85) succinylcholine, 50 (25-100) rocuronium; level of training (succinylcholine vs rocuronium): resident 394 (82.9%) vs 840 (45.1%), fellow 47 (9.9%) vs 829 (44.5%), attending 19 (4.0%) vs 77 (4.1%), other clinician 15 (3.2%) vs 108 (5.8%)",correct,"Operator's prior intubations, median (IQR): 50 (30-85) succinylcholine, 50 (25-100) rocuronium; level of training (succinylcholine vs rocuronium): resident 394 (82.9%) vs 840 (45.1%), fellow 47 (9.9%) vs 829 (44.5%), attending 19 (4.0%) vs 77 (4.1%), other clinician 15 (3.2%) vs 108 (5.8%)",,sheet
+demasi2025,airway/operator_profession,"Mostly physicians (residents, fellows, attendings); other clinicians (certified registered nurse anesthetists, nurse practitioners, physician assistants) 15 (3.2%) succinylcholine vs 108 (5.8%) rocuronium; specialty emergency medicine 400 (84.2%) vs 804 (43.1%), critical care 63 (13.3%) vs 989 (53.1%), anesthesiology 8 (1.7%) vs 35 (1.8%), other 8 (1.7%) vs 47 (2.5%)",wrong,"Mostly physicians (residents, fellows, attendings); other clinicians (certified registered nurse anesthetists, nurse practitioners, physician assistants or other listed training levels, D1 p15) 15 (3.2%) succinylcholine vs 108 (5.8%) rocuronium; specialty emergency medicine 400 (84.2%) vs 804 (43.1%), critical care 63 (13.3%) vs 989 (53.1%), anesthesiology 8 (1.7%) vs 47 (2.5%), other 8 (1.7%) vs 35 (1.8%)","Not sure where it says others being CRNA, NP or Pas)",sheet
+demasi2025,airway/other_cointerventions,"Device on first laryngoscope insertion (succinylcholine vs rocuronium): bougie 196 (41.3%) vs 588 (31.6%); endotracheal tube with stylet 261 (54.9%) vs 1,197 (64.2%); neither 18 (3.8%) vs 78 (4.2%)",correct,"Device on first laryngoscope insertion (succinylcholine vs rocuronium): bougie 196 (41.3%) vs 588 (31.6%); endotracheal tube with stylet 261 (54.9%) vs 1,197 (64.2%); neither 18 (3.8%) vs 78 (4.2%)",,sheet
+demasi2025,airway/preoxygenation,"Preoxygenation received by 475 (100%) succinylcholine and 1,860 (99.8%) rocuronium patients; device not reported by group (PREOXI randomised noninvasive ventilation versus oxygen mask)",correct,"Preoxygenation received by 475 (100%) succinylcholine and 1,860 (99.8%) rocuronium patients; device not reported by group (PREOXI randomised noninvasive ventilation versus oxygen mask)",,sheet
+demasi2025,groups/rocuronium/age_iqr_high,69,correct,69,,sheet
+demasi2025,groups/rocuronium/age_iqr_low,44,correct,44,,sheet
+demasi2025,groups/rocuronium/age_median,59,correct,59,,sheet
+demasi2025,groups/rocuronium/haemodynamics,Baseline systolic blood pressure median 127 (IQR 110-147),correct,Baseline systolic blood pressure median 127 (IQR 110-147),,sheet
+demasi2025,groups/rocuronium/indication,Acute respiratory failure 645 (34.6%); altered mental status 573 (30.7%); emergency procedure 187 (10.0%); cardiac arrest 28 (1.5%); other 439 (23.6%),correct,Acute respiratory failure 645 (34.6%); altered mental status 573 (30.7%); emergency procedure 187 (10.0%); cardiac arrest 28 (1.5%); other 439 (23.6%),,sheet
+demasi2025,groups/rocuronium/induction_agent,"Etomidate 1,502 (80.6%); ketamine 276 (14.8%); propofol 85 (4.6%); none 4 (<1%)",correct,"Etomidate 1,502 (80.6%); ketamine 276 (14.8%); propofol 85 (4.6%); none 4 (<1%)",,sheet
+demasi2025,groups/rocuronium/male_n,,wrong,1147,"See page 13, there is acolumn with female total and percentage; value derived from total - females",sheet
+demasi2025,groups/rocuronium/n,1864,correct,1864,,sheet
+demasi2025,groups/rocuronium/severity,APACHE II median 17 (IQR 12–23); GCS median 12 (IQR 7–15).,correct,APACHE II median 17 (IQR 12–23); GCS median 12 (IQR 7–15).,,sheet
+demasi2025,groups/rocuronium/vasopressor_n,447,correct,447,,sheet
+demasi2025,groups/succinylcholine/age_iqr_high,65,correct,65,,sheet
+demasi2025,groups/succinylcholine/age_iqr_low,34,correct,34,,sheet
+demasi2025,groups/succinylcholine/age_median,51,correct,51,,sheet
+demasi2025,groups/succinylcholine/haemodynamics,Baseline systolic blood pressure median 131 (IQR 112-153),correct,Baseline systolic blood pressure median 131 (IQR 112-153),,sheet
+demasi2025,groups/succinylcholine/indication,Acute respiratory failure 87 (18.3%); altered mental status 221 (46.5%); emergency procedure 31 (6.5%); cardiac arrest 10 (2.1%); other 127 (26.7%),correct,Acute respiratory failure 87 (18.3%); altered mental status 221 (46.5%); emergency procedure 31 (6.5%); cardiac arrest 10 (2.1%); other 127 (26.7%),,sheet
+demasi2025,groups/succinylcholine/induction_agent,Etomidate 401 (84.4%); ketamine 57 (12.0%); propofol 33 (6.9%); none 1 (<1%).,correct,Etomidate 401 (84.4%); ketamine 57 (12.0%); propofol 33 (6.9%); none 1 (<1%).,,sheet
+demasi2025,groups/succinylcholine/male_n,,wrong,322,Value taken from Page 13 table - total number minus female number,sheet
+demasi2025,groups/succinylcholine/n,475,correct,475,,sheet
+demasi2025,groups/succinylcholine/severity,APACHE II median 16 (IQR 11–20); GCS median 8 (IQR 5–13).,correct,APACHE II median 16 (IQR 11–20); GCS median 8 (IQR 5–13).,,sheet
+demasi2025,groups/succinylcholine/vasopressor_n,52,correct,52,,sheet
+demasi2025,outcomes/anaphylaxis/status,not_reported,correct,not_reported,"See page 5 for secondary outcomes, does not list anaphylaxis.",sheet
+demasi2025,outcomes/awareness/status,not_reported,correct,not_reported,,sheet
+demasi2025,outcomes/bradycardia_arrhythmia/status,not_reported,correct,not_reported,,sheet
+demasi2025,outcomes/cardiac_arrest/counts/rocuronium/events,13,correct,13,,sheet
+demasi2025,outcomes/cardiac_arrest/counts/rocuronium/total,1864,correct,1864,,sheet
+demasi2025,outcomes/cardiac_arrest/counts/succinylcholine/events,0,correct,0,,sheet
+demasi2025,outcomes/cardiac_arrest/counts/succinylcholine/total,475,correct,475,,sheet
+demasi2025,outcomes/cardiac_arrest/definition,"Cardiac arrest during intubation, one component of the secondary outcome of severe complications (recorded by a trained observer); not further defined",correct,"Cardiac arrest during intubation, one component of the secondary outcome of severe complications (recorded by a trained observer); not further defined",,sheet
+demasi2025,outcomes/cardiac_arrest/status,reported,correct,reported,,sheet
+demasi2025,outcomes/cardiac_arrest/time_window,Between induction and 2 minutes after intubation,correct,Between induction and 2 minutes after intubation,,sheet
+demasi2025,outcomes/cardiac_arrest/unadjusted/direction,sux_vs_roc,correct,sux_vs_roc,,sheet
+demasi2025,outcomes/cardiac_arrest/unadjusted/estimate,-0.7,correct,-0.7,,sheet
+demasi2025,outcomes/cardiac_arrest/unadjusted/measure,RD,correct,RD,,sheet
+demasi2025,outcomes/hyperkalaemia/status,not_reported,correct,not_reported,,sheet
+demasi2025,outcomes/malignant_hyperthermia/status,not_reported,correct,not_reported,,sheet
+demasi2025,study/comparator_composition,"Patients in the DEVICE and PREOXI trial data sets given rocuronium or succinylcholine as the neuromuscular blocking agent, chosen by treating clinicians per usual practice (not randomised); patients given both agents or no neuromuscular blocker excluded",correct,"Patients in the DEVICE and PREOXI trial data sets given rocuronium or succinylcholine as the neuromuscular blocking agent, chosen by treating clinicians per usual practice (not randomised); patients given both agents or no neuromuscular blocker excluded",,sheet
+demasi2025,study/data_source,Pooled data sets of two multicentre randomised trials: DEVICE (Direct versus Video Laryngoscope) and PREOXI (Pragmatic Trial Examining Oxygenation Prior to Intubation),correct,Pooled data sets of two multicentre randomised trials: DEVICE (Direct versus Video Laryngoscope) and PREOXI (Pragmatic Trial Examining Oxygenation Prior to Intubation),,sheet
+demasi2025,study/design,secondary_analysis_of_trial,correct,secondary_analysis_of_trial,,sheet
+demasi2025,study/exclusion_criteria,No neuromuscular blocking agent (n=96) or both succinylcholine and rocuronium (n=5); parent-trial exclusion criteria not given in these documents,correct,No neuromuscular blocking agent (n=96) or both succinylcholine and rocuronium (n=5); parent-trial exclusion criteria not given in these documents,,sheet
+demasi2025,study/inclusion_criteria,"Adults (aged 18 years and older) undergoing tracheal intubation using a laryngoscope in a participating ED or ICU, enrolled in the DEVICE or PREOXI trial, who received succinylcholine or rocuronium",correct,"Adults (aged 18 years and older) undergoing tracheal intubation using a laryngoscope in a participating ED or ICU, enrolled in the DEVICE or PREOXI trial, who received succinylcholine or rocuronium",,sheet
+demasi2025,study/setting,emergency_department; icu,correct,emergency_department; icu,,sheet
+driver2023,airway/operator_experience,"Training level of the operators not reported; the ED (>1,000 intubations a year) has an airway quality improvement focus spanning physicians at all levels of training, including faculty",correct,"Training level of the operators not reported; the ED (>1,000 intubations a year) has an airway quality improvement focus spanning physicians at all levels of training, including faculty",,sheet
+driver2023,airway/operator_profession,Emergency physicians,correct,Emergency physicians,,sheet
+driver2023,airway/opioid,Not listed among rapid sequence induction medications; opioid exposure in the ED (timing relative to intubation not stated) in 186 of 886 patients (21%),correct,Not listed among rapid sequence induction medications; opioid exposure in the ED (timing relative to intubation not stated) in 186 of 886 patients (21%),,sheet
+driver2023,airway/other_cointerventions,"Induction with etomidate (97%) or ketamine, drugs and doses chosen by clinicians; NMBA given before the sedative in 618 of 843 with known order; sedation in the ED after intubation in 853 of 886",correct,"Induction with etomidate (97%) or ketamine, drugs and doses chosen by clinicians; NMBA given before the sedative in 618 of 843 with known order; sedation in the ED after intubation in 853 of 886",,sheet
+driver2023,groups/rocuronium/dose,"Reported by outcome stratum only: median 100 mg in all four strata (IQR 100-110 in one, 100-100 in three); medians 1.2, 1.4, 1.2 and 1.3 mg/kg",correct,"Reported by outcome stratum only: median 100 mg in all four strata (IQR 100-110 in one, 100-100 in three); medians 1.2, 1.4, 1.2 and 1.3 mg/kg",,sheet
+driver2023,groups/rocuronium/n,495,correct,495,,sheet
+driver2023,groups/succinylcholine/dose,"Reported by outcome stratum only: median 200 mg (IQR 200-200) in all four strata; medians 2.3, 2.3, 2.6 and 2.4 mg/kg",correct,"Reported by outcome stratum only: median 200 mg (IQR 200-200) in all four strata; medians 2.3, 2.3, 2.6 and 2.4 mg/kg",,sheet
+driver2023,groups/succinylcholine/n,391,correct,391,,sheet
+driver2023,outcomes/anaphylaxis/status,not_reported,correct,not_reported,,sheet
+driver2023,outcomes/awareness/adjusted/ci_high,2.05,correct,2.05,,sheet
+driver2023,outcomes/awareness/adjusted/ci_low,0.73,correct,0.73,,sheet
+driver2023,outcomes/awareness/adjusted/covariates,"preintubation mental status (RASS -4 or -5 vs -3 and above), induction sedative (etomidate vs ketamine), sedation given after intubation (ketamine or propofol in the ED), preintubation shock index (heart rate/systolic blood pressure), and the neuromuscular blocking agent (rocuronium vs succinylcholine), which is the exposure",correct,"preintubation mental status (RASS -4 or -5 vs -3 and above), induction sedative (etomidate vs ketamine), sedation given after intubation (ketamine or propofol in the ED), preintubation shock index (heart rate/systolic blood pressure), and the neuromuscular blocking agent (rocuronium vs succinylcholine), which is the exposure",,sheet
+driver2023,outcomes/awareness/adjusted/direction,roc_vs_sux,correct,roc_vs_sux,,sheet
+driver2023,outcomes/awareness/adjusted/estimate,1.22,correct,1.22,,sheet
+driver2023,outcomes/awareness/adjusted/measure,OR,correct,OR,,sheet
+driver2023,outcomes/awareness/adjusted/method,multivariable logistic regression (missing shock index values filled by multiple imputation with predictive mean matching),correct,multivariable logistic regression (missing shock index values filled by multiple imputation with predictive mean matching),,sheet
+driver2023,outcomes/awareness/counts/rocuronium/events,40,correct,40,,sheet
+driver2023,outcomes/awareness/counts/rocuronium/total,495,correct,495,,sheet
+driver2023,outcomes/awareness/counts/succinylcholine/events,26,correct,26,,sheet
+driver2023,outcomes/awareness/counts/succinylcholine/total,391,correct,391,,sheet
+driver2023,outcomes/awareness/definition,"awareness of paralysis in the ED: recalled memory of wakeful paralysis (before or after losing consciousness from the induction sedative), with some memory of ED care, from a modified Brice questionnaire; definite or possible as judged by at least 2 of 3 physician adjudicators",correct,"awareness of paralysis in the ED: recalled memory of wakeful paralysis (before or after losing consciousness from the induction sedative), with some memory of ED care, from a modified Brice questionnaire; definite or possible as judged by at least 2 of 3 physician adjudicators",,sheet
+driver2023,outcomes/awareness/status,reported,correct,reported,,sheet
+driver2023,outcomes/awareness/time_window,"peri-intubation period in the ED (memories of ED or early-ICU care, not later ones); assessed at interview after extubation, in the ICU or by telephone",wrong,"ED or early-ICU care (memories of ED or early-ICU care, not later ones; the report cannot tell whether memories were prehospital, ED or ICU); assessed at interview after extubation, in the ICU or by telephone",,sheet
+driver2023,outcomes/bradycardia_arrhythmia/status,not_reported,correct,not_reported,,sheet
+driver2023,outcomes/cardiac_arrest/status,not_reported,correct,not_reported,,sheet
+driver2023,outcomes/hyperkalaemia/status,not_reported,correct,not_reported,,sheet
+driver2023,outcomes/malignant_hyperthermia/status,not_reported,correct,not_reported,,sheet
+driver2023,study/comparator_composition,Analysed patients (complete follow-up) given rocuronium (495) or succinylcholine (391) as the neuromuscular blocking agent for rapid sequence intubation in the ED; agent and dose chosen by the clinician,correct,Analysed patients (complete follow-up) given rocuronium (495) or succinylcholine (391) as the neuromuscular blocking agent for rapid sequence intubation in the ED; agent and dose chosen by the clinician,,sheet
+driver2023,study/countries,United States,correct,United States,,sheet
+driver2023,study/data_source,"Prospectively collected continuous quality improvement database of emergency tracheal intubation in the ED (single centre), with post-extubation memory interviews and medical-record extraction",correct,"Prospectively collected continuous quality improvement database of emergency tracheal intubation in the ED (single centre), with post-extubation memory interviews and medical-record extraction",,sheet
+driver2023,study/design,prospective_cohort,correct,prospective_cohort,,sheet
+driver2023,study/exclusion_criteria,No prospectively collected data; unable or unwilling to complete the memory interview after extubation,correct,No prospectively collected data; unable or unwilling to complete the memory interview after extubation,,sheet
+driver2023,study/inclusion_criteria,Adults (18 years or older) undergoing orotracheal intubation in the ED who received a neuromuscular blocking agent during the 30-month study period,correct,Adults (18 years or older) undergoing orotracheal intubation in the ED who received a neuromuscular blocking agent during the 30-month study period,,sheet
+driver2023,study/recruitment_end,2021-01,correct,2021-01,,sheet
+driver2023,study/recruitment_start,2018-07,correct,2018-07,,sheet
+driver2023,study/setting,emergency_department,correct,emergency_department,,sheet
+driver2023,study/site_names,Hennepin County Medical Center,correct,Hennepin County Medical Center,,sheet
+driver2023,study/sites,1,correct,1,,sheet
+groth2018,airway/operator_profession,"Intubating discipline, whole cohort (n = 404): emergency medicine 153 (37.9%), critical care 129 (32.0%), anesthesia 97 (24.0%), other (e.g. respiratory therapy, surgical) 25 (6.2%); not reported by group",correct,"Intubating discipline, whole cohort (n = 404): emergency medicine 153 (37.9%), critical care 129 (32.0%), anesthesia 97 (24.0%), other (e.g. respiratory therapy, surgical) 25 (6.2%); not reported by group",,sheet
+groth2018,airway/opioid,"Fentanyl as pre-induction agent in 43 of the 83 patients given pre-induction (51.8%), mean dose 1.3 ± 1.0 mcg/kg; whole cohort, not reported by group; agents of post-RSI analgesia not named",correct,"Fentanyl as pre-induction agent in 43 of the 83 patients given pre-induction (51.8%), mean dose 1.3 ± 1.0 mcg/kg; whole cohort, not reported by group; agents of post-RSI analgesia not named",,sheet
+groth2018,airway/other_cointerventions,"Other pre-induction agents, among the 83 of 404 patients given pre-induction: midazolam 27 (32.5%), lidocaine 9 (10.8%), atropine 8 (9.6%), non-depolarizing neuromuscular blocker 5 (6.0%; rocuronium 0.7 ± 0.5 mg/kg or vecuronium 0.18 mg/kg). Post-RSI (text, p.3): within 120 min 61.1% received an analgesic and 75% a sedative, mostly as continuous infusions. Whole cohort, not reported by group",correct,"Other pre-induction agents, among the 83 of 404 patients given pre-induction: midazolam 27 (32.5%), lidocaine 9 (10.8%), atropine 8 (9.6%), non-depolarizing neuromuscular blocker 5 (6.0%; rocuronium 0.7 ± 0.5 mg/kg or vecuronium 0.18 mg/kg). Post-RSI (text, p.3): within 120 min 61.1% received an analgesic and 75% a sedative, mostly as continuous infusions. Whole cohort, not reported by group",,sheet
+groth2018,groups/rocuronium/dose,"Mean 1.0 ± 0.3 mg/kg (SD), based on actual body weight",correct,"Mean 1.0 ± 0.3 mg/kg (SD), based on actual body weight",,sheet
+groth2018,groups/rocuronium/n,151,correct,151,,sheet
+groth2018,groups/succinylcholine/dose,"Mean 1.4 ± 0.5 mg/kg (SD), based on actual body weight",correct,"Mean 1.4 ± 0.5 mg/kg (SD), based on actual body weight",,sheet
+groth2018,groups/succinylcholine/n,143,correct,143,,sheet
+groth2018,outcomes/anaphylaxis/status,not_reported,correct,not_reported,,sheet
+groth2018,outcomes/awareness/status,not_reported,correct,not_reported,,sheet
+groth2018,outcomes/bradycardia_arrhythmia/definition,"Bradycardia: 20% decrease in heart rate from baseline, or need for atropine, catecholamine support or cardiac pacing",correct,"Bradycardia: 20% decrease in heart rate from baseline, or need for atropine, catecholamine support or cardiac pacing","FGZ 2026-10-25: tachycardia/tachyarrhythmia (20% increase in HR from baseline, or beta-blockers, calcium-channel blockers, antiarrhythmics or cardioversion) was also measured over the first 60 min; rocuronium vs no rocuronium RR 1.60 (1.05–2.44) for tachycardia at 30 min (D1 p3); no counts by agent",sheet
+groth2018,outcomes/bradycardia_arrhythmia/status,reported,correct,reported,,sheet
+groth2018,outcomes/bradycardia_arrhythmia/time_window,"First 60 min post-RSI (vital signs at 15, 30 and 60 min)",correct,"First 60 min post-RSI (vital signs at 15, 30 and 60 min)",,sheet
+groth2018,outcomes/bradycardia_arrhythmia/unadjusted/ci_high,,correct,,,sheet
+groth2018,outcomes/bradycardia_arrhythmia/unadjusted/ci_low,,correct,,,sheet
+groth2018,outcomes/bradycardia_arrhythmia/unadjusted/direction,,correct,,,sheet
+groth2018,outcomes/bradycardia_arrhythmia/unadjusted/estimate,,correct,,,sheet
+groth2018,outcomes/bradycardia_arrhythmia/unadjusted/measure,,correct,,,sheet
+groth2018,outcomes/cardiac_arrest/definition,"Cardiac arrest (cardiopulmonary arrest in Table 5), not further defined",correct,"Cardiac arrest (cardiopulmonary arrest in Table 5), not further defined",,sheet
+groth2018,outcomes/cardiac_arrest/status,measured_not_reported,correct,measured_not_reported,,sheet
+groth2018,outcomes/cardiac_arrest/time_window,First 60 min post-RSI,correct,First 60 min post-RSI,,sheet
+groth2018,outcomes/hyperkalaemia/definition,Potassium >5 mEq/L (mild/moderate); severe hyperkalaemia potassium >=6.5 mEq/L,correct,Potassium >5 mEq/L (mild/moderate); severe hyperkalaemia potassium >=6.5 mEq/L,,sheet
+groth2018,outcomes/hyperkalaemia/status,measured_not_reported,correct,measured_not_reported,,sheet
+groth2018,outcomes/hyperkalaemia/time_window,Up to 24 h post-RSI,correct,Up to 24 h post-RSI,,sheet
+groth2018,outcomes/malignant_hyperthermia/counts/rocuronium/events,0,correct,0,,sheet
+groth2018,outcomes/malignant_hyperthermia/counts/rocuronium/total,151,correct,151,,sheet
+groth2018,outcomes/malignant_hyperthermia/counts/succinylcholine/events,0,correct,0,,sheet
+groth2018,outcomes/malignant_hyperthermia/counts/succinylcholine/total,143,correct,143,,sheet
+groth2018,outcomes/malignant_hyperthermia/definition,Malignant hyperthermia; diagnostic criteria not reported,correct,Malignant hyperthermia; diagnostic criteria not reported,,sheet
+groth2018,outcomes/malignant_hyperthermia/status,reported,correct,reported,,sheet
+groth2018,outcomes/malignant_hyperthermia/time_window,Up to 24 h post-RSI,correct,Up to 24 h post-RSI,,sheet
+groth2018,study/comparator_composition,"Patients (adult and pediatric) grouped by the paralytic given for RSI at the first intubation attempt: rocuronium 151, succinylcholine 143 of 307 paralysed (Table 4); 29 of the 31 paralysed pediatric patients received rocuronium; vecuronium (8), cisatracurium (5) and unparalysed patients are in neither group",correct,"Patients (adult and pediatric) grouped by the paralytic given for RSI at the first intubation attempt: rocuronium 151, succinylcholine 143 of 307 paralysed (Table 4); 29 of the 31 paralysed pediatric patients received rocuronium; vecuronium (8), cisatracurium (5) and unparalysed patients are in neither group",,sheet
+groth2018,study/countries,United States,correct,United States,,sheet
+groth2018,study/data_source,"Retrospective review of the medical records of eligible patients at the participating institutions (data collection by the Critical Care Pharmacotherapy Trials Network), on a standardized case report form in a REDCap database developed by the coordinating institution (University of Rochester Medical Center)",correct,"Retrospective review of the medical records of eligible patients at the participating institutions (data collection by the Critical Care Pharmacotherapy Trials Network), on a standardized case report form in a REDCap database developed by the coordinating institution (University of Rochester Medical Center)",,sheet
+groth2018,study/design,other,correct,other,,sheet
+groth2018,study/exclusion_criteria,"Admitted to the neonatal intensive care unit, intubated in the operating room, or intubated outside the study institution",correct,"Admitted to the neonatal intensive care unit, intubated in the operating room, or intubated outside the study institution",,sheet
+groth2018,study/inclusion_criteria,All adult and pediatric patients in the ICU or ED on the study day (12 March 2015) who were intubated at any time during that hospital admission; only the first intubation of patients intubated more than once,correct,All adult and pediatric patients in the ICU or ED on the study day (12 March 2015) who were intubated at any time during that hospital admission; only the first intubation of patients intubated more than once,,sheet
+groth2018,study/recruitment_end,2015-03,correct,2015-03,,sheet
+groth2018,study/recruitment_start,2015-03,correct,2015-03,,sheet
+groth2018,study/setting,emergency_department; icu; ward,correct,emergency_department; icu; ward,,sheet
+groth2018,study/site_names,"Participating sites listed in the acknowledgements (35 entries; Table 1 counts 34 institutions): Advocate Christ Medical Center; Avera McKennan Hospital & University Health Care; Baltimore Washington Medical Center; Community Medical Center-Barnabas Health; Boston Medical Center; CaroMont Regional Medical Center; Denver Health Medical Center; Duke University Hospital; Eastern Maine Medical Center; Eskenazi Health; Fletcher Allen Health Care; Geisinger Medical Center; Henry Mayo Newhall Hospital; The Louisiana State University Health Sciences Center; Maimonides Medical Center; Medical Critical Care Hospital of the University of Pennsylvania; Mercy Hospital and Medical Center; Mercy Hospital of South Buffalo; Meritus Medical Center; Novant Health Forsyth Medical Center; Orange Regional Medical Center; Oregon Health & Science University; Owensboro Health Regional Hospital; Palmetto Health Richland; Strong Memorial Hospital and Highland Hospital, University of Rochester Medical Center (coordinating site); Rush University Medical Center; Saint Alphonsus Regional Medical Center; Sharp Grossmont Hospital; Unity Point Health – St. Luke's Hospital; University of Arizona Medical Center; University of Connecticut Health Center; University of California Davis Medical Center; University of New Mexico Hospital; The Waterbury Hospital; Wheaton Franciscan Healthcare – St. Joseph's",correct,"Participating sites listed in the acknowledgements (35 entries; Table 1 counts 34 institutions): Advocate Christ Medical Center; Avera McKennan Hospital & University Health Care; Baltimore Washington Medical Center; Community Medical Center-Barnabas Health; Boston Medical Center; CaroMont Regional Medical Center; Denver Health Medical Center; Duke University Hospital; Eastern Maine Medical Center; Eskenazi Health; Fletcher Allen Health Care; Geisinger Medical Center; Henry Mayo Newhall Hospital; The Louisiana State University Health Sciences Center; Maimonides Medical Center; Medical Critical Care Hospital of the University of Pennsylvania; Mercy Hospital and Medical Center; Mercy Hospital of South Buffalo; Meritus Medical Center; Novant Health Forsyth Medical Center; Orange Regional Medical Center; Oregon Health & Science University; Owensboro Health Regional Hospital; Palmetto Health Richland; Strong Memorial Hospital and Highland Hospital, University of Rochester Medical Center (coordinating site); Rush University Medical Center; Saint Alphonsus Regional Medical Center; Sharp Grossmont Hospital; Unity Point Health – St. Luke's Hospital; University of Arizona Medical Center; University of Connecticut Health Center; University of California Davis Medical Center; University of New Mexico Hospital; The Waterbury Hospital; Wheaton Franciscan Healthcare – St. Joseph's",,sheet
+groth2018,study/sites,34,correct,34,,sheet
+li2021,airway/laryngoscope,Direct laryngoscopy using a Macintosh laryngoscope,correct,Direct laryngoscopy using a Macintosh laryngoscope,,sheet
+li2021,airway/operator_experience,anesthesiologists with a minimum of 3 years of clinical experience,correct,anesthesiologists with a minimum of 3 years of clinical experience,,sheet
+li2021,airway/operator_profession,Anesthesiologists,correct,Anesthesiologists,,sheet
+li2021,airway/opioid,opioids (with benzodiazepine) given as per patients' conditions and physicians' objectives; agent and dose not reported,correct,opioids (with benzodiazepine) given as per patients' conditions and physicians' objectives; agent and dose not reported,,sheet
+li2021,airway/other_cointerventions,"Sellick maneuver at physicians' preference; head of bed elevated; benzodiazepines as per patients' conditions; hypotension treated with crystalloids and ephedrine, prolonged hypotension with norepinephrine; stylet, gum elastic bougie, intubating laryngeal mask airway (Fastrach) or cricothyrotomy when Macintosh laryngoscopy failed",correct,"Sellick maneuver at physicians' preference; head of bed elevated; benzodiazepines as per patients' conditions; hypotension treated with crystalloids and ephedrine, prolonged hypotension with norepinephrine; stylet, gum elastic bougie, intubating laryngeal mask airway (Fastrach) or cricothyrotomy when Macintosh laryngoscopy failed",,sheet
+li2021,airway/preoxygenation,all patients preoxygenated before induction; method not reported,correct,all patients preoxygenated before induction; method not reported,,sheet
+li2021,airway/sugammadex,used to antagonize rocuronium in the RM group; 3 RM patients required sugammadex,correct,used to antagonize rocuronium in the RM group; 3 RM patients required sugammadex,,sheet
+li2021,groups/rocuronium/age_mean,52.41,correct,52.41,,sheet
+li2021,groups/rocuronium/age_sd,10.19,correct,10.19,,sheet
+li2021,groups/rocuronium/dose,1.2 mg/kg intravenous bolus,correct,1.2 mg/kg intravenous bolus,,sheet
+li2021,groups/rocuronium/haemodynamics,"heart rate 102±15 beats/min; arterial diastolic pressure <90 but ≥50 mmHg 101 (80%), <50 mmHg 25 (20%); arterial systolic pressure <140 but ≥90 mmHg 88 (70%), ≥140 mmHg 38 (30%)",correct,"heart rate 102±15 beats/min; arterial diastolic pressure <90 but ≥50 mmHg 101 (80%), <50 mmHg 25 (20%); arterial systolic pressure <140 but ≥90 mmHg 88 (70%), ≥140 mmHg 38 (30%)",,sheet
+li2021,groups/rocuronium/indication,"reason for intubation: shock 17 (13%), trauma 21 (17%), coma due to neurological disease 33 (26%), coma due to poisoning 25 (20%), overdoses 16 (13%), dyspnea 14 (11%)",correct,"reason for intubation: shock 17 (13%), trauma 21 (17%), coma due to neurological disease 33 (26%), coma due to poisoning 25 (20%), overdoses 16 (13%), dyspnea 14 (11%)",,sheet
+li2021,groups/rocuronium/induction_agent,"etomidate 0.3 mg/kg (n=107; total 21.15±4.11 mg) or ketamine 2 mg/kg (n=19; total 41±5 mg), given after rocuronium; propofol also given on physicians' recommendation (total 531±25 mg; number of patients not reported)",correct,"etomidate 0.3 mg/kg (n=107; total 21.15±4.11 mg) or ketamine 2 mg/kg (n=19; total 41±5 mg), given after rocuronium; propofol also given on physicians' recommendation (total 531±25 mg; number of patients not reported)",,sheet
+li2021,groups/rocuronium/male_n,73,correct,73,,sheet
+li2021,groups/rocuronium/n,126,correct,126,,sheet
+li2021,groups/rocuronium/severity,Glasgow Coma Scale score mean 5.41±1.56 (range 3-7); peripheral oxygen saturation 94.01±4.01%; respiratory rate 25±5 breaths/min,correct,Glasgow Coma Scale score mean 5.41±1.56 (range 3-7); peripheral oxygen saturation 94.01±4.01%; respiratory rate 25±5 breaths/min,,sheet
+li2021,groups/succinylcholine/age_mean,51.15,correct,51.15,,sheet
+li2021,groups/succinylcholine/age_sd,11.41,correct,11.41,,sheet
+li2021,groups/succinylcholine/dose,1 mg/kg intravenous bolus,correct,1 mg/kg intravenous bolus,,sheet
+li2021,groups/succinylcholine/haemodynamics,"heart rate 105±11 beats/min; arterial diastolic pressure <90 but ≥50 mmHg 115 (82%), <50 mmHg 26 (18%); arterial systolic pressure <140 but ≥90 mmHg 109 (77%), ≥140 mmHg 32 (23%)",correct,"heart rate 105±11 beats/min; arterial diastolic pressure <90 but ≥50 mmHg 115 (82%), <50 mmHg 26 (18%); arterial systolic pressure <140 but ≥90 mmHg 109 (77%), ≥140 mmHg 32 (23%)",,sheet
+li2021,groups/succinylcholine/indication,"reason for intubation: shock 18 (13%), trauma 22 (16%), coma due to neurological disease 37 (26%), coma due to poisoning 31 (22%), overdoses 17 (12%), dyspnea 16 (11%)",correct,"reason for intubation: shock 18 (13%), trauma 22 (16%), coma due to neurological disease 37 (26%), coma due to poisoning 31 (22%), overdoses 17 (12%), dyspnea 16 (11%)",,sheet
+li2021,groups/succinylcholine/induction_agent,"etomidate 0.3 mg/kg (n=115; total 22.12±4.15 mg) or ketamine 2 mg/kg (n=26; total 39±4 mg), given after succinylcholine; propofol also given on physicians' recommendation (total 527±21 mg; number of patients not reported)",correct,"etomidate 0.3 mg/kg (n=115; total 22.12±4.15 mg) or ketamine 2 mg/kg (n=26; total 39±4 mg), given after succinylcholine; propofol also given on physicians' recommendation (total 527±21 mg; number of patients not reported)",,sheet
+li2021,groups/succinylcholine/male_n,95,correct,95,,sheet
+li2021,groups/succinylcholine/n,141,correct,141,,sheet
+li2021,groups/succinylcholine/severity,Glasgow Coma Scale score mean 5.45±1.45 (range 3-7); peripheral oxygen saturation 94.51±4.55%; respiratory rate 24±4 breaths/min,correct,Glasgow Coma Scale score mean 5.45±1.45 (range 3-7); peripheral oxygen saturation 94.51±4.55%; respiratory rate 24±4 breaths/min,,sheet
+li2021,outcomes/anaphylaxis/counts/rocuronium/events,1,correct,1,,sheet
+li2021,outcomes/anaphylaxis/counts/rocuronium/total,126,correct,126,,sheet
+li2021,outcomes/anaphylaxis/counts/succinylcholine/events,2,correct,2,,sheet
+li2021,outcomes/anaphylaxis/counts/succinylcholine/total,141,correct,141,,sheet
+li2021,outcomes/anaphylaxis/definition,"allergic reaction, a physician-reported intubation-related complication; not further defined and not specified as anaphylaxis",correct,"allergic reaction, a physician-reported intubation-related complication; not further defined and not specified as anaphylaxis",,sheet
+li2021,outcomes/anaphylaxis/status,reported,correct,reported,,sheet
+li2021,outcomes/anaphylaxis/time_window,within the first 15 min after intubation,correct,within the first 15 min after intubation,,sheet
+li2021,outcomes/awareness/status,not_reported,correct,not_reported,,sheet
+li2021,outcomes/bradycardia_arrhythmia/counts/rocuronium/events,4,correct,4,,sheet
+li2021,outcomes/bradycardia_arrhythmia/counts/rocuronium/total,126,correct,126,,sheet
+li2021,outcomes/bradycardia_arrhythmia/counts/succinylcholine/events,5,correct,5,,sheet
+li2021,outcomes/bradycardia_arrhythmia/counts/succinylcholine/total,141,correct,141,,sheet
+li2021,outcomes/bradycardia_arrhythmia/definition,Severe arrhythmia: ventricular tachycardia or ventricular fibrillation,correct,Severe arrhythmia: ventricular tachycardia or ventricular fibrillation,,sheet
+li2021,outcomes/bradycardia_arrhythmia/status,reported,correct,reported,,sheet
+li2021,outcomes/bradycardia_arrhythmia/time_window,within the first 15 min after intubation,correct,within the first 15 min after intubation,,sheet
+li2021,outcomes/cardiac_arrest/counts/rocuronium/events,3,correct,3,,sheet
+li2021,outcomes/cardiac_arrest/counts/rocuronium/total,126,correct,126,,sheet
+li2021,outcomes/cardiac_arrest/counts/succinylcholine/events,4,correct,4,,sheet
+li2021,outcomes/cardiac_arrest/counts/succinylcholine/total,141,correct,141,,sheet
+li2021,outcomes/cardiac_arrest/definition,"cardiac arrest, a physician-reported intubation-related complication; not further defined",correct,"cardiac arrest, a physician-reported intubation-related complication; not further defined",,sheet
+li2021,outcomes/cardiac_arrest/status,reported,correct,reported,,sheet
+li2021,outcomes/cardiac_arrest/time_window,within the first 15 min after intubation,correct,within the first 15 min after intubation,,sheet
+li2021,outcomes/hyperkalaemia/status,not_reported,correct,not_reported,,sheet
+li2021,outcomes/malignant_hyperthermia/status,not_reported,correct,not_reported,,sheet
+li2021,study/comparator_composition,"Adults intubated by rapid sequence induction in the Emergency Department, grouped by the neuromuscular blocker received: intravenous bolus of succinylcholine 1 mg/kg (SY group, n=141) or rocuronium 1.2 mg/kg (RM group, n=126); how the agent was chosen is not reported",correct,"Adults intubated by rapid sequence induction in the Emergency Department, grouped by the neuromuscular blocker received: intravenous bolus of succinylcholine 1 mg/kg (SY group, n=141) or rocuronium 1.2 mg/kg (RM group, n=126); how the agent was chosen is not reported",,sheet
+li2021,study/countries,China,correct,China,,sheet
+li2021,study/data_source,Retrospective data on patients intubated in the Emergency Departments of the two study hospitals; the records or database used are not named (no registry or trial),correct,Retrospective data on patients intubated in the Emergency Departments of the two study hospitals; the records or database used are not named (no registry or trial),,sheet
+li2021,study/design,retrospective_cohort,correct,retrospective_cohort,,sheet
+li2021,study/exclusion_criteria,"history of cardiac arrest, allergy to succinylcholine or rocuronium, or pregnancy",correct,"history of cardiac arrest, allergy to succinylcholine or rocuronium, or pregnancy",,sheet
+li2021,study/inclusion_criteria,patients aged >18 years who required emergency tracheal intubation,correct,patients aged >18 years who required emergency tracheal intubation,,sheet
+li2021,study/recruitment_end,2020-05,correct,2020-05,,sheet
+li2021,study/recruitment_start,2018-07,correct,2018-07,,sheet
+li2021,study/setting,emergency_department,correct,emergency_department,,sheet
+li2021,study/site_names,"Yichang Central People's Hospital & The First College of Clinical Medical Science, China Three Gorges University (Hubei); Dangyang People's Hospital (Dangyang, Hubei)",correct,"Yichang Central People's Hospital & The First College of Clinical Medical Science, China Three Gorges University (Hubei); Dangyang People's Hospital (Dangyang, Hubei)",,sheet
+li2021,study/sites,2,correct,2,,sheet
+oconnell2026,airway/sugammadex,,correct,,,sheet
+oconnell2026,groups/rocuronium/age_mean,56.7,correct,56.7,,sheet
+oconnell2026,groups/rocuronium/age_sd,17.3,correct,17.3,,sheet
+oconnell2026,groups/rocuronium/indication,"Before RSI, 28.5% presented with a traumatic mechanism, 15.7% with overdose and 2.3% with burns (2004–2023 cohort, ICD codes at the time of RSI); indications for intubation not otherwise reported",wrong,"At the time of RSI, approximately 28.5% presented with a traumatic mechanism, 15.7% with overdose and 2.3% with burns (2004–2023 cohort, same-day ICD codes); indications for intubation not otherwise reported",,sheet
+oconnell2026,groups/rocuronium/induction_agent,Etomidate (required for inclusion),correct,Etomidate (required for inclusion),,sheet
+oconnell2026,groups/rocuronium/male_n,8771,correct,8771,,sheet
+oconnell2026,groups/rocuronium/n,14675,correct,14675,,sheet
+oconnell2026,groups/succinylcholine/age_mean,54.5,correct,54.5,,sheet
+oconnell2026,groups/succinylcholine/age_sd,18,correct,18,,sheet
+oconnell2026,groups/succinylcholine/indication,"Before RSI, 25.7% presented with a traumatic mechanism, 14.9% with overdose and 1.2% with burns (2004–2023 cohort, ICD codes at the time of RSI); indications for intubation not otherwise reported",wrong,"At the time of RSI, approximately 25.7% presented with a traumatic mechanism, 14.9% with overdose and 1.2% with burns (2004–2023 cohort, same-day ICD codes); indications for intubation not otherwise reported",,sheet
+oconnell2026,groups/succinylcholine/induction_agent,Etomidate (required for inclusion),correct,Etomidate (required for inclusion),,sheet
+oconnell2026,groups/succinylcholine/male_n,9335,correct,9335,,sheet
+oconnell2026,groups/succinylcholine/n,15514,correct,15514,,sheet
+oconnell2026,outcomes/anaphylaxis/status,not_reported,correct,not_reported,,sheet
+oconnell2026,outcomes/awareness/status,not_reported,correct,not_reported,,sheet
+oconnell2026,outcomes/bradycardia_arrhythmia/status,not_reported,correct,not_reported,,sheet
+oconnell2026,outcomes/cardiac_arrest/status,not_reported,correct,not_reported,,sheet
+oconnell2026,outcomes/hyperkalaemia/status,not_reported,correct,not_reported,,sheet
+oconnell2026,outcomes/malignant_hyperthermia/counts/rocuronium/events,1,correct,1,,sheet
+oconnell2026,outcomes/malignant_hyperthermia/counts/rocuronium/total,14675,correct,14675,,sheet
+oconnell2026,outcomes/malignant_hyperthermia/counts/succinylcholine/events,0,correct,0,,sheet
+oconnell2026,outcomes/malignant_hyperthermia/counts/succinylcholine/total,15514,correct,15514,,sheet
+oconnell2026,outcomes/malignant_hyperthermia/status,reported,correct,reported,,sheet
+oconnell2026,study/comparator_composition,"Adults intubated on the same day as an ED visit with billing codes for emergency endotracheal intubation (CPT 31500) and etomidate, plus succinylcholine (Cohort 1) or rocuronium (Cohort 2); groups then 1:1 propensity matched (13,442 each) for the main analysis",correct,"Adults intubated on the same day as an ED visit with billing codes for emergency endotracheal intubation (CPT 31500) and etomidate, plus succinylcholine (Cohort 1) or rocuronium (Cohort 2); groups then 1:1 propensity matched (13,442 each) for the main analysis",,sheet
+oconnell2026,study/countries,United States,correct,United States,,sheet
+oconnell2026,study/data_source,TriNetX U.S. Collaborative Network: de-identified electronic medical records from 61 healthcare organizations,correct,TriNetX U.S. Collaborative Network: de-identified electronic medical records from 61 healthcare organizations,,sheet
+oconnell2026,study/design,retrospective_cohort,correct,retrospective_cohort,,sheet
+oconnell2026,study/exclusion_criteria,Index event > 20 years before the analysis; myocardial infarction or PTSD before the intubation (abstract: prior history of myocardial infarction),correct,Index event > 20 years before the analysis; myocardial infarction or PTSD before the intubation (abstract: prior history of myocardial infarction),,sheet
+oconnell2026,study/inclusion_criteria,"Adults ≥ 18 years intubated on the same day as an ED visit who received succinylcholine or rocuronium with etomidate (codes for emergency endotracheal intubation CPT 31500, etomidate and the paralytic), January 2004 to June 2023",correct,"Adults ≥ 18 years intubated on the same day as an ED visit who received succinylcholine or rocuronium with etomidate (codes for emergency endotracheal intubation CPT 31500, etomidate and the paralytic), January 2004 to June 2023",,sheet
+oconnell2026,study/recruitment_end,2023-06,correct,2023-06,,sheet
+oconnell2026,study/recruitment_start,2004-01,correct,2004-01,,sheet
+oconnell2026,study/setting,emergency_department,correct,emergency_department,,sheet
+oconnell2026,study/sites,61,correct,61,,sheet
+pankey2022,airway/operator_experience,Board-certified attending physicians only; the ED has no physician residents,correct,Board-certified attending physicians only; the ED has no physician residents,,sheet
+pankey2022,airway/operator_profession,Emergency medicine attending physicians (board-certified),correct,Emergency medicine attending physicians (board-certified),,sheet
+pankey2022,airway/other_cointerventions,ED-trained pharmacists on staff at all times; a clinical pharmacist present at >95% of intubations,correct,ED-trained pharmacists on staff at all times; a clinical pharmacist present at >95% of intubations,,sheet
+pankey2022,groups/rocuronium/age_iqr_high,,not in source,,"Overall, study compares short-acting paralytic and long-acting paralytic (roc + vec)",sheet
+pankey2022,groups/rocuronium/age_iqr_low,,not in source,,,sheet
+pankey2022,groups/rocuronium/age_median,,not in source,,,sheet
+pankey2022,groups/rocuronium/induction_agent,,not in source,,,sheet
+pankey2022,groups/rocuronium/male_n,,not in source,,,sheet
+pankey2022,groups/rocuronium/n,238,correct,238,,sheet
+pankey2022,groups/succinylcholine/age_iqr_high,73,correct,73,,sheet
+pankey2022,groups/succinylcholine/age_iqr_low,53,correct,53,,sheet
+pankey2022,groups/succinylcholine/age_median,64,correct,64,,sheet
+pankey2022,groups/succinylcholine/induction_agent,Etomidate 119 (93.0%); propofol 5 (3.9%); midazolam 2 (1.6%); ketamine 2 (1.6%); lorazepam 0 (0.0%),correct,Etomidate 119 (93.0%); propofol 5 (3.9%); midazolam 2 (1.6%); ketamine 2 (1.6%); lorazepam 0 (0.0%),,sheet
+pankey2022,groups/succinylcholine/male_n,72,correct,72,,sheet
+pankey2022,groups/succinylcholine/n,128,correct,128,,sheet
+pankey2022,outcomes/anaphylaxis/status,not_reported,correct,not_reported,,sheet
+pankey2022,outcomes/awareness/status,not_reported,correct,not_reported,,sheet
+pankey2022,outcomes/bradycardia_arrhythmia/status,not_reported,correct,not_reported,,sheet
+pankey2022,outcomes/cardiac_arrest/status,not_reported,correct,not_reported,,sheet
+pankey2022,outcomes/hyperkalaemia/counts/succinylcholine/total,6,correct,6,"Page 6 - ""those most at risk for hyperkalemia are trauma patients with crush and burn injuries, and this population was not prevalent in our study. In this study, the data set showed a mean decrease in K+ level in the group who had received succinylcholine.""",sheet
+pankey2022,outcomes/hyperkalaemia/definition,Change in potassium level from before to within 2 hours after paralytic administration (mean change only); no hyperkalaemia threshold defined,correct,Change in potassium level from before to within 2 hours after paralytic administration (mean change only); no hyperkalaemia threshold defined,,sheet
+pankey2022,outcomes/hyperkalaemia/status,measured_not_reported,correct,measured_not_reported,,sheet
+pankey2022,outcomes/hyperkalaemia/time_window,From before paralytic administration to within 2 hours after paralytic administration,correct,From before paralytic administration to within 2 hours after paralytic administration,,sheet
+pankey2022,outcomes/malignant_hyperthermia/status,not_reported,correct,not_reported,,sheet
+pankey2022,study/comparator_composition,"Succinylcholine: every patient given succinylcholine (short-acting group, n=128). Rocuronium: reported only within a long-acting group (n=259) of patients given rocuronium (238) or vecuronium (21); baseline characteristics are not reported for rocuronium alone",correct,"Succinylcholine: every patient given succinylcholine (short-acting group, n=128). Rocuronium: reported only within a long-acting group (n=259) of patients given rocuronium (238) or vecuronium (21); baseline characteristics are not reported for rocuronium alone",Main problem for this study for us,sheet
+pankey2022,study/countries,United States,correct,United States,,sheet
+pankey2022,study/data_source,"Electronic medical records of one community hospital emergency department, entered into a REDCap database",correct,"Electronic medical records of one community hospital emergency department, entered into a REDCap database",,sheet
+pankey2022,study/design,retrospective_cohort,correct,retrospective_cohort,,sheet
+pankey2022,study/exclusion_criteria,"Pregnancy, involuntary detention or incarceration, or death while in the ED.",correct,"Pregnancy, involuntary detention or incarceration, or death while in the ED.",,sheet
+pankey2022,study/inclusion_criteria,Adults (≥18 years) intubated in the emergency department with documented administration of both an induction agent and a paralytic agent,correct,Adults (≥18 years) intubated in the emergency department with documented administration of both an induction agent and a paralytic agent,,sheet
+pankey2022,study/recruitment_end,2020-10,correct,2020-10,,sheet
+pankey2022,study/recruitment_start,2018-11,correct,2018-11,,sheet
+pankey2022,study/setting,emergency_department,correct,emergency_department,,sheet
+pankey2022,study/site_names,,not in source,,"Non-for-profit community hospital in Raleigh, North Carolina",sheet
+pankey2022,study/sites,1,correct,1,,sheet
+oconnell2026,outcomes/malignant_hyperthermia/time_window,,missed,Same day as RSI,The only malignant hyperthermia statement is in the 'same-day outcomes' paragraph (D1 p5); FGZ 2026-10-25,added
+demasi2025,study/countries,,missed,United States (country not named; sites not named; all author addresses in the United States),"Not stated in the report or its supplement: every author affiliation is a US institution, the parent trials (DEVICE, PREOXI; Vanderbilt-led Pragmatic Critical Care Research Group) were funded by the US Department of Defense, and the introduction frames intubation in the United States; worded as Fuller 2022's verified value. Period, sites and dose are not reported and stay blank. FGZ 2026-11-09 (option A)",added
+demasi2025,study/recruitment_start,,missed,2022-03,"FGZ 2026-11-09: De Masi's patients are the DEVICE and PREOXI cohorts, so the period is theirs; not stated in the report. ClinicalTrials.gov, checked 2026-11-09: DEVICE (NCT05239195) start 2022-03-19, primary completion 2022-11-17; PREOXI (NCT05267652) start 2022-03-10, primary completion 2023-10-14",added
+demasi2025,study/recruitment_end,,missed,2023-10,"FGZ 2026-11-09: De Masi's patients are the DEVICE and PREOXI cohorts, so the period is theirs; not stated in the report. ClinicalTrials.gov, checked 2026-11-09: DEVICE (NCT05239195) start 2022-03-19, primary completion 2022-11-17; PREOXI (NCT05267652) start 2022-03-10, primary completion 2023-10-14",added

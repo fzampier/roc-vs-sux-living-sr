@@ -1,0 +1,18 @@
+date,study,item,field,old,new,source
+2026-10-10,curasmur,D1,reasons,,All checks in this domain answered No.,FGZ approved in Claude Code (restates SF's answers in the domain)
+2026-10-10,curasmur,D3,reasons,,All checks in this domain answered No.,FGZ approved in Claude Code (restates SF's answers in the domain)
+2026-10-10,larsen2005,D1,reasons,,All checks in this domain answered No.,FGZ approved in Claude Code (restates SF's answers in the domain)
+2026-10-10,marsch2011,D3,reasons,,All checks in this domain answered No.,FGZ approved in Claude Code (restates SF's answers in the domain)
+2026-10-10,persa2019,D1,reasons,,All checks in this domain answered No.,FGZ approved in Claude Code (restates SF's answers in the domain)
+2026-10-10,curasmur,D2,reasons,,"The only criticism is approval date for ethics, but otherwise the rest of the study conduct is valid.","SF's revised form, 2026-10-10"
+2026-10-10,larsen2005,2.3,reasons,,"There is no registration number or record, therefore cannot compare publication and registration documents at all.","SF's revised form, 2026-10-10"
+2026-10-10,larsen2005,D2,reasons,"No recruitment strategy was discussed, and baseline characteristics is pretty minimal.","No recruitment strategy was discussed, and baseline characteristics is pretty minimal. No registration number or record to compare with the study.","SF's revised form, 2026-10-10"
+2026-10-10,makandar2026,2.3,reasons,,No registration number or record to compare with the publication document.,"SF's revised form, 2026-10-10 (tab not imported)"
+2026-10-10,marsch2011,4.7,response,,No,"SF's revised form, 2026-10-10"
+2026-10-10,marsch2011,D4,response,No concerns,Some concerns,"SF's revised form, 2026-10-10"
+2026-10-10,marsch2011,D4,reasons,,Did not see statistical analysis for baseline characteristics,"SF's revised form, 2026-10-10"
+2026-10-10,marsch2011,Overall,response,No concerns,Some concerns,"SF's revised form, 2026-10-10"
+2026-10-10,marsch2011,Overall,reasons,"Overal, well conducted study and does not have any major red flags from a study design, data collection and randomization standpoint.","Overal, well conducted study and does not have any major red flags from a study design, data collection and randomization standpoint. Only concern is no statistical analysis of baseline characteristics to ensure no confounding aspect.","SF's revised form, 2026-10-10"
+2026-10-10,sluga2005,4.1,response,,No,"SF's revised form, 2026-10-10"
+2026-10-10,sluga2005,4.3,reasons,Baseline data provided and minimal and no p-values to support differences,"Baseline data provided and minimal and no p-values to support differences, and did not important aspects such as type of surgery (although all emergent, not all emergent cases are the same)","SF's revised form, 2026-10-10"
+2026-10-10,sluga2005,D4,reasons,,No statistical analysis of the baseline characteristics (see above),"SF's revised form, 2026-10-10"

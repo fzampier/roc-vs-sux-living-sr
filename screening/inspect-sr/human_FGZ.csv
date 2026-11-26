@@ -1,0 +1,157 @@
+study,item,response,reasons
+curasmur,1.1,No,
+curasmur,1.2,No,
+curasmur,1.3,No,
+curasmur,D1,No concerns,All checks in this domain answered No.
+curasmur,2.1,No,
+curasmur,2.2,No,
+curasmur,2.3,No,
+curasmur,2.4,No,
+curasmur,2.5,No,
+curasmur,D2,No concerns,All checks in this domain answered No.
+curasmur,3.1,No,
+curasmur,3.2,No,
+curasmur,D3,No concerns,All checks in this domain answered No.
+curasmur,4.1,No,
+curasmur,4.2,No,
+curasmur,4.3,No,
+curasmur,4.4,No,
+curasmur,4.5,No,
+curasmur,4.6,No,
+curasmur,4.7,No,
+curasmur,4.8,No,
+curasmur,4.9,No,
+curasmur,4.10,No,
+curasmur,4.11,No,
+curasmur,D4,No concerns,All checks in this domain answered No.
+curasmur,Overall,No concerns,All domains no concerns.
+larsen2005,1.1,No,
+larsen2005,1.2,No,
+larsen2005,1.3,No,
+larsen2005,D1,No concerns,All checks in this domain answered No.
+larsen2005,2.1,Unclear,Ethics committee named (Copenhagen and Frederiksberg) and written consent reported; no approval number or date.
+larsen2005,2.2,Unclear,No registration; published 2005.
+larsen2005,2.3,Unclear,No registration to compare with.
+larsen2005,2.4,Unclear,"222 randomised at two centres; study period not reported, so the recruitment rate can't be assessed."
+larsen2005,2.5,Unclear,"Methods described (sealed envelopes, sample size calculation, two centres); no study period or resources reported."
+larsen2005,D2,Some concerns,No registration
+larsen2005,3.1,No,
+larsen2005,3.2,No,
+larsen2005,D3,No concerns,All checks in this domain answered No.
+larsen2005,4.1,No,
+larsen2005,4.2,No,
+larsen2005,4.3,No,
+larsen2005,4.4,No,
+larsen2005,4.5,No,
+larsen2005,4.6,No,
+larsen2005,4.7,No,
+larsen2005,4.8,No,
+larsen2005,4.9,No,
+larsen2005,4.10,No,
+larsen2005,4.11,No,
+larsen2005,D4,No concerns,All checks in this domain answered No.
+larsen2005,Overall,Some concerns,Absence of registration (domain 2).
+makandar2026,1.1,No,
+makandar2026,1.2,No,
+makandar2026,1.3,Unclear,"No retractions or notices found for the four authors (Retraction Watch, PubMed, Crossref, ORCID); few other publications to check."
+makandar2026,D1,No concerns,No retraction or notice for the paper or its authors.
+makandar2026,2.1,Yes,"Not reported: only ""Institutional Ethics Committee"", no number or date."
+makandar2026,2.2,Yes,"Not registered, although the trial is recent (published 2026)."
+makandar2026,2.3,Unclear,No registration to compare with.
+makandar2026,2.4,Unclear,100 patients in six months at one unnamed emergency department; study dates and site not reported.
+makandar2026,2.5,Unclear,"No study dates, site name, sample size calculation, allocation concealment or blinding reported."
+makandar2026,D2,Serious concerns,Not registered despite being recent; no ethics approval details.
+makandar2026,3.1,No,
+makandar2026,3.2,No,
+makandar2026,D3,No concerns,All checks in this domain answered No.
+makandar2026,4.1,Unclear,"Baseline data limited to age, sex, weight and indication; eligibility can't be checked against the data."
+makandar2026,4.2,No,
+makandar2026,4.3,No,
+makandar2026,4.4,Yes,P values for hyperkalemia can't be produced.
+makandar2026,4.5,No,
+makandar2026,4.6,No,
+makandar2026,4.7,No,
+makandar2026,4.8,Unclear,GRIM/GRIMMER uninformative at n = 50; all percentages consistent.
+makandar2026,4.9,Yes,Hyperkalaemia 0/50 vs 3/50: printed p = 0.04; recomputed 0.08-0.24.
+makandar2026,4.10,No,
+makandar2026,4.11,Unclear,Single publication; no other reports to compare.
+makandar2026,D4,Some concerns,Hyperkalaemia p-value can't be reproduced.
+makandar2026,Overall,Serious concerns,"No ethical documentation, no registry, unusual p values."
+marsch2011,1.1,No,
+marsch2011,1.2,No,
+marsch2011,1.3,No,
+marsch2011,D1,No concerns,All checks in this domain answered No.
+marsch2011,2.1,No,
+marsch2011,2.2,No,
+marsch2011,2.3,No,
+marsch2011,2.4,No,
+marsch2011,2.5,No,
+marsch2011,D2,No concerns,All checks in this domain answered No.
+marsch2011,3.1,No,
+marsch2011,3.2,No,
+marsch2011,D3,No concerns,All checks in this domain answered No.
+marsch2011,4.1,No,
+marsch2011,4.2,No,
+marsch2011,4.3,No,
+marsch2011,4.4,Yes,Primary outcome p does not reproduce; failed first attempt: p = 1.0 in the abstract and 0.4 in the text (recomputed 0.61-0.71).
+marsch2011,4.5,No,
+marsch2011,4.6,No,
+marsch2011,4.7,No,
+marsch2011,4.8,No,
+marsch2011,4.9,Yes,P values nor reproduce for primary analysis
+marsch2011,4.10,Yes,Cohort sex split doesn't match
+marsch2011,4.11,No,
+marsch2011,D4,Some concerns,Primary outcome p-value doesn't reproduce; abstract and text p-values disagree; registry-cohort sex split doesn't add up.
+marsch2011,Overall,Some concerns,Cohort sex split doesn't match; can't reproduce p values
+persa2019,1.1,No,
+persa2019,1.2,No,
+persa2019,1.3,No,
+persa2019,D1,No concerns,All checks in this domain answered No.
+persa2019,2.1,No,
+persa2019,2.2,Yes,"Registered December 2015, two years after recruitment began (December 2013)."
+persa2019,2.3,Yes,Registry primary outcome is vocal cord visualisation; the report's is overall intubating conditions. Registry target 60 vs 30 randomised.
+persa2019,2.4,No,
+persa2019,2.5,No,
+persa2019,D2,Serious concerns,Registered after enrollment start; primary endpoint differs on registry than in paper
+persa2019,3.1,,
+persa2019,3.2,,
+persa2019,D3,,
+persa2019,4.1,,
+persa2019,4.2,,
+persa2019,4.3,,
+persa2019,4.4,,
+persa2019,4.5,,
+persa2019,4.6,,
+persa2019,4.7,,
+persa2019,4.8,,
+persa2019,4.9,,
+persa2019,4.10,,
+persa2019,4.11,,
+persa2019,D4,,
+persa2019,Overall,Serious concerns,Registered after enrollment start; primary endpoint differs on registry than in paper
+sluga2005,1.1,No,
+sluga2005,1.2,No,
+sluga2005,1.3,No,
+sluga2005,D1,No concerns,All checks in this domain answered No.
+sluga2005,2.1,No,
+sluga2005,2.2,Yes,Not registered (published 2005).
+sluga2005,2.3,Unclear,No registration to compare with.
+sluga2005,2.4,No,
+sluga2005,2.5,Unclear,No study dates reported; resources not described.
+sluga2005,D2,Some concerns,Not registered
+sluga2005,3.1,No,
+sluga2005,3.2,No,
+sluga2005,D3,No concerns,All checks in this domain answered No.
+sluga2005,4.1,No,
+sluga2005,4.2,No,
+sluga2005,4.3,No,
+sluga2005,4.4,No,
+sluga2005,4.5,No,
+sluga2005,4.6,No,
+sluga2005,4.7,No,
+sluga2005,4.8,Unclear,Unable to test
+sluga2005,4.9,Yes,Intubation time with vs without dessaturation cannot be replicated.
+sluga2005,4.10,No,
+sluga2005,4.11,No,
+sluga2005,D4,Some concerns,Intubation time with vs without desaturation: printed p = 0.047 can't be reproduced.
+sluga2005,Overall,Some concerns,"P values for intubation time doesn't reproduce, old study but not registered."
