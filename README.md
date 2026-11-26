@@ -19,6 +19,6 @@ records files with abstracts (identifiers are in the `screening/*_ids.csv` files
 the language models, the models' raw answers (which quote those texts) and the reviewers' workbooks. They are
 available from the corresponding author where the licences allow.
 
-Licence: to be set before this repository is made public.
+Licence: code under MIT; everything else under CC BY 4.0 (`LICENSE`).
 
 Contact: Fernando G. Zampieri, Department of Critical Care Medicine, University of Alberta.
