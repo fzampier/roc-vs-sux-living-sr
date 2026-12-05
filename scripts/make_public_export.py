@@ -9,6 +9,7 @@ working notes and the manuscript text. Any CSV with an abstract column (records.
 Usage: python3 scripts/make_public_export.py <out dir>
 """
 import csv
+import json
 import shutil
 import subprocess
 import sys
@@ -55,6 +56,32 @@ INSPECT-SR checks (`screening/inspect-sr/checks.csv`) belong to their authors an
 
 Contact: Fernando G. Zampieri, Department of Critical Care Medicine, University of Alberta.
 """
+
+# Zenodo reads this file when a GitHub release is made: the six authors in title-page order, each with the first
+# affiliation on the title page.
+UOFA = "Department of Critical Care Medicine, University of Alberta, Edmonton, Alberta, Canada"
+ZENODO = {
+    "title": "Rocuronium versus succinylcholine for emergency tracheal intubation in acutely ill adults: "
+             "living systematic review and Bayesian meta-analysis (protocol, data and code)",
+    "upload_type": "dataset",
+    "description": "Public deposit of the first version of the living systematic review (PROSPERO CRD420261527371): "
+                   "protocol, search strategies, screening decisions, extracted data, risk-of-bias and GRADE "
+                   "judgements, prompts and analysis code.",
+    "creators": [
+        {"name": "Fong, Sunny", "affiliation": UOFA},
+        {"name": "DeMasi, Stephanie C.", "affiliation": "Department of Emergency Medicine, Vanderbilt University "
+                                                        "Medical Center, Nashville, Tennessee, United States"},
+        {"name": "Rosa, Regis G.", "affiliation": "Internal Medicine Department, Hospital Moinhos de Vento, Porto "
+                                                  "Alegre, Brazil"},
+        {"name": "Semler, Matthew W.", "affiliation": "Vanderbilt Institute for Clinical and Translational Research, "
+                                                      "Vanderbilt University Medical Center, Nashville, Tennessee, "
+                                                      "United States"},
+        {"name": "Bagshaw, Sean M.", "affiliation": UOFA},
+        {"name": "Zampieri, Fernando G.", "affiliation": UOFA},
+    ],
+    "license": "cc-by-4.0",
+    "keywords": ["rocuronium", "succinylcholine", "rapid sequence intubation", "systematic review", "meta-analysis"],
+}
 
 # FGZ 2026-12-04: every co-author has confirmed, so the copyright line names all six authors.
 LICENSE = """Code (the .py and .R files): MIT License
@@ -134,6 +161,7 @@ def main(out):
             shutil.copyfile(ROOT / rel, out / rel)
     (out / "README.md").write_text(README, encoding="utf-8")
     (out / "LICENSE").write_text(LICENSE, encoding="utf-8")
+    (out / ".zenodo.json").write_text(json.dumps(ZENODO, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     (out / ".gitignore").write_text("__pycache__/\n.DS_Store\n", encoding="utf-8")
     # leak check: no column of abstracts, no stray PDF or workbook
     for path in out.rglob("*"):

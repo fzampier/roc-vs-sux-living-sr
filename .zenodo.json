@@ -1,0 +1,39 @@
+{
+ "title": "Rocuronium versus succinylcholine for emergency tracheal intubation in acutely ill adults: living systematic review and Bayesian meta-analysis (protocol, data and code)",
+ "upload_type": "dataset",
+ "description": "Public deposit of the first version of the living systematic review (PROSPERO CRD420261527371): protocol, search strategies, screening decisions, extracted data, risk-of-bias and GRADE judgements, prompts and analysis code.",
+ "creators": [
+  {
+   "name": "Fong, Sunny",
+   "affiliation": "Department of Critical Care Medicine, University of Alberta, Edmonton, Alberta, Canada"
+  },
+  {
+   "name": "DeMasi, Stephanie C.",
+   "affiliation": "Department of Emergency Medicine, Vanderbilt University Medical Center, Nashville, Tennessee, United States"
+  },
+  {
+   "name": "Rosa, Regis G.",
+   "affiliation": "Internal Medicine Department, Hospital Moinhos de Vento, Porto Alegre, Brazil"
+  },
+  {
+   "name": "Semler, Matthew W.",
+   "affiliation": "Vanderbilt Institute for Clinical and Translational Research, Vanderbilt University Medical Center, Nashville, Tennessee, United States"
+  },
+  {
+   "name": "Bagshaw, Sean M.",
+   "affiliation": "Department of Critical Care Medicine, University of Alberta, Edmonton, Alberta, Canada"
+  },
+  {
+   "name": "Zampieri, Fernando G.",
+   "affiliation": "Department of Critical Care Medicine, University of Alberta, Edmonton, Alberta, Canada"
+  }
+ ],
+ "license": "cc-by-4.0",
+ "keywords": [
+  "rocuronium",
+  "succinylcholine",
+  "rapid sequence intubation",
+  "systematic review",
+  "meta-analysis"
+ ]
+}
