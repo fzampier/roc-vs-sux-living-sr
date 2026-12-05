@@ -50,6 +50,14 @@ DIRECTIONS = {"roc_vs_sux": "adjusted", "sux_vs_roc": "adjusted_inverted"}
 # FGZ 2026-10-25: non-randomised estimates kept with a flag on their comparator
 NRS_FLAGS = {("fuller2022", "awareness"): "Fuller 2022: comparator is no rocuronium in the ED (mostly "
                                           "succinylcholine), kept and flagged (FGZ 2026-10-25)"}
+# FGZ 2026-12-04: Fuller 2022's awareness counts are those of the contrast its odds ratios describe, any rocuronium
+# in the ED vs none (12/230 vs 1/158, report p. 7), not the agents at intubation (10/217 vs 3/155, its Table 2),
+# which stay in verified.csv as extracted
+NRS_COUNTS = {("fuller2022", "awareness"): {"rocuronium": "12/230", "succinylcholine": "1/158"}}
+NRS_COUNTS_NOTE = {("fuller2022", "awareness"): "counts are any rocuronium in the ED vs none; by agent at "
+                                                "intubation 10/217 vs 3/155"}
+# a result that is an inference, not a measurement of the outcome (FGZ 2026-12-04: named apart in the main text)
+NRS_INFERRED = {("billups2019", "awareness"): "inferred the risk of wakeful paralysis from the timing of sedation"}
 ILLUSTRATIVE_BELOW = 5
 ONE_TRIAL = "one trial: the trial's own estimate (tau = 0; FGZ 2026-10-25)"
 # FGZ 2026-10-25: outcomes measured over clearly different windows are not pooled (protocol); reported beside
@@ -439,7 +447,10 @@ def narrative(verified_rows, studies_rows, rob_rows):
                 continue
             counts = {a: "%s/%s" % (get("counts/%s/events" % a)[0], get("counts/%s/total" % a)[0])
                       if get("counts/%s/total" % a)[0] else "" for a in AGENTS}
+            counts = NRS_COUNTS.get((study, outcome), counts)
             estimates, notes = _reported_estimates(get)
+            if (study, outcome) in NRS_COUNTS_NOTE:
+                notes = "; ".join(x for x in (notes, NRS_COUNTS_NOTE[(study, outcome)]) if x)
             if not any(counts.values()) and not estimates:
                 unlisted.append((study, outcome))
                 continue
@@ -459,7 +470,7 @@ def narrative_text(rows, unlisted):
              "`screening/rob/judgements.csv` (plan `docs/superpowers/plans/2026-10-25-synthesis.md`, Task 5).", "",
              "- Every result here is counts-only or at Critical risk of bias; none is pooled (protocol, Data synthesis).",
              "- Counts are crude events/total, as the study reports them. Estimates are as reported, including their "
-             "direction; a note gives the comparison where it differs from the counts.", ""]
+             "direction; a note gives the comparison where it is not rocuronium vs succinylcholine at intubation.", ""]
     for outcome in OUTCOMES:
         own = [r for r in rows if r["outcome"] == outcome]
         if not own:

@@ -9,7 +9,9 @@ repo's outputs, never typed by hand.
   to manuscript/<doc>.docx with embedded figures (references from manuscript/references.json, Vancouver). It fails
   on an unknown token or a missing include.
 - Includes: <!-- include: path --> (a generated Markdown output, its title and build note dropped, headings one level
-  down), <!-- include-code: path --> (verbatim), <!-- include-table: path :: header prefix :: drop=Col;Col --> (the
+  down; with " :: notes=Col+Col;Col;..." the bullet notes after its table become footnotes marked by superscript
+  lowercase letters, the n-th entry naming the header cell(s) that carry the n-th note's letter),
+  <!-- include-code: path --> (verbatim), <!-- include-table: path :: header prefix :: drop=Col;Col --> (the
   table that starts with that header line), <!-- section-break: portrait|landscape --> (ends a Word section of that
   orientation).
 - package: manuscript/package/, every file for co-authors and the journal: the three Word files and each figure as a
@@ -113,6 +115,10 @@ def values():
         if len(own) == 2:
             put("arms.%s.%s" % (study, outcome), "%s vs %s" % (own["rocuronium"], own["succinylcholine"]),
                 "analysis/data/rct_arms.csv (itt)")
+            for agent, counts in own.items():  # events/total (percentage), one decimal (Semler 2026-12-01)
+                events, total = (int(x) for x in counts.split("/"))
+                put("armspct.%s.%s.%s" % (study, outcome, agent), "%s (%.1f%%)" % (counts, 100.0 * events / total),
+                    "analysis/data/rct_arms.csv (itt)")
     # GRADE: FGZ's final judgements and the bodies' size
     for r in read_csv(grade.GRADE / "judgements.csv"):
         if r["domain"] in ("certainty", "statement"):
@@ -150,7 +156,7 @@ def values():
     serious = [r for r in read_csv(ROOT / "screening/inspect-sr/judgements.csv")
                if r["kind"] == "overall" and r["response"] == "Serious concerns"]
     rows = ["| Trial | Basis | Statistics recomputed for the assessors (no judgement) |", "|---|---|---|"]
-    rows += ["| %s | Assessment by the first and senior authors, consensus | Overall: serious concerns |"
+    rows += ["| %s | Assessment by the first and senior authors, consensus (table above) | \u2014 |"
              % reporting.name(r["study"])
              for r in serious]
     rows += ["| %s | Rule for unregistered trials (published %s, journal not indexed in MEDLINE, no registration) | %s |"
@@ -175,7 +181,7 @@ def values():
             continue
         for part in r["counts"].split("; "):
             study, counts = part.split(" ", 1)
-            put("nrs.%s.%s.counts" % (r["outcome"], study), counts, "analysis/grade/inputs.csv counts")
+            put("nrs.%s.%s.counts" % (r["outcome"], study), _sep(counts), "analysis/grade/inputs.csv counts")
         for m in re.finditer(r"(\w+): adjusted (OR [\d.]+ \([\d.]+ to [\d.]+\))", r["estimates"]):
             put("nrs.%s.%s.adjusted" % (r["outcome"], m.group(1)), m.group(2), "analysis/grade/inputs.csv estimates")
     # doses and trustworthiness of the randomised trials
@@ -213,12 +219,41 @@ def _page(landscape):
     return '<w:pgSz w:w="%d" w:h="%d"%s/>' % (w, h, ' w:orient="landscape"' if landscape else "") + MARGIN
 
 
-def _included_markdown(path):
-    """A generated Markdown output without its title and build note, headings one level down."""
+def _lettered_notes(path, text, notes):
+    """CCR table style: the bullet notes after the table become footnotes marked by superscript lowercase letters
+    (FGZ 2026-12-03). notes holds one entry per bullet, in order: the header cell(s) its letter goes on, joined by
+    '+'. Letters follow the order of the marked cells across the header row; the footnotes are listed in letter
+    order, one paragraph each."""
+    lines = text.split("\n")
+    head = next((i for i, l in enumerate(lines) if l.startswith("|")), None)
+    bullets = [i for i, l in enumerate(lines) if l.startswith("- ")]
+    if head is None or len(bullets) != len(notes) or bullets != list(range(bullets[0], bullets[0] + len(bullets))):
+        raise ScreeningError("%s: %d notes given for %s bullet notes after the table" % (
+            path, len(notes), len(bullets) if head is not None else "no table and"))
+    cells = [c.strip() for c in lines[head].strip().strip("|").split("|")]
+    targets = [n.split("+") for n in notes]
+    unknown = sorted({c for t in targets for c in t} - set(cells))
+    if unknown:
+        raise ScreeningError("%s: no column(s) %s" % (path, unknown))
+    letter = {}
+    for c in cells:
+        for i, t in enumerate(targets):
+            if c in t and i not in letter:
+                letter[i] = "abcdefghijklmnopqrstuvwxyz"[len(letter)]
+    marks = {c: ",".join(sorted(letter[i] for i, t in enumerate(targets) if c in t)) for c in cells}
+    lines[head] = "| %s |" % " | ".join("%s^%s^" % (c, marks[c]) if marks[c] else c for c in cells)
+    footnotes = "\n\n".join("^%s^ %s" % (letter[i], lines[bullets[i]][2:]) for i in sorted(letter, key=letter.get))
+    return "\n".join(lines[:bullets[0]] + [footnotes] + lines[bullets[-1] + 1:])
+
+
+def _included_markdown(path, notes=None):
+    """A generated Markdown output without its title and build note, headings one level down; notes: see
+    _lettered_notes."""
     paragraphs = Path(ROOT / path).read_text(encoding="utf-8").strip().split("\n\n")
     kept = [p for p in paragraphs if not p.startswith("# ")
             and not re.search(r"(Built|Generated) by", p)]
-    return re.sub(r"^(#+) ", r"#\1 ", "\n\n".join(kept), flags=re.M)
+    text = re.sub(r"^(#+) ", r"#\1 ", "\n\n".join(kept), flags=re.M)
+    return _lettered_notes(path, text, notes) if notes else text
 
 
 def _included_table(path, header, drop=()):
@@ -243,7 +278,9 @@ def expand(text):
     def one(m):
         kind, arg = m.group(1), m.group(2).strip()
         if kind == "include":
-            return _included_markdown(arg)
+            parts = [x.strip() for x in arg.split(" :: ")]
+            options = dict(p.split("=", 1) for p in parts[1:])
+            return _included_markdown(parts[0], options["notes"].split(";") if "notes" in options else None)
         if kind == "include-code":
             lines = Path(ROOT / arg).read_text(encoding="utf-8").rstrip().splitlines()
             return "```\n%s\n```" % "\n".join(l for l in lines if not l.startswith("# "))
@@ -280,7 +317,8 @@ def _set_style(styles, style_id, ppr=None, rpr=None):
 
 def _styles(styles, size, line):
     """Times New Roman everywhere, the base size and line spacing, no space around paragraphs, black headings,
-    single-spaced 9-point tables."""
+    9-point tables at the document's line spacing (double in the manuscript, as CCR asks; single in the
+    supplements)."""
     styles = re.sub(r"<w:rFonts [^>]*/>", TNR, styles)
     styles = re.sub(r"(<w:rPrDefault>\s*<w:rPr>.*?)<w:sz w:val=\"\d+\" />\s*<w:szCs w:val=\"\d+\" />",
                     r'\1<w:sz w:val="%d" /><w:szCs w:val="%d" />' % (size, size), styles, flags=re.S)
@@ -290,7 +328,9 @@ def _styles(styles, size, line):
     flat = '<w:spacing w:before="0" w:after="0" />'
     for sid in ("BodyText", "FirstParagraph", "Bibliography"):
         styles = _set_style(styles, sid, ppr=flat)
-    styles = _set_style(styles, "Compact", ppr='<w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto" />')
+    # table cells (and tight lists) use Compact: the manuscript's tables are double-spaced (CCR; FGZ 2026-12-03)
+    styles = _set_style(styles, "Compact", ppr='<w:spacing w:before="0" w:after="0" w:line="%d" w:lineRule="auto" />'
+                        % line)
     # Word multiplies a line that holds an inline picture by the line spacing, so a double-spaced figure
     # paragraph is twice the picture's height and breaks the page (FGZ 2026-11-25); LibreOffice does not.
     single = '<w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto" />'
@@ -367,6 +407,20 @@ def _minus(text):
     return re.sub(r"(?<![\w-])-(?=\d)", "\u2212", text)
 
 
+def _sep(text):
+    """Thousands separators in the counts of a cell (1/14675 -> 1/14,675)."""
+    return re.sub(r"\d{4,}", lambda m: "{:,}".format(int(m.group(0))), text)
+
+
+# Fuller 2022's reported odds ratios compare rocuronium with no rocuronium in the ED (verified.csv notes, FGZ
+# 2026-10-25: kept as rocuronium vs succinylcholine and flagged); FGZ 2026-12-04: its counts in the tables are
+# those of that contrast (synthesis.NRS_COUNTS)
+COMPARATOR = {"fuller2022": "counts and odds ratios compare any rocuronium in the emergency department with none "
+                            "(mostly succinylcholine); by agent at intubation 10/217 vs 3/155"}
+# GRADE level for a non-randomised body by its ROBINS-I level (GRADE plan ruling 9)
+ROBINS_LEVELS = {"-2": "two", "-3": "three"}
+
+
 def esm_tables():
     """{token: (Markdown table, source)} for ESM 1: trial counts, randomised analyses, non-randomised results and
     the GRADE evidence profiles."""
@@ -404,7 +458,8 @@ def esm_tables():
                 if f["reml_hk_or"]:
                     cell += "; REML, Hartung\u2013Knapp %s" % synthesis._interval(f["reml_hk_or"], f["reml_hk_low"],
                                                                                 f["reml_hk_high"], 2)
-                row = ["7. Frequentist", names, cell, "\u2014", "\u2014", "\u2014", "\u2014"]
+                row = ["7. Frequentist (95% confidence intervals)", names, cell, "\u2014", "\u2014", "\u2014",
+                       "\u2014"]
             else:
                 r = results[a["analysis"]]
                 benefit, harm = grade.probabilities(o, r)
@@ -420,10 +475,14 @@ def esm_tables():
             "|%s|" % "|".join("-" * w for w in (11, 9, 7, 7, 16, 7, 30))]
     last = None
     for r in narrative:
+        if r["study"] in COMPARATOR:
+            r = dict(r, estimates="%s; %s" % (r["estimates"].replace(", rocuronium vs succinylcholine", ""),
+                                              COMPARATOR[r["study"]]))
         rows.append("| %s | %s | %s | %s | %s | %s | %s |" % (
             synthesis.TITLES[r["outcome"]] if r["outcome"] != last else "", reporting.name(r["study"]),
-            r["rocuronium"] or "\u2014", r["succinylcholine"] or "\u2014", _minus(r["estimates"]) or "\u2014",
-            r["rob"], r["definition"].replace("|", "/") or "\u2014"))
+            _sep(r["rocuronium"]) or "\u2014", _sep(r["succinylcholine"]) or "\u2014",
+            _minus(r["estimates"]) or "\u2014", r["rob"],
+            r["definition"].replace("|", "/").replace("paralyzed", "paralysed") or "\u2014"))
         last = r["outcome"]
     out["table.nrs"] = ("\n".join(rows), "screening/extraction/verified.csv via synthesis.narrative")
     inputs = {(r["outcome"], r["body"]): r for r in read_csv(grade.GRADE / "inputs.csv")}
@@ -450,7 +509,10 @@ def esm_tables():
             else:
                 why = _clean(own[d]["draft_reason"] if own[d]["final_reason"].endswith(grade.ACCEPTED)
                              else own[d]["final_reason"])
-            reasons.append("%s: %s" % (d.replace("_", " ").capitalize(), why.rstrip(".")))
+            name = d.replace("_", " ").capitalize()
+            if d == "risk_of_bias" and body == "non_randomised":
+                name = "Risk of bias (ROBINS-I), rated down %s levels" % ROBINS_LEVELS[own[d]["final"]]
+            reasons.append("%s: %s" % (name, why.rstrip(".")))
         n = len(r["studies"].split(";"))
         rows.append("| %s | %s | %s | %s | %s |" % (
             synthesis.TITLES[o], label, "%s (%s)" % (n, "{:,}".format(int(r["participants"]))),
@@ -473,7 +535,7 @@ def fill(text, vals):
 def bare_numbers(text, section="Results"):
     """Digits written by hand in a section (outside tokens), for review: a number in the Results should come from a
     token."""
-    m = re.search(r"^## %s\n(.*?)(?=^## |\Z)" % section, text, re.S | re.M)
+    m = re.search(r"^## %s\n(.*?)(?=^## |\Z)" % section, text, re.S | re.M | re.I)  # headings may be in capitals
     body = TOKEN.sub("", m.group(1)) if m else ""
     body = re.sub(r"\[@[^\]]*\]", "", body)
     return sorted(set(re.findall(r"(?<![\w.])\d[\d,.]*", body)))
@@ -495,17 +557,29 @@ def _column_widths(rows, grid, total, char=92, pad=130):
     return [int(w) for w in widths]
 
 
+def _text_width(xml):
+    """Text width, in twips, of the first section in xml: page width minus that section's left and right margins,
+    so tables stay inside the margins (until 2026-12-03 a fixed 2 cm a side was taken off, against margins of
+    2.5 cm, and tables ran about 1 cm into the right margin)."""
+    sect = re.search(r"<w:sectPr\b.*?</w:sectPr>", xml, re.S)
+    if not sect:
+        return None
+    width = re.search(r'<w:pgSz [^>]*w:w="(\d+)"', sect.group(0))
+    margins = [re.search(r'<w:pgMar [^>]*w:%s="(\d+)"' % side, sect.group(0)) for side in ("left", "right")]
+    return int(width.group(1)) - sum(int(m.group(1)) for m in margins)
+
+
 def fit_tables(path):
-    """Give every table explicit widths that fill its page. pandoc writes a narrow column grid and no cell widths,
-    which LibreOffice stretches to the page but Word does not (FGZ 2026-11-25: tables 'messed up' in Word)."""
+    """Give every table explicit widths that fill its section's text width. pandoc writes a narrow column grid and
+    no cell widths, which LibreOffice stretches to the page but Word does not (FGZ 2026-11-25: tables 'messed up'
+    in Word)."""
     source = zipfile.ZipFile(path)
     items = [(i, source.read(i.filename)) for i in source.infolist()]
     source.close()
     xml = dict((i.filename, c) for i, c in items)["word/document.xml"].decode()
 
     def one(m):
-        after = re.search(r'<w:pgSz [^>]*w:w="(\d+)"', xml[m.end():]) or re.search(r'<w:pgSz [^>]*w:w="(\d+)"', xml)
-        total = int(after.group(1)) - 2 * 1134
+        total = _text_width(xml[m.end():]) or _text_width(xml)
         rows = [["".join(re.findall(r"<w:t[ >][^<]*", c)) for c in re.findall(r"<w:tc>.*?</w:tc>", r, re.S)]
                 for r in re.findall(r"<w:tr>.*?</w:tr>", m.group(0), re.S)]
         rows = [[re.sub(r"<w:t[^>]*>", "", c) for c in r] for r in rows]
@@ -527,6 +601,23 @@ def fit_tables(path):
             out.writestr(item, xml.encode() if item.filename == "word/document.xml" else content)
 
 
+def scrub(path):
+    """Take out of a built Word file what a journal should not get: the local path of the citation style (pandoc's
+    custom properties), repository paths as picture descriptions, and affiliation numbers in the author field."""
+    with zipfile.ZipFile(path) as source:
+        items = [(i, source.read(i.filename)) for i in source.infolist()]
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as out:
+        for item, content in items:
+            if item.filename == "docProps/custom.xml":
+                content = re.sub(r"<property [^>]*>.*?</property>", "", content.decode(), flags=re.S).encode()
+            elif item.filename == "docProps/core.xml":
+                content = re.sub(r"<dc:creator>(.*?)</dc:creator>", lambda m: "<dc:creator>%s</dc:creator>"
+                                 % re.sub(r"(?<=[A-Za-z])\d+(?:,\d+)*", "", m.group(1)), content.decode()).encode()
+            elif item.filename == "word/document.xml":
+                content = re.sub(r'descr="[^"]*/figures/[^"]*"', 'descr=""', content.decode()).encode()
+            out.writestr(item, content)
+
+
 def build(source_dir=MANUSCRIPT, out_dir=MANUSCRIPT, docx=True):
     """Build every document in DOCS; returns {name: filled Markdown path}."""
     vals = values()
@@ -538,7 +629,8 @@ def build(source_dir=MANUSCRIPT, out_dir=MANUSCRIPT, docx=True):
         used |= set(TOKEN.findall(raw))
         filled[name] = build_dir / ("%s.md" % name)
         # the journal wants superscript citation numbers: no space between the word and the citation
-        filled[name].write_text(re.sub(r" (\[@[^\]\n]+\])", r"\1", fill(raw, vals)), encoding="utf-8")
+        text = re.sub(r" (\[@[^\]\n]+\])", r"\1", fill(raw, vals))
+        filled[name].write_text(text.replace("SpO2", "SpO~2~"), encoding="utf-8")
         if docx:
             cmd = ["pandoc", str(filled[name]), "-o", str(Path(out_dir) / ("%s.docx" % name)), "--resource-path",
                    str(ROOT), "--reference-doc", str(reference_docx(build_dir / ("reference_%s.docx" % name),
@@ -548,6 +640,7 @@ def build(source_dir=MANUSCRIPT, out_dir=MANUSCRIPT, docx=True):
                 cmd += ["--citeproc", "--bibliography", str(refs), "--csl", str(MANUSCRIPT / "ccr.csl")]
             subprocess.run(cmd, check=True)
             fit_tables(Path(out_dir) / ("%s.docx" % name))
+            scrub(Path(out_dir) / ("%s.docx" % name))
     write_csv(build_dir / "tokens.csv", ["token", "value", "source"],
               [{"token": t, "value": vals[t][0], "source": vals[t][1]} for t in sorted(used)])
     return filled
@@ -556,8 +649,11 @@ def build(source_dir=MANUSCRIPT, out_dir=MANUSCRIPT, docx=True):
 PACKAGE = (("manuscript.docx", "NMB-RSI_manuscript.docx"), ("esm1.docx", "NMB-RSI_ESM1.docx"),
            ("esm2.docx", "NMB-RSI_ESM2_AI-use.docx"))
 FIGURES = (("prisma.pdf", "Figure1_PRISMA_flow.pdf"), ("prisma.png", "Figure1_PRISMA_flow.png"),
+           ("forest_primary.pdf", "Figure2_first-attempt_success.pdf"),
            ("forest_primary.png", "Figure2_first-attempt_success.png"),
+           ("forest_secondary.pdf", "Figure3_secondary_outcomes.pdf"),
            ("forest_secondary.png", "Figure3_secondary_outcomes.png"),
+           ("benefit_harm.pdf", "Figure4_probability_of_important_difference.pdf"),
            ("benefit_harm.png", "Figure4_probability_of_important_difference.png"),
            ("rob2.pdf", "ESM1_FigureS1_RoB2.pdf"), ("robins.pdf", "ESM1_FigureS2_ROBINS-I.pdf"))
 

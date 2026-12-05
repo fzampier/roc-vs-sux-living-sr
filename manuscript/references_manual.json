@@ -45,6 +45,7 @@
    }
   ],
   "container-title": "Journal of Statistical Software",
+  "container-title-short": "J Stat Softw",
   "volume": "80",
   "issue": "1",
   "issued": {
@@ -74,9 +75,10 @@
   }
  },
  {
-  "type": "journal-article",
-  "title": "Comparison of Rocuronium and Succinylcholine for First‐Attempt Intubation Success in the Emergency Department",
+  "type": "article-journal",
+  "title": "Comparison of Rocuronium and Succinylcholine for First-Attempt Intubation Success in the Emergency Department",
   "container-title": "Journal of Clinical Pharmacy and Therapeutics",
+  "container-title-short": "J Clin Pharm Ther",
   "author": [
    {
     "ORCID": "https://orcid.org/0000-0001-5306-0072",
@@ -162,5 +164,164 @@
   "issue": "1",
   "id": "wang2024",
   "page": "5581626"
+ },
+ {
+  "id": "raise2026",
+  "type": "report",
+  "title": "Responsible use of AI in evidence SynthEsis (RAISE 2026)",
+  "author": [
+   {
+    "family": "Thomas",
+    "given": "James"
+   },
+   {
+    "family": "Hair",
+    "given": "Kaitlyn"
+   },
+   {
+    "family": "Noel-Storr",
+    "given": "Anna"
+   },
+   {
+    "family": "Aromataris",
+    "given": "Edoardo"
+   },
+   {
+    "family": "Askie",
+    "given": "Lisa"
+   },
+   {
+    "family": "Berg",
+    "given": "Rigmor C"
+   },
+   {
+    "family": "Chi",
+    "given": "Yuan"
+   },
+   {
+    "family": "Clark",
+    "given": "Justin"
+   },
+   {
+    "family": "Devane",
+    "given": "Declan"
+   },
+   {
+    "family": "McFarlane",
+    "given": "Emma"
+   },
+   {
+    "family": "Fletcher",
+    "given": "Isabel"
+   },
+   {
+    "family": "Gartlehner",
+    "given": "Gerald"
+   },
+   {
+    "family": "Goretzko",
+    "given": "Jonas"
+   },
+   {
+    "family": "Haddaway",
+    "given": "Neal"
+   },
+   {
+    "family": "Hajji",
+    "given": "Raouf"
+   },
+   {
+    "family": "Jemioło",
+    "given": "Paweł"
+   },
+   {
+    "family": "Jordan",
+    "given": "Zoe"
+   },
+   {
+    "family": "Karpusheff",
+    "given": "Justine"
+   },
+   {
+    "family": "Kempner",
+    "given": "Isabel"
+   },
+   {
+    "family": "Kusa",
+    "given": "Wojciech"
+   },
+   {
+    "family": "Lenkewitz",
+    "given": "Claudia"
+   },
+   {
+    "family": "Macura",
+    "given": "Biljana"
+   },
+   {
+    "family": "Mahlanza-Langer",
+    "given": "Laurenz"
+   },
+   {
+    "family": "Marshall",
+    "given": "Iain J"
+   },
+   {
+    "family": "Meerpohl",
+    "given": "Joerg J"
+   },
+   {
+    "family": "Mheissen",
+    "given": "Samer"
+   },
+   {
+    "family": "Minx",
+    "given": "Jan C"
+   },
+   {
+    "family": "Moy",
+    "given": "Will"
+   },
+   {
+    "family": "Rooney",
+    "given": "Andrew A"
+   },
+   {
+    "family": "Saran",
+    "given": "Ashrita"
+   },
+   {
+    "family": "Snilstveit",
+    "given": "Birte"
+   },
+   {
+    "family": "Spijker",
+    "given": "Rene"
+   },
+   {
+    "family": "Spring",
+    "given": "Marion"
+   },
+   {
+    "family": "Walker",
+    "given": "Vickie R"
+   },
+   {
+    "family": "Flemyng",
+    "given": "Ella"
+   }
+  ],
+  "genre": "Version 4, draft for consultation and revision",
+  "publisher": "Open Science Framework",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     23
+    ]
+   ]
+  },
+  "DOI": "10.17605/OSF.IO/FWAUD"
  }
 ]

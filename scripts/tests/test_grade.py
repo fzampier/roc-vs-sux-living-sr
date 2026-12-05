@@ -322,10 +322,16 @@ class Report(unittest.TestCase):
 
     def test_comments(self):
         awareness = self.sof_rows[7]
-        self.assertTrue(awareness["comments"].endswith("All three studies point towards more awareness with "
-                                                       "rocuronium."))
-        self.assertIn("Fuller 2022: comparator is no rocuronium in the ED (mostly succinylcholine).",
+        self.assertTrue(awareness["comments"].endswith("Both studies that measured awareness point towards more "
+                                                       "awareness with rocuronium."))
+        # FGZ 2026-12-04: Billups 2019 inferred the risk; Fuller 2022's counts are those of its odds ratios
+        self.assertIn("79 events in the 2 studies that measured the outcome. Crude counts, rocuronium vs "
+                      "succinylcholine: Driver 2023 40/495 vs 26/391; Fuller 2022 12/230 vs 1/158.",
                       awareness["comments"])
+        self.assertIn("Billups 2019 inferred the risk of wakeful paralysis from the timing of sedation "
+                      "(33/38 vs 0/64).", awareness["comments"])
+        self.assertIn("Fuller 2022: counts and odds ratios compare any rocuronium in the emergency department with "
+                      "none (mostly succinylcholine).", awareness["comments"])
         self.assertIn("Adjusted: Driver 2023 OR 1.22 (0.73 to 2.05); Fuller 2022 OR 7.22 (1.39 to 37.58).",
                       awareness["comments"])
         self.assertIn("CURASMUR 6/610 vs 3/616: prehospital deaths only", self.sof_rows[1]["comments"])

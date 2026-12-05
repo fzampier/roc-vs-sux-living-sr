@@ -321,8 +321,9 @@ class RealData(unittest.TestCase):
         self.assertEqual((billups["rocuronium"], billups["succinylcholine"], billups["rob"]), ("33/38", "0/64", "Critical"))
         self.assertIn("Inferred risk of wakeful paralysis", billups["definition"])
         fuller = by_key[("fuller2022", "awareness")]
-        self.assertEqual((fuller["rocuronium"], fuller["succinylcholine"]), ("10/217", "3/155"))
-        self.assertIn("12/230 vs 1/158", fuller["note"])
+        # FGZ 2026-12-04: the counts of the contrast the odds ratios describe; the extraction keeps Table 2's
+        self.assertEqual((fuller["rocuronium"], fuller["succinylcholine"]), ("12/230", "1/158"))
+        self.assertIn("by agent at intubation 10/217 vs 3/155", fuller["note"])
         self.assertIn("adjusted OR 7.22 (1.39 to 37.58)", fuller["estimates"])
         self.assertEqual(unlisted, [("groth2018", "bradycardia_arrhythmia")])
 

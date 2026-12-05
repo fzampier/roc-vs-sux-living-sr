@@ -1,7 +1,7 @@
 # Rocuronium versus succinylcholine for emergency tracheal intubation in acutely ill adults
 
 Living systematic review and Bayesian meta-analysis. PROSPERO CRD420261527371. This is the public deposit of the
-first (baseline) version: protocol, search strategies, screening decisions, extracted data, risk-of-bias and GRADE
+first version: protocol, search strategies, screening decisions, extracted data, risk-of-bias and GRADE
 judgements, prompts and analysis code.
 
 | Path | Contents |
@@ -17,8 +17,11 @@ judgements, prompts and analysis code.
 Not included, for copyright and licence reasons: the full texts of the studies, the database exports and the
 records files with abstracts (identifiers are in the `screening/*_ids.csv` files), the text layers and page images sent to
 the language models, the models' raw answers (which quote those texts) and the reviewers' workbooks. They are
-available from the corresponding author where the licences allow.
+available from the corresponding author where the licences allow. Because those files are absent, seven of the
+tests in `scripts/tests/` cannot run here; the others pass (`python3 -m unittest discover -s scripts/tests`).
 
-Licence: code under MIT; everything else under CC BY 4.0 (`LICENSE`).
+Licence: code under MIT; everything else under CC BY 4.0 (`LICENSE`), except text taken from the assessment tools:
+the signalling questions and guidance of RoB 2 and ROBINS-I V2 (`screening/prompts/rob-*/questions.csv`) and the
+INSPECT-SR checks (`screening/inspect-sr/checks.csv`) belong to their authors and stay under their own licences.
 
 Contact: Fernando G. Zampieri, Department of Critical Care Medicine, University of Alberta.

@@ -460,12 +460,29 @@ def sof_rows(input_rows, judged):
                     comments.append("%s." % _strip_ruling(_names(row["beside"])))
             elif row["studies"]:
                 cells["or"] = cells["rd"] = "not pooled"
-                comments.append("%s events. Crude counts, rocuronium vs succinylcholine: %s."
-                                % (row["events"], _names(row["counts"])))
+                # a study that inferred the outcome is named apart from those that measured it (FGZ 2026-12-04)
+                inferred = [s for s in row["studies"].split(";") if (s, outcome) in synthesis.NRS_INFERRED]
+                parts = {p.split(" ", 1)[0]: p for p in row["counts"].split("; ")}
+                measured = [p for s, p in parts.items() if s not in inferred]
+                if inferred:
+                    events = sum(int(c.split("/")[0]) for p in measured for c in p.split(" ", 1)[1].split(" vs ")
+                                 if "/" in c)
+                    comments.append("%d events in the %d studies that measured the outcome. Crude counts, rocuronium "
+                                    "vs succinylcholine: %s." % (events, len(measured), _names("; ".join(measured))))
+                else:
+                    comments.append("%s events. Crude counts, rocuronium vs succinylcholine: %s."
+                                    % (row["events"], _names(row["counts"])))
                 if _adjusted(row["estimates"]):
                     comments.append("Adjusted: %s." % _minus(_adjusted(row["estimates"])))
-                comments += [_strip_ruling(synthesis.NRS_FLAGS[(s, outcome)]).replace(", kept and flagged", "") + "."
-                             for s in row["studies"].split(";") if (s, outcome) in synthesis.NRS_FLAGS]
+                for s in row["studies"].split(";"):
+                    if (s, outcome) in synthesis.NRS_COUNTS:
+                        comments.append("%s: counts and odds ratios compare any rocuronium in the emergency "
+                                        "department with none (mostly succinylcholine)." % name(s))
+                    elif (s, outcome) in synthesis.NRS_FLAGS:
+                        comments.append(_strip_ruling(synthesis.NRS_FLAGS[(s, outcome)]).replace(
+                            ", kept and flagged", "") + ".")
+                comments += ["%s %s (%s)." % (name(s), synthesis.NRS_INFERRED[(s, outcome)],
+                                              parts[s].split(" ", 1)[1]) for s in inferred]
             if "comment" in own:
                 comments.append(own["comment"]["final"])
             cells["comments"] = " ".join(comments)
@@ -487,14 +504,13 @@ def sof_text(input_rows, judged):
     lines += ["",
               "- OR: rocuronium vs succinylcholine. Risk difference: events more or fewer per 1,000 patients given "
               "rocuronium instead of succinylcholine (for first-attempt success, more or fewer successes), rounded to "
-              "whole numbers. Posterior median and 95% credible interval of the primary Bayesian analysis; unrounded "
-              "values in ESM 1.",
-              "- Risk with succinylcholine: posterior median baseline risk from a binomial-normal model of the same "
+              "whole numbers. Posterior median and 95% credible interval of the primary Bayesian analysis.",
+              "- Risk with succinylcholine: posterior median baseline risk from a binomial\u2013normal model of the same "
               "trials' succinylcholine arms.",
               "- P(any benefit): posterior probability that rocuronium is better by any amount. P(important benefit) "
               "and P(important harm): posterior probability that the risk difference lies beyond the MID in that "
               "direction.",
-              "- Non-randomised evidence is in its own row and is not pooled (GRADE 24); counts are crude.",
+              "- Non-randomised evidence is in its own row and is not pooled; counts are crude.",
               "- Certainty: final GRADE judgements; evidence profiles in ESM 1."]
     return "\n".join(lines) + "\n"
 

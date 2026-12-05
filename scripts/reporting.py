@@ -37,7 +37,8 @@ FLAGS = {"april2018": "Units are intubation encounters.",
          "demasi2025": "Secondary analysis of two randomised trials (DEVICE, laryngoscope; PREOXI, preoxygenation); "
                        "the neuromuscular blocking agent was chosen by clinicians, not randomised.",
          "fuller2022": "Secondary analysis of a before-and-after pilot trial (ED-SED, sedation); the neuromuscular "
-                       "blocking agent was not randomised. Comparator is no rocuronium in the ED (mostly "
+                       "blocking agent was not randomised. Group sizes are by agent at intubation; the awareness "
+                       "results compare any rocuronium in the emergency department (230) with none (158, mostly "
                        "succinylcholine)."}
 # FGZ 2026-11-09: one name per country in the table, "USA" (verified.csv keeps the reports' wording)
 COUNTRY_NAMES = (("United States", "USA"),)
@@ -444,6 +445,17 @@ def characteristics(verified_rows, studies_rows, analyses_rows, narrative_rows):
     return rows
 
 
+def _dose(text):
+    """A dose cell for the table: without pointers to the source report's own tables and pages, and with en dashes
+    in ranges (verified.csv keeps the extraction's wording)."""
+    text = re.sub(r"; Table \d+, page \d+\)", ")", text).replace("(Table 1 median", "(median")
+    return re.sub(r"(?<=\d)-(?=\d)", "\u2013", text)
+
+
+def _count(text):
+    return "{:,}".format(int(text)) if text.isdigit() else text
+
+
 def characteristics_markdown(rows):
     head = ["Study", "Design", "Setting", "Country", "Period", "Sites", "Rocuronium n", "Rocuronium dose",
             "Succinylcholine n", "Succinylcholine dose", "Outcomes with results in this review", "Note"]
@@ -452,8 +464,11 @@ def characteristics_markdown(rows):
            "(cells as verified, with one name per country; n is the number analysed for trials and the group size "
            "for non-randomised studies).", "",
            "| %s |" % " | ".join(head), "|%s|" % "|".join("-" * w for w in CHAR_WIDTHS)]
+    shown = {"rocuronium_dose": _dose, "succinylcholine_dose": _dose, "rocuronium_n": _count,
+             "succinylcholine_n": _count}
     for r in rows:
-        out.append("| %s |" % " | ".join((r[f] or "—").replace("|", "/").replace("\n", " ") for f in CHAR_FIELDS))
+        out.append("| %s |" % " | ".join((shown.get(f, str)(r[f]) or "—").replace("|", "/").replace("\n", " ")
+                                         for f in CHAR_FIELDS))
     return "\n".join(out) + "\n"
 
 

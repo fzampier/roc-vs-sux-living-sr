@@ -26,7 +26,7 @@ Built by `python3 scripts/grade.py report` from `analysis/grade/inputs.csv` and 
 | Imprecision | −2 | RD −35.5 per 1,000 (−144.7 to 55.4), MID 50: point estimate trivial; the interval reaches large important harm and just passes important benefit (GRADE 34 Box 4, circumstance 3). |
 | Publication bias | not serious | No completed unpublished trial in the registries (ED-AWARENESS-2 and two CTRI 2025 trials ongoing; Bhardwaj 1999 not retrieved); no trial measured the outcome without reporting it. |
 
-**Certainty: low** (High, down two for imprecision). Rocuronium may result in little to no difference in first-attempt success.
+**Certainty: low** (High, down two for imprecision). Rocuronium may result in little to no difference in successful intubation on the first attempt.
 
 ## Mortality (closest to 28 days): MID 20 per 1,000
 
@@ -246,23 +246,23 @@ Built by `python3 scripts/grade.py report` from `analysis/grade/inputs.csv` and 
 
 ### Non-randomised studies
 
-- Studies: 1,360 participants, 112 events. Counts, rocuronium vs succinylcholine: Billups 2019 33/38 vs 0/64; Driver 2023 40/495 vs 26/391; Fuller 2022 10/217 vs 3/155.
+- Studies: 1,376 participants, 112 events. Counts, rocuronium vs succinylcholine: Billups 2019 33/38 vs 0/64; Driver 2023 40/495 vs 26/391; Fuller 2022 12/230 vs 1/158.
 - Risk of bias: Billups 2019: Critical; Driver 2023: Critical; Fuller 2022: Critical.
 - Reported estimates: Driver 2023: adjusted OR 1.22 (0.73 to 2.05), rocuronium vs succinylcholine; Fuller 2022: adjusted OR 7.22 (1.39 to 37.58), rocuronium vs succinylcholine; unadjusted OR 8.64 (1.11 to 67.15), rocuronium vs succinylcholine.
 
 | Domain | Judgement | Reason |
 |---|---|---|
-| Start | high | GRADE 18 with ROBINS-I: 3 cohorts (Billups 2019, Driver 2023, Fuller 2022); 1,360 participants, 112 events; not pooled. |
+| Start | high | GRADE 18 with ROBINS-I: 3 cohorts (Billups 2019, Driver 2023, Fuller 2022); 1,376 participants, 112 events; not pooled. |
 | Risk of bias | −3 | Ruling 9: all three Critical. |
-| Inconsistency | not serious | Driver 2023 aOR 1.22 (RD +13.5 per 1,000 at its 6.6% baseline) and Fuller 2022 aOR 7.22 (RD +105 at 1.9%): both point estimates important harm (MID 10). |
+| Inconsistency | not serious | Driver 2023 aOR 1.22 (RD +13.5 per 1,000 at its 6.6% baseline) and Fuller 2022 aOR 7.22 (RD +37.6 at its 0.6% baseline): both point estimates important harm (MID 10). |
 | Indirectness | −1 | Billups 2019 measured inferred risk of wakeful paralysis from sedation timing, not awareness (33/38 vs 0/64 follows largely from drug durations); Fuller 2022's comparator is no rocuronium in the ED, mostly succinylcholine. Driver 2023 direct. |
-| Imprecision | −2 | Nothing pooled. Driver 2023 aOR 1.22 (0.73 to 2.05) at its 6.6% baseline: RD +13.5 (−17.1 to +60.9) per 1,000; point important harm, lower end important benefit (1.7x MID; ruling 10 logic). Fuller 2022 RD +105 (+7 to +407). |
+| Imprecision | −2 | Nothing pooled. Driver 2023 aOR 1.22 (0.73 to 2.05) at its 6.6% baseline: RD +13.5 (−17.1 to +60.9) per 1,000; point important harm, lower end important benefit (1.7x MID; ruling 10 logic). Fuller 2022 RD +37.6 (+2.4 to +186.8). |
 | Publication bias | not serious | No study measured awareness without reporting it. |
 | Upgrading | none | Fuller 2022 aOR 7.22 is large but at Critical risk with an indirect comparator; Driver 2023 aOR 1.22. |
 
 **Certainty: very low** (High, down three for risk of bias, one for indirectness and two for imprecision (floor very low)). The evidence from non-randomised studies is very uncertain about the effect of rocuronium on awareness with paralysis.
 
-Comment: All three studies point towards more awareness with rocuronium.
+Comment: Both studies that measured awareness point towards more awareness with rocuronium.
 
 ## Hyperkalaemia: MID 10 per 1,000
 

@@ -142,7 +142,8 @@ class Characteristics(unittest.TestCase):
 
     def test_flags(self):
         self.assertIn("intubation encounters", self.row["April 2018"]["note"])
-        self.assertIn("no rocuronium", self.row["Fuller 2022"]["note"])
+        self.assertIn("any rocuronium in the emergency department (230) with none (158",
+                      self.row["Fuller 2022"]["note"])
         for study in ("DeMasi 2025", "Fuller 2022"):
             self.assertEqual(self.row[study]["design"], "Secondary analysis of trial data")
             self.assertIn("not randomised", self.row[study]["note"])

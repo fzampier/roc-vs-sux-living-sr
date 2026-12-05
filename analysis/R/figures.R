@@ -7,13 +7,15 @@
 # - benefit_harm.png: per outcome, the posterior probability that rocuronium is better or worse than succinylcholine by
 #   at least the minimal important difference (MID), or that the difference is smaller than the MID.
 #
+# Each figure is also written as a vector PDF of the same size (cairo_pdf, as in reporting.R; FGZ 2026-12-03).
+#
 # Usage, from the repository root: Rscript analysis/R/figures.R
 
 suppressPackageStartupMessages(library(ggplot2))
 
 DATA <- "analysis/data"
 OUT <- "analysis/output"
-LABELS <- c(curasmur = "CURASMUR 2019", marsch2011 = "Marsch 2011", larsen2005 = "Larsen 2005",
+LABELS <- c(curasmur = "CURASMUR", marsch2011 = "Marsch 2011", larsen2005 = "Larsen 2005",
             sluga2005 = "Sluga 2005")
 TITLES <- c(first_attempt_success = "First-attempt intubation success", mortality = "Mortality, 28 days",
             cardiac_arrest = "Cardiac arrest", severe_hypoxaemia = "Severe hypoxaemia",
@@ -57,7 +59,7 @@ forest_rows <- function(outcome, family = "primary", title = NULL, sens = charac
   studies <- strsplit(primary$studies, ";")[[1]]
   k <- length(studies)
   trials <- do.call(rbind, lapply(studies, function(s) {
-    # the trial's own estimate: its one-trial analysis with the primary priors and intention-to-treat counts
+    # the trial's own estimate: its one-trial analysis with the primary priors and the counts by randomised group
     own <- manifest[manifest$outcome == outcome & manifest$studies == s & manifest$model == "fixed" &
                       manifest$counts == "itt" & manifest$mu_sd == primary$mu_sd, ]
     r <- if (nrow(own)) results[results$analysis == own$analysis[1], ] else NULL
@@ -146,7 +148,7 @@ forest <- function(specs, file, title, rd = FALSE) {
       labs(x = "x") + base + hidden_x
   }
   indent <- ifelse(rows$type == "header", 0, 0.03)
-  cols <- if (rd) c(0.69, 0.89) else c(0.72, 0.9)  # the count columns
+  cols <- if (rd) c(0.69, 0.89) else c(0.68, 0.9)  # the count columns (Fig. 2 headings touched at 0.72; Semler 2026-12-01)
   left <- text_panel(x = c(indent, cols[1], cols[2], rep(cols[1], nrow(rows)), rep(cols[2], nrow(rows))),
                      y = c(rows$y, head_y, head_y, rows$y, rows$y),
                      label = c(rows$label, "Rocuronium", "Succinylcholine", rows$roc, rows$sux),
@@ -202,23 +204,30 @@ forest <- function(specs, file, title, rd = FALSE) {
   }
 
   height <- 1.5 + 0.3 * (nrow(rows) + 3)
+  draw <- function() {
+    grid::grid.newpage()
+    layout <- grid::grid.layout(3, length(panels), widths = grid::unit(widths, "in"),
+                                heights = grid::unit(c(0.45, height - 1.35, 0.9), "in"))
+    grid::pushViewport(grid::viewport(layout = layout))
+    at <- function(r, c) grid::viewport(layout.pos.row = r, layout.pos.col = c)
+    grid::grid.text(title, x = 0.01, hjust = 0, gp = grid::gpar(fontsize = 13, fontface = "bold"),
+                    vp = grid::viewport(layout.pos.row = 1))
+    for (i in seq_along(panels)) print(panels[[i]], vp = at(2, i))
+    note <- paste("Trials: each trial alone with the same priors (τ = 0). Pooled: binomial–normal model,",
+                  "symmetric coding, μ ~ N(0, 1.5²), τ ~ half-normal(0.5).\nPosterior medians and 95%",
+                  "credible intervals; counts by randomised group as each trial analysed them, events/patients; MID, minimal important",
+                  "difference.")
+    if (rd) note <- paste0(note, "\nGrey open diamonds: sensitivity analyses. Right panel: risk difference per 1,000",
+                           " patients (rocuronium minus succinylcholine), dashed lines at ± the outcome's MID.")
+    grid::grid.text(note, x = 0.01, hjust = 0, gp = grid::gpar(fontsize = 8.5, col = "grey30"),
+                    vp = grid::viewport(layout.pos.row = 3))
+  }
   png(file, width = sum(widths) + 0.4, height = height, units = "in", res = 200, bg = "white")
-  grid::grid.newpage()
-  layout <- grid::grid.layout(3, length(panels), widths = grid::unit(widths, "in"),
-                              heights = grid::unit(c(0.45, height - 1.35, 0.9), "in"))
-  grid::pushViewport(grid::viewport(layout = layout))
-  at <- function(r, c) grid::viewport(layout.pos.row = r, layout.pos.col = c)
-  grid::grid.text(title, x = 0.01, hjust = 0, gp = grid::gpar(fontsize = 13, fontface = "bold"),
-                  vp = grid::viewport(layout.pos.row = 1))
-  for (i in seq_along(panels)) print(panels[[i]], vp = at(2, i))
-  note <- paste("Trials: each trial alone with the same priors (τ = 0). Pooled: binomial–normal model,",
-                "symmetric coding, μ ~ N(0, 1.5²), τ ~ half-normal(0.5).\nPosterior medians and 95%",
-                "credible intervals; intention-to-treat counts, events/patients; MID, minimal important",
-                "difference.")
-  if (rd) note <- paste0(note, "\nGrey open diamonds: sensitivity analyses. Right panel: risk difference per 1,000",
-                         " patients (rocuronium minus succinylcholine), dashed lines at ± the outcome's MID.")
-  grid::grid.text(note, x = 0.01, hjust = 0, gp = grid::gpar(fontsize = 8.5, col = "grey30"),
-                  vp = grid::viewport(layout.pos.row = 3))
+  draw()
+  invisible(dev.off())
+  # vector copy for the journal (FGZ 2026-12-03: figures submitted as PDF), same drawing, same size
+  grDevices::cairo_pdf(sub("\\.png$", ".pdf", file), width = sum(widths) + 0.4, height = height, bg = "white")
+  draw()
   invisible(dev.off())
   file
 }
@@ -254,6 +263,7 @@ benefit_harm <- function(outcomes, file) {
           plot.title = element_text(face = "bold"), plot.caption.position = "plot",
           plot.caption = element_text(hjust = 0, colour = "grey30", size = 8.5), plot.margin = margin(8, 22, 8, 8))
   ggsave(file, p, width = 10, height = 5.2, dpi = 200, bg = "white")
+  ggsave(sub("\\.png$", ".pdf", file), p, width = 10, height = 5.2, bg = "white", device = grDevices::cairo_pdf)
   file
 }
 
