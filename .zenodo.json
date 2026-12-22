@@ -1,7 +1,8 @@
 {
  "title": "Rocuronium versus succinylcholine for emergency tracheal intubation in acutely ill adults: living systematic review and Bayesian meta-analysis (protocol, data and code)",
  "upload_type": "dataset",
- "description": "Public deposit of the first version of the living systematic review (PROSPERO CRD420261527371): protocol, search strategies, screening decisions, extracted data, risk-of-bias and GRADE judgements, prompts and analysis code.",
+ "description": "Public deposit of the first version of the living systematic review (PROSPERO CRD420261527371): protocol, search strategies, screening decisions, extracted data, risk-of-bias and GRADE judgements, prompts and analysis code. Version 1.1 adds the analyses, figures and judgements made during peer review.",
+ "version": "1.1",
  "creators": [
   {
    "name": "Fong, Sunny",

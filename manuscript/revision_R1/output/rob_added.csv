@@ -1,0 +1,9 @@
+study,tool,outcome,domain,sf,fernanda,agreed,judgement,reason
+marsch2011,rob2,failed_intubation_rescue,1,Low,Some concerns,no,Low,"Consensus of S.F. and Fernanda, reported by FGZ, 2026-12-22. Same facts and same consensus as the other Marsch 2011 results (2026-11-08)."
+marsch2011,rob2,failed_intubation_rescue,2,Some concerns,High,no,High,"Consensus of S.F. and Fernanda, reported by FGZ, 2026-12-22. Four randomised patients (two per arm) who arrested or became apnoeic before induction were excluded from the analysis, without a prespecified rule. With no events in either arm, one or two rescue airways among them could change the result."
+marsch2011,rob2,failed_intubation_rescue,3,Low,Low,yes,Low,"Consensus of S.F. and Fernanda, reported by FGZ, 2026-12-22. Reviewers agreed. The exclusions are counted in Domain 2."
+marsch2011,rob2,failed_intubation_rescue,4,Some concerns,Low,no,Low,"Consensus of S.F. and Fernanda, reported by FGZ, 2026-12-22. The need for a rescue airway is hard to misjudge, even unblinded."
+marsch2011,rob2,failed_intubation_rescue,5,Some concerns,Some concerns,yes,Some concerns,"Consensus of S.F. and Fernanda, reported by FGZ, 2026-12-22. Reviewers agreed. The outcome is not in the registration and no analysis plan is available."
+marsch2011,rob2,failed_intubation_rescue,overall,High,High,yes,High,"Consensus of S.F. and Fernanda, reported by FGZ, 2026-12-22. Domain 2 High. Reviewers agreed."
+simmer2026,robins,bradycardia_arrhythmia,B,Critical,Critical,yes,Critical,"Consensus of S.F. and Fernanda, reported by FGZ, 2026-12-22. Reviewers agreed. Crude counts (B1 N); baseline rhythm was not reported, and renal failure and calcium before intubation were more common with rocuronium (B2 Y/PY)."
+simmer2026,robins,bradycardia_arrhythmia,overall,Critical,Critical,yes,Critical,"Consensus of S.F. and Fernanda, reported by FGZ, 2026-12-22. Critical at triage."

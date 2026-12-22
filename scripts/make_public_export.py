@@ -20,18 +20,25 @@ INCLUDE_DIRS = ("protocol", "search", "screening", "analysis", "scripts")
 INCLUDE_FILES = ("notes/changes-log.md", "notes/raise-checklist.md", "notes/api-costs.md",
                  "manuscript/references.csv", "manuscript/references.json", "manuscript/references_manual.json",
                  "manuscript/references_corrections.json", "manuscript/ccr.csl")
+# Peer review (R1): analysis code, results and figures only. Reviewer reports, letter, returned forms and manuscript stay out.
+R1 = "manuscript/revision_R1/"
+INCLUDE_FILES += tuple(R1 + f for f in ("sensitivity_R1.R", "figures_R1.R", "rob_figures_R1.R", "output/joint.csv",
+                 "output/baselines.csv", "output/thresholds.csv", "output/check_against_paper.csv",
+                 "output/rob_added.csv", "output/grade_compare.md", "output/prisma_R1.gv")
+                 + tuple("figures/%s.%s" % (f, x) for f in ("prisma", "forest_primary", "forest_secondary",
+                                                              "benefit_harm", "rob2", "robins") for x in ("pdf", "png")))
 EXCLUDE_PREFIXES = ("protocol/build/", "search/runs/", "screening/runs/",
                     "screening/extraction/pages/", "screening/extraction/text/", "screening/extraction/image-check/",
                     "screening/fulltext/text/", "screening/rob/not-used/", "screening/inspect-sr/support/",
                     "scripts/tests/glyphs.pdf")
 EXCLUDE_SUFFIXES = (".xlsx", ".docx", ".ris", ".nbib")
-PDF_ALLOWED = ("protocol/", "search/PRESS_form.pdf", "analysis/output/figures/")
+PDF_ALLOWED = ("protocol/", "search/PRESS_form.pdf", "analysis/output/figures/", R1 + "figures/")
 TEXT_COLUMNS = ("title", "other_titles", "journal", "abstract", "abstract_source")
 
 README = """# Rocuronium versus succinylcholine for emergency tracheal intubation in acutely ill adults
 
 Living systematic review and Bayesian meta-analysis. PROSPERO CRD420261527371. This is the public deposit of the
-first version: protocol, search strategies, screening decisions, extracted data, risk-of-bias and GRADE
+first version (v1.1, with the additions made during peer review): protocol, search strategies, screening decisions, extracted data, risk-of-bias and GRADE
 judgements, prompts and analysis code.
 
 | Path | Contents |
@@ -42,7 +49,14 @@ judgements, prompts and analysis code.
 | `analysis/` | Arm-level data, R code, results, figures, GRADE |
 | `scripts/` | Python code for every step (standard library; tests in `scripts/tests/`) |
 | `notes/` | Changes after registration, RAISE checklist, API costs |
-| `manuscript/` | Reference metadata and citation style only; the manuscript is added at publication |
+| `manuscript/` | Reference metadata and citation style; the manuscript is added at publication |
+| `manuscript/revision_R1/` | Added in v1.1, during peer review: sensitivity analyses, revised figures, risk of bias for two results, independent GRADE ratings |
+
+Version 1.1 changes no primary analysis and no final GRADE rating. The risk-of-bias judgements for two results (failed intubation
+needing a rescue airway in Marsch 2011; pacing in Simmer 2026) are in `manuscript/revision_R1/output/rob_added.csv`,
+not in `screening/rob/judgements.csv`. With the first at high risk, sensitivity analysis 2 for rescue airway is CURASMUR
+alone (the same as sensitivity analysis 9). The figures in `analysis/output/figures/` are those of v1.0; the current
+ones are in `manuscript/revision_R1/figures/`.
 
 Not included, for copyright and licence reasons: the full texts of the studies, the database exports and the
 records files with abstracts (identifiers are in the `screening/*_ids.csv` files), the text layers and page images sent to
@@ -66,7 +80,9 @@ ZENODO = {
     "upload_type": "dataset",
     "description": "Public deposit of the first version of the living systematic review (PROSPERO CRD420261527371): "
                    "protocol, search strategies, screening decisions, extracted data, risk-of-bias and GRADE "
-                   "judgements, prompts and analysis code.",
+                   "judgements, prompts and analysis code. Version 1.1 adds the analyses, figures and "
+                   "judgements made during peer review.",
+    "version": "1.1",
     "creators": [
         {"name": "Fong, Sunny", "affiliation": UOFA},
         {"name": "DeMasi, Stephanie C.", "affiliation": "Department of Emergency Medicine, Vanderbilt University "
